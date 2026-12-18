@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail Review"
+  short_description: "专门审查当前差异中的重复实现、不必要依赖、推测性抽象和无用灵活性"
+  default_prompt: "Use $ponytail-review to find removable overengineering in this diff without performing a general review."
+policy:
+  allow_implicit_invocation: true

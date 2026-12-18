@@ -1,0 +1,11 @@
+{
+  "version": "3.5.2-portable.1",
+  "default_enabled": false,
+  "packs": {},
+  "not_included": [
+    "external-document-packs",
+    "external-graph-runtime",
+    "external-design-resources"
+  ],
+  "export_profile": "portable-core"
+}

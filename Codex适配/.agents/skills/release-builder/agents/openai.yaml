@@ -1,0 +1,6 @@
+interface:
+  display_name: "Release Builder"
+  short_description: "执行构建、打包、安装验证、发布说明和产物隐私/密钥检查"
+  default_prompt: "Use $release-builder to prepare and verify this release in an environment matching the final delivery."
+policy:
+  allow_implicit_invocation: true

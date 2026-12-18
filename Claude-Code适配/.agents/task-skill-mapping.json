@@ -1,0 +1,699 @@
+{
+  "version": "3.5.0",
+  "description": "任务到技能与提示词框架的映射配置，用于在 3.5 模板中路由任务、七层能力、知识库和验证要求。",
+  "capability_architecture": ".agents/capability-architecture.json",
+  "global_skills": {
+    "output_style": "caveman",
+    "rules": [
+      "默认保持用户主要语言；中文用户用中文短句。",
+      "压缩寒暄、套话和重复解释，但保留技术名词、代码、命令、路径、错误字符串、风险和验证证据。",
+      "安全警告、不可逆操作、多步骤说明和用户困惑时恢复清晰完整表达。"
+    ],
+    "utility_skills": [
+      "caveman-commit",
+      "caveman-review",
+      "caveman-compress",
+      "caveman-help",
+      "cavecrew"
+    ]
+  },
+  "mappings": [
+    {
+      "task": "T01-Requirement-Clarification",
+      "name": "需求澄清",
+      "priority": "high",
+      "keywords": [
+        "需求不清楚",
+        "需求澄清",
+        "理解需求",
+        "验收标准",
+        "范围",
+        "用户故事"
+      ],
+      "recommended_skills": [
+        "product-spec-builder"
+      ],
+      "prompt_template": ".agents/prompts/T01-Requirement-Clarification.md",
+      "prompt_frameworks": [
+        "CRISPE",
+        "ICIO"
+      ],
+      "checklist": [
+        "需求完整性",
+        "用户与场景",
+        "范围边界",
+        "验收标准",
+        "规模与约束"
+      ]
+    },
+    {
+      "task": "T02-Feature-Implementation",
+      "name": "功能实现",
+      "priority": "high",
+      "keywords": [
+        "实现功能",
+        "开发需求",
+        "编写代码",
+        "实现特性",
+        "新功能",
+        "功能特性",
+        "实现"
+      ],
+      "recommended_skills": [
+        "dev-builder",
+        "ponytail"
+      ],
+      "prompt_template": ".agents/prompts/T02-Feature-Implementation.md",
+      "prompt_frameworks": [
+        "CRISPE",
+        "BROKE"
+      ],
+      "checklist": [
+        "功能完整性",
+        "Ponytail 阶梯",
+        "SOLID 原则",
+        "算法复杂度",
+        "错误处理",
+        "测试与验证"
+      ],
+      "knowledge_focus": [
+        "algorithms",
+        "design-patterns",
+        "ai-prompt"
+      ]
+    },
+    {
+      "task": "T03-Bug-Reproduction",
+      "name": "Bug 诊断",
+      "priority": "high",
+      "keywords": [
+        "修复bug",
+        "代码有问题",
+        "功能不正常",
+        "缺陷",
+        "缺陷",
+        "异常",
+        "错误"
+      ],
+      "recommended_skills": [
+        "bug-fixer",
+        "ponytail"
+      ],
+      "prompt_template": ".agents/prompts/T03-Bug-Reproduction.md",
+      "prompt_frameworks": [
+        "ICIO",
+        "Chain-of-Thought"
+      ],
+      "checklist": [
+        "重现步骤",
+        "环境信息",
+        "日志与堆栈",
+        "共享根因分析",
+        "最小修复",
+        "回归验证"
+      ]
+    },
+    {
+      "task": "T04-Refactor-With-Safety",
+      "name": "安全重构",
+      "priority": "medium",
+      "keywords": [
+        "重构代码",
+        "优化结构",
+        "消除重复",
+        "重构",
+        "改善代码",
+        "技术债"
+      ],
+      "recommended_skills": [
+        "dev-builder",
+        "ponytail",
+        "code-review"
+      ],
+      "prompt_template": ".agents/prompts/T04-Refactor-With-Safety.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "行为保持",
+        "删除优先",
+        "职责边界",
+        "依赖方向",
+        "复杂度降低",
+        "验证通过"
+      ]
+    },
+    {
+      "task": "T05-Unit-Test-Generation",
+      "name": "单元测试生成",
+      "priority": "medium",
+      "keywords": [
+        "编写测试",
+        "单元测试",
+        "提升覆盖率",
+        "测试",
+        "测试用例"
+      ],
+      "recommended_skills": [
+        "dev-builder"
+      ],
+      "prompt_template": ".agents/prompts/T05-Unit-Test-Generation.md",
+      "prompt_frameworks": [
+        "BROKE"
+      ],
+      "checklist": [
+        "失败先行",
+        "主路径",
+        "边界测试",
+        "异常测试",
+        "真实断言"
+      ]
+    },
+    {
+      "task": "T06-Integration-Test-Plan",
+      "name": "集成测试计划",
+      "priority": "medium",
+      "keywords": [
+        "集成测试",
+        "端到端测试",
+        "接口测试",
+        "端到端",
+        "集成"
+      ],
+      "recommended_skills": [
+        "dev-planner"
+      ],
+      "prompt_template": ".agents/prompts/T06-Integration-Test-Plan.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "接口契约",
+        "数据流",
+        "依赖准备",
+        "错误传播",
+        "验证步骤"
+      ]
+    },
+    {
+      "task": "T07-Code-Review",
+      "name": "代码审查",
+      "priority": "high",
+      "keywords": [
+        "审查代码",
+        "代码审查",
+        "检查质量",
+        "审查",
+        "审核"
+      ],
+      "recommended_skills": [
+        "code-review",
+        "ponytail-review"
+      ],
+      "prompt_template": ".agents/prompts/T07-Code-Review.md",
+      "prompt_frameworks": [
+        "BROKE",
+        "CRISPE"
+      ],
+      "checklist": [
+        "需求正确性",
+        "架构边界",
+        "过度工程",
+        "安全",
+        "性能",
+        "测试真实性"
+      ]
+    },
+    {
+      "task": "T08-Architecture-Decision",
+      "name": "架构决策",
+      "priority": "high",
+      "keywords": [
+        "架构设计",
+        "技术选型",
+        "设计方案",
+        "架构",
+        "系统设计"
+      ],
+      "recommended_skills": [
+        "dev-planner"
+      ],
+      "prompt_template": ".agents/prompts/T08-Architecture-Decision.md",
+      "prompt_frameworks": [
+        "ROBOTIC",
+        "CRISPE"
+      ],
+      "checklist": [
+        "问题驱动",
+        "候选方案",
+        "权衡分析",
+        "风险评估",
+        "验证方式"
+      ],
+      "knowledge_focus": [
+        "design-patterns",
+        "algorithms",
+        "ai-prompt"
+      ]
+    },
+    {
+      "task": "T09-API-Contract-Design",
+      "name": "API 契约设计",
+      "priority": "medium",
+      "keywords": [
+        "API设计",
+        "接口设计",
+        "定义契约",
+        "RESTful",
+        "GraphQL",
+        "接口规范"
+      ],
+      "recommended_skills": [
+        "product-spec-builder",
+        "dev-planner"
+      ],
+      "prompt_template": ".agents/prompts/T09-API-Contract-Design.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "资源模型",
+        "参数与返回",
+        "错误码设计",
+        "版本兼容",
+        "示例完整性"
+      ]
+    },
+    {
+      "task": "T10-SQL-Query-Optimization",
+      "name": "SQL 查询优化",
+      "priority": "medium",
+      "keywords": [
+        "SQL优化",
+        "查询慢",
+        "数据库性能",
+        "慢查询",
+        "数据库优化"
+      ],
+      "recommended_skills": [
+        "bug-fixer",
+        "dev-builder"
+      ],
+      "prompt_template": ".agents/prompts/T10-SQL-Query-Optimization.md",
+      "prompt_frameworks": [
+        "Chain-of-Thought"
+      ],
+      "checklist": [
+        "执行计划",
+        "索引",
+        "复杂度",
+        "N+1 问题",
+        "验证数据"
+      ]
+    },
+    {
+      "task": "T11-Security-Review",
+      "name": "安全审查",
+      "priority": "high",
+      "keywords": [
+        "安全审查",
+        "安全检查",
+        "漏洞扫描",
+        "安全",
+        "安全"
+      ],
+      "recommended_skills": [
+        "code-review"
+      ],
+      "prompt_template": ".agents/prompts/T11-Security-Review.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "SQL 注入",
+        "XSS",
+        "CSRF",
+        "认证授权",
+        "敏感信息",
+        "依赖风险"
+      ]
+    },
+    {
+      "task": "T12-Performance-Optimization",
+      "name": "性能优化",
+      "priority": "high",
+      "keywords": [
+        "性能优化",
+        "太慢了",
+        "加速",
+        "优化速度",
+        "卡顿",
+        "慢",
+        "性能"
+      ],
+      "recommended_skills": [
+        "dev-builder",
+        "bug-fixer",
+        "ponytail"
+      ],
+      "prompt_template": ".agents/prompts/T12-Performance-Optimization.md",
+      "prompt_frameworks": [
+        "Chain-of-Thought",
+        "CRISPE"
+      ],
+      "checklist": [
+        "测量基线",
+        "瓶颈定位",
+        "复杂度优化",
+        "先用简单机制",
+        "缓存/并发策略",
+        "效果验证"
+      ],
+      "knowledge_focus": [
+        "algorithms",
+        "ai-prompt"
+      ]
+    },
+    {
+      "task": "T13-Legacy-Code-Understanding",
+      "name": "遗留代码理解",
+      "priority": "medium",
+      "keywords": [
+        "理解代码",
+        "分析逻辑",
+        "老代码",
+        "遗留代码",
+        "遗留系统"
+      ],
+      "recommended_skills": [
+        "bug-fixer",
+        "dev-planner"
+      ],
+      "prompt_template": ".agents/prompts/T13-Legacy-Code-Understanding.md",
+      "prompt_frameworks": [
+        "ICIO"
+      ],
+      "checklist": [
+        "调用链",
+        "状态流",
+        "依赖关系",
+        "风险点",
+        "重构机会"
+      ]
+    },
+    {
+      "task": "T14-Documentation-Generation",
+      "name": "文档生成",
+      "priority": "low",
+      "keywords": [
+        "生成文档",
+        "写文档",
+        "API文档",
+        "文档",
+        "说明文档"
+      ],
+      "recommended_skills": [
+        "product-spec-builder",
+        "dev-planner"
+      ],
+      "prompt_template": ".agents/prompts/T14-Documentation-Generation.md",
+      "prompt_frameworks": [
+        "BROKE",
+        "CRISPE"
+      ],
+      "checklist": [
+        "受众明确",
+        "结构完整",
+        "示例真实",
+        "同步维护",
+        "版本信息"
+      ]
+    },
+    {
+      "task": "T15-Project-Hygiene",
+      "name": "项目整洁与仓库规范",
+      "priority": "high",
+      "keywords": [
+        "项目整洁",
+        "项目规整",
+        "整理目录",
+        "清理根目录",
+        "根目录污染",
+        "应用模板",
+        "应用规则",
+        "应用skill",
+        "应用技能",
+        "仓库规范",
+        "仓库健康",
+        "临时文件",
+        "临时产物",
+        "gitignore",
+        "exclude",
+        "本地AI配置",
+        "本地 AI 配置",
+        "误提交",
+        "目录归位"
+      ],
+      "recommended_skills": [
+        "project-hygiene"
+      ],
+      "prompt_template": ".agents/prompts/T15-Project-Hygiene.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "冲突扫描",
+        "文件归位",
+        "临时产物清理",
+        "AI 本地配置隔离",
+        "git 忽略边界",
+        "仓库健康缺口"
+      ],
+      "knowledge_focus": [
+        "ai-skills",
+        "ai-prompt"
+      ]
+    },
+    {
+      "task": "T16-Capability-Orchestration",
+      "name": "跨层能力与 MCP 编排",
+      "priority": "high",
+      "keywords": [
+        "MCP",
+        "API 集成",
+        "外部系统",
+        "能力路由",
+        "Agent 编排",
+        "Sub-agent",
+        "Orchestrator",
+        "Handoff",
+        "A2A",
+        "任务队列",
+        "RAG",
+        "Knowledge Base",
+        "Tracing",
+        "Checkpoint",
+        "Retry"
+      ],
+      "recommended_skills": [
+        "dev-planner",
+        "code-review"
+      ],
+      "prompt_template": ".agents/prompts/T16-Capability-Orchestration.md",
+      "prompt_frameworks": [
+        "CRISPE",
+        "ROBOTIC"
+      ],
+      "checklist": [
+        "七层能力选择",
+        "原生能力优先",
+        "MCP/API 信任边界",
+        "Agent 与协作边界",
+        "权限与人工确认",
+        "State/Trace/Retry/Cache",
+        "降级和验证证据"
+      ],
+      "knowledge_focus": [
+        "ai-skills",
+        "ai-prompt",
+        "design-patterns"
+      ]
+    },
+    {
+      "task": "T17-Frontend-Engineering",
+      "name": "前端工程",
+      "priority": "high",
+      "keywords": [
+        "前端",
+        "页面实现",
+        "组件",
+        "响应式",
+        "可访问性",
+        "浏览器验证",
+        "Web 性能"
+      ],
+      "recommended_skills": [
+        "frontend-engineering",
+        "test-engineering"
+      ],
+      "prompt_template": ".agents/prompts/T17-Frontend-Engineering.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "设计系统复用",
+        "关键状态",
+        "键盘与可访问性",
+        "目标视口",
+        "适用的浏览器证据"
+      ]
+    },
+    {
+      "task": "T18-Backend-API-Engineering",
+      "name": "后端与 API 工程",
+      "priority": "high",
+      "keywords": [
+        "后端",
+        "API 实现",
+        "REST",
+        "GraphQL",
+        "RPC",
+        "幂等",
+        "认证授权",
+        "限流"
+      ],
+      "recommended_skills": [
+        "backend-api-engineering",
+        "test-engineering"
+      ],
+      "prompt_template": ".agents/prompts/T18-Backend-API-Engineering.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "契约",
+        "错误模型",
+        "认证授权",
+        "幂等兼容",
+        "契约测试"
+      ]
+    },
+    {
+      "task": "T19-Database-Change-Safety",
+      "name": "数据库变更安全",
+      "priority": "high",
+      "keywords": [
+        "数据库迁移",
+        "Schema",
+        "索引",
+        "事务",
+        "锁",
+        "回填",
+        "备份恢复",
+        "生产 SQL"
+      ],
+      "recommended_skills": [
+        "database-change-safety",
+        "test-engineering"
+      ],
+      "prompt_template": ".agents/prompts/T19-Database-Change-Safety.md",
+      "prompt_frameworks": [
+        "CRISPE"
+      ],
+      "checklist": [
+        "目标环境",
+        "兼容窗口",
+        "锁与容量",
+        "恢复方案",
+        "数据校验"
+      ]
+    },
+    {
+      "task": "T20-Test-Engineering",
+      "name": "测试工程",
+      "priority": "high",
+      "keywords": [
+        "测试策略",
+        "单元测试",
+        "集成测试",
+        "契约测试",
+        "E2E",
+        "回归测试",
+        "测试不稳定"
+      ],
+      "recommended_skills": [
+        "test-engineering"
+      ],
+      "prompt_template": ".agents/prompts/T20-Test-Engineering.md",
+      "prompt_frameworks": [
+        "BROKE"
+      ],
+      "checklist": [
+        "适用时失败先行或替代证据",
+        "测试层级",
+        "真实断言",
+        "数据隔离",
+        "回归证据"
+      ]
+    },
+    {
+      "task": "T21-Delivery-Operations",
+      "name": "交付与运维",
+      "priority": "high",
+      "keywords": [
+        "CI/CD",
+        "部署策略",
+        "灰度发布",
+        "回滚",
+        "健康检查",
+        "可观测性",
+        "日志指标Trace",
+        "IaC"
+      ],
+      "recommended_skills": [
+        "delivery-operations",
+        "release-builder"
+      ],
+      "prompt_template": ".agents/prompts/T21-Delivery-Operations.md",
+      "prompt_frameworks": [
+        "CRISPE",
+        "ROBOTIC"
+      ],
+      "checklist": [
+        "质量门",
+        "可复现产物",
+        "健康与监控",
+        "灰度回滚",
+        "人工确认"
+      ]
+    }
+  ],
+  "usage_guide": {
+    "steps": [
+      "1. 解析用户输入，识别任务场景和关键词",
+      "2. 选择对应任务的提示词模板和推荐技能字段",
+      "3. 代码类任务先套用 Ponytail 阶梯，排除不必要实现并优先复用现有能力",
+      "4. 输出默认参考 Caveman：短句、结论优先、保留证据",
+      "5. 结合提示词框架字段组织上下文",
+      "6. 按检查清单补齐约束、证据和验收条件",
+      "7. 如涉及性能或架构，额外查阅知识重点字段",
+      "8. 项目整洁、模板应用或 git 忽略边界问题使用 project-hygiene，先区分业务文件、AI 本地配置和临时产物",
+      "9. 外部系统、多个 Agent 或长任务先读取七层能力架构，再选择 MCP、协作、安全和运维能力",
+      "10. 按前端、后端、数据库、测试、交付运维选择 T17-T21 和领域 Skill；高风险验证再派受限 Agent"
+    ],
+    "example": "用户输入: '把这套规则和 skill 应用到项目并保持整洁' -> T15 + CRISPE + project-hygiene，先扫描冲突和 git 状态，再归位文件、设置本地忽略并报告仓库健康缺口"
+  },
+  "optional_skill_packs": {
+    "default_enabled": false,
+    "path": ".agents/skills-optional",
+    "enable_script": ".agents/scripts/enable-optional-skills.cjs",
+    "packs": {},
+    "routing_hints": [
+      "This portable profile omits all external packs. Verify source, license, dependencies and authorization before adding one."
+    ]
+  },
+  "portable_export": {
+    "optional_packs_included": false,
+    "mcp_configuration_included": false
+  }
+}

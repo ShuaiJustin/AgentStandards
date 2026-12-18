@@ -1,0 +1,4132 @@
+{
+  "schema": 1,
+  "version": "3.5.2-portable.1",
+  "date": "2026-12-18",
+  "profile": "portable-core-six-adapters-six-roles",
+  "file_count_including_manifest": 688,
+  "manifest_self_excluded": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+      "origin": "repository-policy"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 243,
+      "sha256": "0bf573d250bd2be50ad991cd7a09786bdeb8306481db2f8f3faad4f3c54353e8",
+      "origin": "repository-policy"
+    },
+    {
+      "path": "Antigravity适配/AGENTS-entry.md",
+      "bytes": 764,
+      "sha256": "80dab7c6a237d1f5bd64f913f1fccaf3bb2819aef06e6da04cd4d9a37f26bec2",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Antigravity适配/AGENTS.md",
+      "bytes": 6431,
+      "sha256": "ac1b6589cc979cbed224e5c3f2c62b6366686579d6e489949e71d41404f07b4b",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Antigravity适配/adapter.json",
+      "bytes": 386,
+      "sha256": "9947b93094b358c1616a1cafcc9405f05298fd613dd114c944d435bc6a801bef",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Antigravity适配/scripts/apply-antigravity-template.cjs",
+      "bytes": 564,
+      "sha256": "dc0befd088a8d0c0f4eeb2649a66d28df211b7a6af474d0c6624531e4a9ebb43",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Antigravity适配/scripts/validate-antigravity-template.cjs",
+      "bytes": 3437,
+      "sha256": "b9fb2e5f23debb1ed18f93126fef0796d25d1a28f135d2cfc80d4ad60d0b0099",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Antigravity适配/使用说明.md",
+      "bytes": 821,
+      "sha256": "3e7e9001af35e2c3d75b80164404befe51b31f6ca076f812eaab4f40dad5046f",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "Claude-Code适配/.agents/KNOWLEDGE_INDEX.md",
+      "bytes": 15072,
+      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/capability-architecture.json",
+      "bytes": 2532,
+      "sha256": "411c96c918f44cf7248a43d6c9ff0555fdf2d0ae626831d3b73f0f4d4d644ee6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/evals/capability-routing.json",
+      "bytes": 6553,
+      "sha256": "61c9ba89e5c68502b5b23cbf8ffe1fff2b80937db99cbe4abe2e45e32681c706",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/evals/domain-routing.json",
+      "bytes": 3948,
+      "sha256": "b5356914e0b37c3f3061670da1abc6177b24930b54e0a8d9f8c88cac8a36d3b0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/evals/skill-routing.json",
+      "bytes": 30455,
+      "sha256": "18735079af7bbb4d10d8d52ae57e438aabbf9cbaeba11af98b6b919e68339275",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/mcp/catalog.json",
+      "bytes": 153,
+      "sha256": "952fa3cd1bd9008f829551ca229d0d91dd10611dfd7b40ed0fb277af6a3269c7",
+      "origin": "disabled-catalog"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T01-Requirement-Clarification.md",
+      "bytes": 632,
+      "sha256": "c271d7c14b747c53268862b4ef8fd048a1b1e546ba4924bbbe7b7dd8f600b89f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T02-Feature-Implementation.md",
+      "bytes": 10176,
+      "sha256": "8112deabdb44f3ec98d9e4f4ff425e3d9cec11477359b09a9fb353ccddc2f41a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T03-Bug-Reproduction.md",
+      "bytes": 538,
+      "sha256": "8ecf2046ac37abee93a1555549bb84acda58fd239c0b411389cd7eb485258490",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T04-Refactor-With-Safety.md",
+      "bytes": 493,
+      "sha256": "a66656cc8eff353275f1712c6f1840581e9939e5d676243382674010ae1943c6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T05-Unit-Test-Generation.md",
+      "bytes": 484,
+      "sha256": "c6ab190764b46244fabf959b772149726b0c5f3cee5511e58ad9df899de5e4d7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T06-Integration-Test-Plan.md",
+      "bytes": 472,
+      "sha256": "1ec85b123eaafaa5c93d5741ab42c75c9cd75f6d38df183eef2d32917f10a027",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T07-Code-Review.md",
+      "bytes": 483,
+      "sha256": "76530d38c57c28d36a580bcabbd0a11fb01cda54dc47d2c27b3ce7f47d5b9b3c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T08-Architecture-Decision.md",
+      "bytes": 547,
+      "sha256": "8719085125d82da0c1716e5d9874e300d53dc0216d215a48120cf75e68e21bfe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T09-API-Contract-Design.md",
+      "bytes": 423,
+      "sha256": "7c5384af9d68e96cf463a42560002507c936920595baf489f8d74c300102fd7f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T10-SQL-Query-Optimization.md",
+      "bytes": 462,
+      "sha256": "f5267a7b02ed298123bd31f304b757bb3a4907d13104f74dddddf32b216c677e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T11-Security-Review.md",
+      "bytes": 411,
+      "sha256": "f3b85d8d8b5f653964c502fd6d0569594eec525e305dfeb6ff8fed353b7e36e7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T12-Performance-Optimization.md",
+      "bytes": 439,
+      "sha256": "40f3a787eab475521b234106dc2e7acd56e97caf25943f9922c601f63fd685fd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T13-Legacy-Code-Understanding.md",
+      "bytes": 386,
+      "sha256": "50282464839855d074b9c6b7576851f59c7d5e6d4e7d0f443f7ab955d289d329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T14-Documentation-Generation.md",
+      "bytes": 382,
+      "sha256": "8d8c69e2bc355f2479f02a88885be4543cb1dc88616bb771f848b4e0bd0020da",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T15-Project-Hygiene.md",
+      "bytes": 1114,
+      "sha256": "7fe2965667199191ced84c901849f33847c58133285210c94350df6f73b22b5f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T16-Capability-Orchestration.md",
+      "bytes": 1067,
+      "sha256": "ca9405d0c1b1733f556c4f3deb5cb176c41d129d95e81e2bd35aa4a43c38cfd4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T17-Frontend-Engineering.md",
+      "bytes": 793,
+      "sha256": "66811e0a6ef8b05338a04dc590c7e8894f4d3990bb535742c316681e7aba559c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T18-Backend-API-Engineering.md",
+      "bytes": 633,
+      "sha256": "7bb009dd7b008a4b769282f52c4322c4885d61c7cde7e1eb2ae669b135f377e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T19-Database-Change-Safety.md",
+      "bytes": 713,
+      "sha256": "ae0a747a641c4373276eec793cb8d8b5a86037eb411f70416072688976b1f108",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T20-Test-Engineering.md",
+      "bytes": 1075,
+      "sha256": "91a0bdabd2c9db4663c03c5244a3d8828ae41cc287555db7a7fce9348b4f8e43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/prompts/T21-Delivery-Operations.md",
+      "bytes": 738,
+      "sha256": "b0fc50806477dc5f9238e74a8097acd0016f90cb0eb430c8ffa16ef7d002ab8a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/rules/capability-routing.md",
+      "bytes": 3062,
+      "sha256": "a9476849beee422f35396cf538cc233f452034e859bf5a0f6875966496fdd329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/rules/delivery-safety.md",
+      "bytes": 1864,
+      "sha256": "38221ed17ccaf13f9fe732b27996129081349ac7a83a48ea293900d1321ec2b8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/rules/domain-engineering.md",
+      "bytes": 3220,
+      "sha256": "70a8a5cca8464dac4dc45038904dfa95806b425425ba4c2ae86ea804b3970991",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/rules/mcp.md",
+      "bytes": 5468,
+      "sha256": "db79e73a0c5f570538ba9831b09784fed1d8d8af48e330cc3776194c866434e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/rules/ponytail.md",
+      "bytes": 2490,
+      "sha256": "98da99ea9c2e87a4c8a47e712ba470ace6b7bddfeca4de322c59f255ce99e7dc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/antigravity-layout.cjs",
+      "bytes": 8569,
+      "sha256": "47e69bdf6f9647b0b63ae41e496d7fbc5b5e217ec507b460e1db6cbf5fd6d174",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/apply-claude-template.cjs",
+      "bytes": 1064,
+      "sha256": "f8d02d0467da8a898349583fe4ae44e7dc191e1a40ea5f17f5973c37fcfd86cd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/audit-skill-triggers.cjs",
+      "bytes": 3460,
+      "sha256": "e28e31910611c77f7b5a94f21649ac964a4d834b7124e200e3e1542e0dcf991d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/check-installed-layout.cjs",
+      "bytes": 6641,
+      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/client-smoke.cjs",
+      "bytes": 12952,
+      "sha256": "560721179bf60228c4f5634dacb0c12dac3c790d561dd46562fd547cff1e0d79",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/detect-project-checks.cjs",
+      "bytes": 5137,
+      "sha256": "fc0a8e3e6d255ba8c55715a2a9dd32041b52f0f45754581d508daa183643f636",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/enable-optional-skills.cjs",
+      "bytes": 6486,
+      "sha256": "1ff49b08fa56dff01bee28f51895bcbf62c779487090d937e6dae003952c3662",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/scan-root-hygiene.cjs",
+      "bytes": 10404,
+      "sha256": "f9213e8220e43569a879c53bbf449c4e671815ea82600fd7fff2f0498888442e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/scan-root-hygiene.mjs",
+      "bytes": 124,
+      "sha256": "0751205fcbe15ce1e7212d7172be7d002269cd794b1767a45be6ea519a3dd5af",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/scripts/validate-template.mjs",
+      "bytes": 1452,
+      "sha256": "f2a785176234ca114e862743aed556d8058f8612caa25cb2bf6a892df20a7b17",
+      "origin": "portable-source-validator"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills-optional/README.md",
+      "bytes": 281,
+      "sha256": "c1bb869cbdcfc7bded051859f0dfc5ae4b0c569986a001581b500d5b95ed2573",
+      "origin": "export-profile-note"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills-optional/manifest.json",
+      "bytes": 234,
+      "sha256": "8274d993a2af1e5c4e51e366ce622ebef61aee26141d7a807c16cd54790c1223",
+      "origin": "disabled-optional-manifest"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/_template/SKILL-TEMPLATE.md",
+      "bytes": 1632,
+      "sha256": "4c50f23093de262e5332265f0832ac11a6cba26c6b5373e8d4b16058e70b6df9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/backend-api-engineering/SKILL.md",
+      "bytes": 3794,
+      "sha256": "87617f158bcc9202f0673f40fa0bbade1d12d9ea3cb3ff1d4cb71affb50cc905",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/backend-api-engineering/agents/openai.yaml",
+      "bytes": 315,
+      "sha256": "bcfdf7e11763599739ddc969af3e52621f1280aa8a0c37d72910a9f524e0facf",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/bug-fixer/SKILL.md",
+      "bytes": 852,
+      "sha256": "57e010004cba6b476d6cb04955f18f3392618e44e5a6d7bdac0d707f6d0a4dd1",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/bug-fixer/agents/openai.yaml",
+      "bytes": 307,
+      "sha256": "78ed8a4bd6c79e2a1be76aa293d6e294ad747c4a34229997b8e7cc32ddae8262",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/cavecrew/SKILL.md",
+      "bytes": 1412,
+      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/cavecrew/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "2fe75871af8dd34eeb834300326363321f041accec469b012abe4536f2859151",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-commit/SKILL.md",
+      "bytes": 1265,
+      "sha256": "2b32541f22e7f0505222a5b848126222438e256660bbdb06ca468d05d56242a8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-commit/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "528337c58b6946d60e818b6989e0a9bd41bcd19a4d19e242ba00a5a3d2246ea4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/SKILL.md",
+      "bytes": 1727,
+      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "9bc4d9181f9465af154fc98017aa00edfe2352751e74af8284ed237377480f8e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/__init__.py",
+      "bytes": 224,
+      "sha256": "429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/__main__.py",
+      "bytes": 30,
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/benchmark.py",
+      "bytes": 2425,
+      "sha256": "84a5a94bebcce03c9dc4a70333f120f03e11075bce9298e1e74b95594e142d43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/cli.py",
+      "bytes": 2089,
+      "sha256": "17edb6b425adc0ea04e35f1e90dfe318ba4232a1b815c5ff7d6cff7d574efea6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/compress.py",
+      "bytes": 13146,
+      "sha256": "9537671f5b8bf81bfe99078666948a93b5a5f1ae07d2f7bc3f085fe1a6b408c0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/detect.py",
+      "bytes": 4064,
+      "sha256": "7ab164dbcbc0b60e04d7f00257e2e691ce75a048f238f9a789c0b890a053f12b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-compress/scripts/validate.py",
+      "bytes": 5752,
+      "sha256": "8b9e752b70868f6e03b3d7e76de19dd6b4ac92dad50522992738340e9916dc0d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-help/SKILL.md",
+      "bytes": 1479,
+      "sha256": "2271e24a0961d5e1de567122b2dbc4c7b85dfb572da72e6a0fa4ceae30b96052",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-help/agents/openai.yaml",
+      "bytes": 281,
+      "sha256": "1d87551f5996c64e33dd0e1df62abdf7f230230be265acb3488c3f6bd95ed7fe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-review/SKILL.md",
+      "bytes": 1260,
+      "sha256": "96ff3bf47f83ca55ca946e85715160c4db9afc73ffea90a78d6f29792be7b41f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman-review/agents/openai.yaml",
+      "bytes": 298,
+      "sha256": "9554160b950cafa538c5f4b1b63629bc2e646c44348533ad9d8faabf7734021f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman/SKILL.md",
+      "bytes": 2688,
+      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/caveman/agents/openai.yaml",
+      "bytes": 293,
+      "sha256": "6f43c9f4d77114b5576b148b4e566429f4ba51ccfe0e39b2e491074ee0c4a25b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/code-review/SKILL.md",
+      "bytes": 5483,
+      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/code-review/agents/openai.yaml",
+      "bytes": 309,
+      "sha256": "7385f431da5393432d76af223714ed131a07767e2e91e35ef099292552fc89ff",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/database-change-safety/SKILL.md",
+      "bytes": 4959,
+      "sha256": "cadddc2b8da20d4b9085f67b1af528c6cb4ca1880bf985ca0365ee57273ccfe4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/database-change-safety/agents/openai.yaml",
+      "bytes": 335,
+      "sha256": "a80a5f8d5780758730f589847cc9cd375f7d5278d100d2b0d3d94e93be20f145",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/delivery-operations/SKILL.md",
+      "bytes": 5483,
+      "sha256": "23255f8a2d746f270e8d25a318992a3ab4209c6dd15c91e29e3d9f4976457ac7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/delivery-operations/agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "a33f8312c75568e99913c2124cb112c71b498b6df25afb58ca724973e1f5026f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/design-brief-builder/SKILL.md",
+      "bytes": 1021,
+      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/design-brief-builder/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "dfa92942f0748ab2faa327eb1bdf3b49c7c505c4b6ce203fe60c468c3ac36eb0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/design-maker/SKILL.md",
+      "bytes": 938,
+      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/design-maker/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "fa24407c60bb83cc0083086c9fa675d99efc4f9d8b2f355cc83e4a0c7aa2d8bc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/dev-builder/SKILL.md",
+      "bytes": 4180,
+      "sha256": "95209594612e5e5a9ec958eea8ec4d0e10f3c03bcda5b387fd65905cb31b457e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/dev-builder/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "bb2ba8e7f411a1d928f26130ef075afdbd9f81ccf14d40cb7a00ef5100d04302",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/dev-planner/SKILL.md",
+      "bytes": 4805,
+      "sha256": "256a28867261826e562789eb3ffb713182d50f96fc8db629a93b49a03cb5963b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/dev-planner/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "43f9c8c7490ee62e5f86eda12ca918617e87c7d268ad5a8584c4560e4e77b003",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/evolution-engine/SKILL.md",
+      "bytes": 3010,
+      "sha256": "007c8b02a3914e8153fc1b4e00f9c4800e4680730134b30ac6386a0bff0d554f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/evolution-engine/agents/openai.yaml",
+      "bytes": 323,
+      "sha256": "066b9cfd8944132d6be69cd7d454bd6fa3643daa44dff674668c5a886f9d8bdd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/frontend-engineering/SKILL.md",
+      "bytes": 2241,
+      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/frontend-engineering/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "6cb74968117416eff455add83f4cf739d4975a00e86fb6bbc91d7bde797d4759",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/goal-creator/SKILL.md",
+      "bytes": 1728,
+      "sha256": "14fdb6e3ee3443b3e0bafb406fd734f26796603f2c72bb0e3dd71c561ce24cca",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/goal-creator/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "7df973ac22f9ae7c50da84221aa54bc361c216ba6214d8d4efc705c5effa8a52",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-audit/SKILL.md",
+      "bytes": 1579,
+      "sha256": "84fa7e8d5c03ab8f8416bada48d438d3b3c94ae09a0d67cef10d0c6347253ec9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-audit/agents/openai.yaml",
+      "bytes": 327,
+      "sha256": "e97015552b787c71aa1ed952e1675b32a359537faf8a08b7c0c1b477d25b5c1c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-debt/SKILL.md",
+      "bytes": 1791,
+      "sha256": "43b7d54fb204f4c06694e81a7bde6df2a63405f596d98c82d27cb909cbe63a1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-debt/agents/openai.yaml",
+      "bytes": 314,
+      "sha256": "ba1c9a5fccb805eeb4bf980ea4c1b15a28985ce5a47076b3eccd7343c9bd40df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-gain/SKILL.md",
+      "bytes": 1966,
+      "sha256": "05acf61848d5648ea2a14cb97f28c3326c0c178899701511e4af5aeb4c343e1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-gain/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "fd97c4e75f5b50c1430221dd9cd1c5959e447512951e973d7035458108c2c730",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-help/SKILL.md",
+      "bytes": 2647,
+      "sha256": "7bf120f611eeea50d9268748ad4c0a791acf64ea487965dd9e75872b0e1eabd9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-help/agents/openai.yaml",
+      "bytes": 294,
+      "sha256": "b9d5ef1a404a46ceb61c3a5132d890d57ba1f0aa892a555640cfd65e10676a64",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-review/SKILL.md",
+      "bytes": 2213,
+      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail-review/agents/openai.yaml",
+      "bytes": 332,
+      "sha256": "27c45b872ade9c51b16bbf9543e96cd98d549c75efc2e4423db98799d449531e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail/SKILL.md",
+      "bytes": 6460,
+      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/ponytail/agents/openai.yaml",
+      "bytes": 295,
+      "sha256": "32bc816d3979d5b4e6e7a69f25b0e47f2f44afe9c312c0c9ec0fde57c551246b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/product-spec-builder/SKILL.md",
+      "bytes": 1045,
+      "sha256": "e09eaca98a2e1e1d04cac4de37603eea263e8d09e9f55024609a407adc94c4ae",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/product-spec-builder/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "bf768d2201e204ec7079eccf08a43b3344b3cb7e900f739f7abe4a0146426739",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/project-hygiene/SKILL.md",
+      "bytes": 10461,
+      "sha256": "c5f08c8b156cf271235cd7681ad371847cb16bca604a7e7486e12835c1735f0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/project-hygiene/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "487b8ebcbded89494dea8ab45d07f44b49e211e64a3dc0eca6e327a0a8c594bd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/release-builder/SKILL.md",
+      "bytes": 1484,
+      "sha256": "c45b140723673966d369c2cbf8fe6d537d774069a3c8d29df17f3b09ad15c369",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/release-builder/agents/openai.yaml",
+      "bytes": 313,
+      "sha256": "c4cdfb5325ea461c32471d8425b2cdd6a32238f9aaeaa8e3a346d106030d2293",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/skill-builder/SKILL.md",
+      "bytes": 1917,
+      "sha256": "1d813a927a74c9233218d60c108b157b9df8afbd065af3d52a2022fe2a2019ab",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/skill-builder/agents/openai.yaml",
+      "bytes": 321,
+      "sha256": "d71001a032b87ca87c1f2e32c951d02ac23ef60d82c12517c06bb0c1e9deeaf6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/test-engineering/SKILL.md",
+      "bytes": 4235,
+      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/skills/test-engineering/agents/openai.yaml",
+      "bytes": 342,
+      "sha256": "d1dd2b9a84ee64bfc7d7c9b883721008ea7370b37e7ba97811147c9a26761bb8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.agents/task-skill-mapping.json",
+      "bytes": 17278,
+      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Claude-Code适配/.claude/EVOLUTION.md",
+      "bytes": 1432,
+      "sha256": "d181df88af2d7e7a5697359ad6f8a8882cc281fa0cb27ee403b2662c95045d58",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/browser-qa.md",
+      "bytes": 3250,
+      "sha256": "35d3c7448ef6fbd70b86a8099783677119a2fd4aa8f02c32ed0240625303b127",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/cavecrew-builder.md",
+      "bytes": 781,
+      "sha256": "6f22f3a0dd0122dd0a4ad9b4c78b2eb6496454d3cf1d32ab2d99102a31007bed",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/cavecrew-investigator.md",
+      "bytes": 821,
+      "sha256": "0e9c3f7fa5970d063571d9bb1bc1d25140ed00dc5e55fb0805de57226ccdce3f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/cavecrew-reviewer.md",
+      "bytes": 872,
+      "sha256": "f0c288e500e468bf92dfa1518701a10db0a95dedbbd462b15a89c80d49f71cce",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/code-reviewer.md",
+      "bytes": 1168,
+      "sha256": "60d5c1d3e085fc153485dbd8119e25641fda406c8024a17e71edaca20a718665",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/database-reviewer.md",
+      "bytes": 1767,
+      "sha256": "c383d9b0576316fb337770e505176f209f7410540b6365e83190d3b7090e83c5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/evolution-runner.md",
+      "bytes": 1069,
+      "sha256": "286815ec141ec2d3da4ceacc09396fadb876d9c14e46e9c00884d503948d970a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/agents/release-verifier.md",
+      "bytes": 3299,
+      "sha256": "31c22f9a6730f2b096435181190a84a166ae970de211b6a4e2dbdbaf02bf9261",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/evolution/proposals.md",
+      "bytes": 111,
+      "sha256": "83430ea2d0840f67d5d8cca7dc7f809fe58bd4788651927ca119139181bb7a3c",
+      "origin": "empty-evolution-template"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/auto-push.sh",
+      "bytes": 2533,
+      "sha256": "044fd3a99f9b52c16bc09027931bb1b33d5582f0c8bdd60eed29ece96918dc0f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/check-evolution.sh",
+      "bytes": 1271,
+      "sha256": "1ad150f8b7d86a043530ff429b7ad3f4ed8d07f1b0ccf3cd5987f29cbe2887cc",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/detect-feedback-signal.sh",
+      "bytes": 2019,
+      "sha256": "4e193a08b707e9d6489c75625f5131b30379bbd2d0c650aa8df6de9c9d5e362a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/hook-runner.cjs",
+      "bytes": 36270,
+      "sha256": "d7aa29ad69b7161cd12f9b24c20fffcc66f5d010166caca282f990c9f8960783",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/mark-review-needed.sh",
+      "bytes": 2120,
+      "sha256": "db75926220cda55c0c12571f8f04f201941346f9be84ce3372f9783c1203c04e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/pre-commit-check.sh",
+      "bytes": 2349,
+      "sha256": "3be91195f41d21b0cb459dc9d44fa3c5fea9160ed889f95cc2d47d1ea9cc6e92",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/stop-gate.sh",
+      "bytes": 1747,
+      "sha256": "20facd824a2dfa6dd2b7283bf2b22d445f810d0ff55b06c4c8655167b317c89d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/task-state.cjs",
+      "bytes": 3973,
+      "sha256": "ad79df246654e65cb44cdccfdce1e06759a15615cd44dca42bf56c1fd76a6587",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/hooks/task-state.sh",
+      "bytes": 193,
+      "sha256": "58a3840131d79dea650d4e4b52b27e516cab4ebb49b6df001ce997ba84daad9e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/settings.json",
+      "bytes": 3780,
+      "sha256": "111f37e9d75a1b8580034e2f988b818375ffa9c2231d4e714a7def61703b21b7",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/backend-api-engineering/SKILL.md",
+      "bytes": 676,
+      "sha256": "63e10dcde32f9be8482bb0603afa712f98ae53ec8d1164f26b58872fa5c05cd5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/bug-fixer/SKILL.md",
+      "bytes": 368,
+      "sha256": "9b42ba10d6f8d7d3531a11e6a14ebfbfa513926023371b275ee060d4e18a0c92",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/cavecrew/SKILL.md",
+      "bytes": 465,
+      "sha256": "f6a3f8b4d41ca0ada3fb22a95b46d09f60454f84e1d13f44752eda38f8da5db0",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/caveman-commit/SKILL.md",
+      "bytes": 457,
+      "sha256": "66eb767ba1d6711f0c157f3b0dfce8b0d3f6be1f10528931dfe523db838d8b10",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/caveman-compress/SKILL.md",
+      "bytes": 520,
+      "sha256": "83adb8b3a6429a501c1f8759c7413a5baa8aa533d6bdb3c6a9f869a4adf528ce",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/caveman-help/SKILL.md",
+      "bytes": 443,
+      "sha256": "619dfe21adc73fb4d1bce47f2b371d3f0eddad6ba89c728178c952750503b4e0",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/caveman-review/SKILL.md",
+      "bytes": 379,
+      "sha256": "1f257653ccd8e5a8307c5786bcdfdf9c2f17941109510dbeed6265c61b45db3b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/caveman/SKILL.md",
+      "bytes": 549,
+      "sha256": "168a993ce6f78d02ede1ea100a3e88d746ca625dbe25534b13a5f31fdcafb7d5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/code-review/SKILL.md",
+      "bytes": 409,
+      "sha256": "0d04956025522bde90142370e83eb76f0745a65ae55d1f942149226836f2252c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/database-change-safety/SKILL.md",
+      "bytes": 658,
+      "sha256": "058afdccb4e049b852e28a84a2f22c19c65385eec3c91520eb6b4aa5429457c7",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/delivery-operations/SKILL.md",
+      "bytes": 445,
+      "sha256": "86fef3ab103d1e7b545678c7c8f9acab6ab7430c211a1d8145000fad5739b16a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/design-brief-builder/SKILL.md",
+      "bytes": 388,
+      "sha256": "b02e7f238d95c5eb073b17af75b503c4738d9e035511679380c4bcd46e208a3e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/design-maker/SKILL.md",
+      "bytes": 371,
+      "sha256": "4a028ba6cd37dbd123847cb943f150634bd527d135d94eeb9fe707b4ef2eae6d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/dev-builder/SKILL.md",
+      "bytes": 497,
+      "sha256": "3b365d495a322da5f2f807e40612d7f5d8fb4e6035cf47a6fae91511fe0e9367",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/dev-planner/SKILL.md",
+      "bytes": 399,
+      "sha256": "6b0a75dc2b5d70ceb77b7bf1482c1c4755faba4fa2f23e6deda9e1602731b626",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/evolution-engine/SKILL.md",
+      "bytes": 430,
+      "sha256": "bd83b4dc0de20ae5d5a1ab8b009a3b8ec673aebdbbeeb98af18e9c94bf48a482",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/frontend-engineering/SKILL.md",
+      "bytes": 533,
+      "sha256": "2b74718c60bbe202962f42068f4f24ee2c3d541f408f22beec7f9e954dd23fbe",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/goal-creator/SKILL.md",
+      "bytes": 367,
+      "sha256": "b97b37ec59f50c89290cbc082b0b06fa6d7371bddd0dd67f26ec0271c34f822d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail-audit/SKILL.md",
+      "bytes": 427,
+      "sha256": "53259b48af59a332aca8a4948087a6e986438d96ae5914c59074af997290377f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail-debt/SKILL.md",
+      "bytes": 642,
+      "sha256": "bb4543933e129536fd683ebcb6db92e94fbc81f0c0bb20c633d9376c682922ed",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail-gain/SKILL.md",
+      "bytes": 594,
+      "sha256": "28bf428d3f141defd8a06da3846b9bfa38bb854060a50dd61f85b44688b00242",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail-help/SKILL.md",
+      "bytes": 447,
+      "sha256": "ad227570579ea8866f1fb61cd72021c7ea651cc8316b0395d84129a006c87e9d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail-review/SKILL.md",
+      "bytes": 439,
+      "sha256": "c5ecd4c090be2dc2cf0b31cbc9a5203af8f05f56fbe58c092578c6ecce155d1f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/ponytail/SKILL.md",
+      "bytes": 814,
+      "sha256": "21b8188147873b2bd8006f80e2126135c6eee55c064e5bf59468dd1ff421ed3a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/product-spec-builder/SKILL.md",
+      "bytes": 418,
+      "sha256": "1ce0ee1c6b3cd66e77961d2ff8e80c110664d5f5ceb2950a677ccf15d74cb7ad",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/project-hygiene/SKILL.md",
+      "bytes": 521,
+      "sha256": "7a5f7d5b72122cdee7fde5ae787f1191ee5352ea2af06c48e2f313bf0468b01d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/release-builder/SKILL.md",
+      "bytes": 458,
+      "sha256": "d348771ebde3c8cdff8b40a7cb192b6184fc6b96c236fcd9d47ac02d51268297",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/skill-builder/SKILL.md",
+      "bytes": 351,
+      "sha256": "8736060708844bf19bb5c088f5fa1eba4d7b4534e9248fb286aab789ec0b0e7b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/skills/test-engineering/SKILL.md",
+      "bytes": 470,
+      "sha256": "42db61c8fac757913e96b077ceba910cece9557a0b9b1d41a992de209c41102c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/.claude/state/active-task.schema.json",
+      "bytes": 883,
+      "sha256": "785436b70341838b10c88eade07ef8c346aaa6c8042bbe2de1f251658b7f1c9f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/CAVEMAN-LICENSE",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Claude-Code适配/CLAUDE.md",
+      "bytes": 5932,
+      "sha256": "cda94fdf6d313b65eef801ad58c4aa56f1f40f99fd5c26a816566d746dc61738",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Claude-Code适配/PONYTAIL-LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Claude-Code适配/commands/caveman-commit.toml",
+      "bytes": 345,
+      "sha256": "e6c70ea235863492fce6b7b1af8b0b536de2c8c2084bf53fa34cc02b487a3878",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/caveman-compress.toml",
+      "bytes": 308,
+      "sha256": "e41260c50b8b9b4453d2b8bfc56e17dfbec563150fc3b7c5246810f9d748c3d8",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/caveman-help.toml",
+      "bytes": 332,
+      "sha256": "42adb840f5aa9e3d118787bd46069ce3fd6f1fe6607fd46991aa57b62d803f0c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/caveman-review.toml",
+      "bytes": 281,
+      "sha256": "0839b171202b5c468faf9eeb179ad736a401e59d3024f15ce3290ecc426a5b1d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/caveman.toml",
+      "bytes": 317,
+      "sha256": "627dcf84c7fd488678a53dc8538cb8c44e8775116583c97a979e1c9c939bab11",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail-audit.toml",
+      "bytes": 635,
+      "sha256": "d827423227a61d76afd18030b98acba4c6f30762489c5d3102002b7c71daed71",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail-debt.toml",
+      "bytes": 750,
+      "sha256": "721db3b445568032881a2f204033af17c847086cb852d173465c85ce9fde325c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail-gain.toml",
+      "bytes": 953,
+      "sha256": "08a0614c32f552d79ad051bb06b79af08e7b745541aa24a62e8ebbadef1e0e1b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail-help.toml",
+      "bytes": 1130,
+      "sha256": "3604d73daa8153f9d49799a706b6d71420e905ddda8d98ea3125249cd45f0887",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail-review.toml",
+      "bytes": 544,
+      "sha256": "2bd6392a4b6ec6607cdbf9c5951ecd812cef2499e177802028e655e7370084a3",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/commands/ponytail.toml",
+      "bytes": 531,
+      "sha256": "2d0b0b879efd4dc323c28da04d23afccbd72201c60be74e59e51953cd7160b70",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/scripts/apply-to-project.ps1",
+      "bytes": 588,
+      "sha256": "818d21f3f492d381f756459c5cb4646a4bc826fde4e1a705f946e1c4949b0c89",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Claude-Code适配/使用说明.md",
+      "bytes": 821,
+      "sha256": "f84fda6821a5d9af7901e3f118b90bb72ff8a46f264d67707a76d7c038a3da96",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "Codex适配/.agents/KNOWLEDGE_INDEX.md",
+      "bytes": 15072,
+      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/capability-architecture.json",
+      "bytes": 2532,
+      "sha256": "411c96c918f44cf7248a43d6c9ff0555fdf2d0ae626831d3b73f0f4d4d644ee6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/evals/capability-routing.json",
+      "bytes": 6553,
+      "sha256": "61c9ba89e5c68502b5b23cbf8ffe1fff2b80937db99cbe4abe2e45e32681c706",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/evals/domain-routing.json",
+      "bytes": 3948,
+      "sha256": "b5356914e0b37c3f3061670da1abc6177b24930b54e0a8d9f8c88cac8a36d3b0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/evals/skill-routing.json",
+      "bytes": 30455,
+      "sha256": "18735079af7bbb4d10d8d52ae57e438aabbf9cbaeba11af98b6b919e68339275",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/mcp/catalog.json",
+      "bytes": 153,
+      "sha256": "952fa3cd1bd9008f829551ca229d0d91dd10611dfd7b40ed0fb277af6a3269c7",
+      "origin": "disabled-catalog"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T01-Requirement-Clarification.md",
+      "bytes": 632,
+      "sha256": "c271d7c14b747c53268862b4ef8fd048a1b1e546ba4924bbbe7b7dd8f600b89f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T02-Feature-Implementation.md",
+      "bytes": 10176,
+      "sha256": "8112deabdb44f3ec98d9e4f4ff425e3d9cec11477359b09a9fb353ccddc2f41a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T03-Bug-Reproduction.md",
+      "bytes": 538,
+      "sha256": "8ecf2046ac37abee93a1555549bb84acda58fd239c0b411389cd7eb485258490",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T04-Refactor-With-Safety.md",
+      "bytes": 493,
+      "sha256": "a66656cc8eff353275f1712c6f1840581e9939e5d676243382674010ae1943c6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T05-Unit-Test-Generation.md",
+      "bytes": 484,
+      "sha256": "c6ab190764b46244fabf959b772149726b0c5f3cee5511e58ad9df899de5e4d7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T06-Integration-Test-Plan.md",
+      "bytes": 472,
+      "sha256": "1ec85b123eaafaa5c93d5741ab42c75c9cd75f6d38df183eef2d32917f10a027",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T07-Code-Review.md",
+      "bytes": 483,
+      "sha256": "76530d38c57c28d36a580bcabbd0a11fb01cda54dc47d2c27b3ce7f47d5b9b3c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T08-Architecture-Decision.md",
+      "bytes": 547,
+      "sha256": "8719085125d82da0c1716e5d9874e300d53dc0216d215a48120cf75e68e21bfe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T09-API-Contract-Design.md",
+      "bytes": 423,
+      "sha256": "7c5384af9d68e96cf463a42560002507c936920595baf489f8d74c300102fd7f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T10-SQL-Query-Optimization.md",
+      "bytes": 462,
+      "sha256": "f5267a7b02ed298123bd31f304b757bb3a4907d13104f74dddddf32b216c677e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T11-Security-Review.md",
+      "bytes": 411,
+      "sha256": "f3b85d8d8b5f653964c502fd6d0569594eec525e305dfeb6ff8fed353b7e36e7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T12-Performance-Optimization.md",
+      "bytes": 439,
+      "sha256": "40f3a787eab475521b234106dc2e7acd56e97caf25943f9922c601f63fd685fd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T13-Legacy-Code-Understanding.md",
+      "bytes": 386,
+      "sha256": "50282464839855d074b9c6b7576851f59c7d5e6d4e7d0f443f7ab955d289d329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T14-Documentation-Generation.md",
+      "bytes": 382,
+      "sha256": "8d8c69e2bc355f2479f02a88885be4543cb1dc88616bb771f848b4e0bd0020da",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T15-Project-Hygiene.md",
+      "bytes": 1114,
+      "sha256": "7fe2965667199191ced84c901849f33847c58133285210c94350df6f73b22b5f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T16-Capability-Orchestration.md",
+      "bytes": 1067,
+      "sha256": "ca9405d0c1b1733f556c4f3deb5cb176c41d129d95e81e2bd35aa4a43c38cfd4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T17-Frontend-Engineering.md",
+      "bytes": 793,
+      "sha256": "66811e0a6ef8b05338a04dc590c7e8894f4d3990bb535742c316681e7aba559c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T18-Backend-API-Engineering.md",
+      "bytes": 633,
+      "sha256": "7bb009dd7b008a4b769282f52c4322c4885d61c7cde7e1eb2ae669b135f377e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T19-Database-Change-Safety.md",
+      "bytes": 713,
+      "sha256": "ae0a747a641c4373276eec793cb8d8b5a86037eb411f70416072688976b1f108",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T20-Test-Engineering.md",
+      "bytes": 1075,
+      "sha256": "91a0bdabd2c9db4663c03c5244a3d8828ae41cc287555db7a7fce9348b4f8e43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/prompts/T21-Delivery-Operations.md",
+      "bytes": 738,
+      "sha256": "b0fc50806477dc5f9238e74a8097acd0016f90cb0eb430c8ffa16ef7d002ab8a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/rules/capability-routing.md",
+      "bytes": 3062,
+      "sha256": "a9476849beee422f35396cf538cc233f452034e859bf5a0f6875966496fdd329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/rules/delivery-safety.md",
+      "bytes": 1864,
+      "sha256": "38221ed17ccaf13f9fe732b27996129081349ac7a83a48ea293900d1321ec2b8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/rules/domain-engineering.md",
+      "bytes": 3220,
+      "sha256": "70a8a5cca8464dac4dc45038904dfa95806b425425ba4c2ae86ea804b3970991",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/rules/mcp.md",
+      "bytes": 5468,
+      "sha256": "db79e73a0c5f570538ba9831b09784fed1d8d8af48e330cc3776194c866434e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/rules/ponytail.md",
+      "bytes": 2490,
+      "sha256": "98da99ea9c2e87a4c8a47e712ba470ace6b7bddfeca4de322c59f255ce99e7dc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/antigravity-layout.cjs",
+      "bytes": 8569,
+      "sha256": "47e69bdf6f9647b0b63ae41e496d7fbc5b5e217ec507b460e1db6cbf5fd6d174",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/apply-codex-template.cjs",
+      "bytes": 1055,
+      "sha256": "fd520cc9fa70d087463b0936c78642b8cd857a3010687876bfa434edd8bccc4f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/audit-skill-triggers.cjs",
+      "bytes": 3460,
+      "sha256": "e28e31910611c77f7b5a94f21649ac964a4d834b7124e200e3e1542e0dcf991d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/check-installed-layout.cjs",
+      "bytes": 6641,
+      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/client-smoke.cjs",
+      "bytes": 12952,
+      "sha256": "560721179bf60228c4f5634dacb0c12dac3c790d561dd46562fd547cff1e0d79",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/detect-project-checks.cjs",
+      "bytes": 5137,
+      "sha256": "fc0a8e3e6d255ba8c55715a2a9dd32041b52f0f45754581d508daa183643f636",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/enable-optional-skills.cjs",
+      "bytes": 6486,
+      "sha256": "1ff49b08fa56dff01bee28f51895bcbf62c779487090d937e6dae003952c3662",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/scan-root-hygiene.cjs",
+      "bytes": 10404,
+      "sha256": "f9213e8220e43569a879c53bbf449c4e671815ea82600fd7fff2f0498888442e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/scan-root-hygiene.mjs",
+      "bytes": 124,
+      "sha256": "0751205fcbe15ce1e7212d7172be7d002269cd794b1767a45be6ea519a3dd5af",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/scripts/validate-template.mjs",
+      "bytes": 1452,
+      "sha256": "f2a785176234ca114e862743aed556d8058f8612caa25cb2bf6a892df20a7b17",
+      "origin": "portable-source-validator"
+    },
+    {
+      "path": "Codex适配/.agents/skills-optional/README.md",
+      "bytes": 281,
+      "sha256": "c1bb869cbdcfc7bded051859f0dfc5ae4b0c569986a001581b500d5b95ed2573",
+      "origin": "export-profile-note"
+    },
+    {
+      "path": "Codex适配/.agents/skills-optional/manifest.json",
+      "bytes": 234,
+      "sha256": "8274d993a2af1e5c4e51e366ce622ebef61aee26141d7a807c16cd54790c1223",
+      "origin": "disabled-optional-manifest"
+    },
+    {
+      "path": "Codex适配/.agents/skills/_template/SKILL-TEMPLATE.md",
+      "bytes": 1632,
+      "sha256": "4c50f23093de262e5332265f0832ac11a6cba26c6b5373e8d4b16058e70b6df9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/backend-api-engineering/SKILL.md",
+      "bytes": 3794,
+      "sha256": "87617f158bcc9202f0673f40fa0bbade1d12d9ea3cb3ff1d4cb71affb50cc905",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/backend-api-engineering/agents/openai.yaml",
+      "bytes": 315,
+      "sha256": "bcfdf7e11763599739ddc969af3e52621f1280aa8a0c37d72910a9f524e0facf",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/bug-fixer/SKILL.md",
+      "bytes": 852,
+      "sha256": "57e010004cba6b476d6cb04955f18f3392618e44e5a6d7bdac0d707f6d0a4dd1",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/bug-fixer/agents/openai.yaml",
+      "bytes": 307,
+      "sha256": "78ed8a4bd6c79e2a1be76aa293d6e294ad747c4a34229997b8e7cc32ddae8262",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/cavecrew/SKILL.md",
+      "bytes": 1412,
+      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/cavecrew/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "2fe75871af8dd34eeb834300326363321f041accec469b012abe4536f2859151",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-commit/SKILL.md",
+      "bytes": 1265,
+      "sha256": "2b32541f22e7f0505222a5b848126222438e256660bbdb06ca468d05d56242a8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-commit/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "528337c58b6946d60e818b6989e0a9bd41bcd19a4d19e242ba00a5a3d2246ea4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/SKILL.md",
+      "bytes": 1727,
+      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "9bc4d9181f9465af154fc98017aa00edfe2352751e74af8284ed237377480f8e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/__init__.py",
+      "bytes": 224,
+      "sha256": "429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/__main__.py",
+      "bytes": 30,
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/benchmark.py",
+      "bytes": 2425,
+      "sha256": "84a5a94bebcce03c9dc4a70333f120f03e11075bce9298e1e74b95594e142d43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/cli.py",
+      "bytes": 2089,
+      "sha256": "17edb6b425adc0ea04e35f1e90dfe318ba4232a1b815c5ff7d6cff7d574efea6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/compress.py",
+      "bytes": 13146,
+      "sha256": "9537671f5b8bf81bfe99078666948a93b5a5f1ae07d2f7bc3f085fe1a6b408c0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/detect.py",
+      "bytes": 4064,
+      "sha256": "7ab164dbcbc0b60e04d7f00257e2e691ce75a048f238f9a789c0b890a053f12b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-compress/scripts/validate.py",
+      "bytes": 5752,
+      "sha256": "8b9e752b70868f6e03b3d7e76de19dd6b4ac92dad50522992738340e9916dc0d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-help/SKILL.md",
+      "bytes": 1479,
+      "sha256": "2271e24a0961d5e1de567122b2dbc4c7b85dfb572da72e6a0fa4ceae30b96052",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-help/agents/openai.yaml",
+      "bytes": 281,
+      "sha256": "1d87551f5996c64e33dd0e1df62abdf7f230230be265acb3488c3f6bd95ed7fe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-review/SKILL.md",
+      "bytes": 1260,
+      "sha256": "96ff3bf47f83ca55ca946e85715160c4db9afc73ffea90a78d6f29792be7b41f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman-review/agents/openai.yaml",
+      "bytes": 298,
+      "sha256": "9554160b950cafa538c5f4b1b63629bc2e646c44348533ad9d8faabf7734021f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman/SKILL.md",
+      "bytes": 2688,
+      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/caveman/agents/openai.yaml",
+      "bytes": 293,
+      "sha256": "6f43c9f4d77114b5576b148b4e566429f4ba51ccfe0e39b2e491074ee0c4a25b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/code-review/SKILL.md",
+      "bytes": 5483,
+      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/code-review/agents/openai.yaml",
+      "bytes": 309,
+      "sha256": "7385f431da5393432d76af223714ed131a07767e2e91e35ef099292552fc89ff",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/database-change-safety/SKILL.md",
+      "bytes": 4959,
+      "sha256": "cadddc2b8da20d4b9085f67b1af528c6cb4ca1880bf985ca0365ee57273ccfe4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/database-change-safety/agents/openai.yaml",
+      "bytes": 335,
+      "sha256": "a80a5f8d5780758730f589847cc9cd375f7d5278d100d2b0d3d94e93be20f145",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/delivery-operations/SKILL.md",
+      "bytes": 5483,
+      "sha256": "23255f8a2d746f270e8d25a318992a3ab4209c6dd15c91e29e3d9f4976457ac7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/delivery-operations/agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "a33f8312c75568e99913c2124cb112c71b498b6df25afb58ca724973e1f5026f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/design-brief-builder/SKILL.md",
+      "bytes": 1021,
+      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/design-brief-builder/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "dfa92942f0748ab2faa327eb1bdf3b49c7c505c4b6ce203fe60c468c3ac36eb0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/design-maker/SKILL.md",
+      "bytes": 938,
+      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/design-maker/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "fa24407c60bb83cc0083086c9fa675d99efc4f9d8b2f355cc83e4a0c7aa2d8bc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/dev-builder/SKILL.md",
+      "bytes": 4180,
+      "sha256": "95209594612e5e5a9ec958eea8ec4d0e10f3c03bcda5b387fd65905cb31b457e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/dev-builder/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "bb2ba8e7f411a1d928f26130ef075afdbd9f81ccf14d40cb7a00ef5100d04302",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/dev-planner/SKILL.md",
+      "bytes": 4805,
+      "sha256": "256a28867261826e562789eb3ffb713182d50f96fc8db629a93b49a03cb5963b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/dev-planner/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "43f9c8c7490ee62e5f86eda12ca918617e87c7d268ad5a8584c4560e4e77b003",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/evolution-engine/SKILL.md",
+      "bytes": 3010,
+      "sha256": "007c8b02a3914e8153fc1b4e00f9c4800e4680730134b30ac6386a0bff0d554f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/evolution-engine/agents/openai.yaml",
+      "bytes": 323,
+      "sha256": "066b9cfd8944132d6be69cd7d454bd6fa3643daa44dff674668c5a886f9d8bdd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/frontend-engineering/SKILL.md",
+      "bytes": 2241,
+      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/frontend-engineering/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "6cb74968117416eff455add83f4cf739d4975a00e86fb6bbc91d7bde797d4759",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/goal-creator/SKILL.md",
+      "bytes": 1728,
+      "sha256": "14fdb6e3ee3443b3e0bafb406fd734f26796603f2c72bb0e3dd71c561ce24cca",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/goal-creator/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "7df973ac22f9ae7c50da84221aa54bc361c216ba6214d8d4efc705c5effa8a52",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-audit/SKILL.md",
+      "bytes": 1579,
+      "sha256": "84fa7e8d5c03ab8f8416bada48d438d3b3c94ae09a0d67cef10d0c6347253ec9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-audit/agents/openai.yaml",
+      "bytes": 327,
+      "sha256": "e97015552b787c71aa1ed952e1675b32a359537faf8a08b7c0c1b477d25b5c1c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-debt/SKILL.md",
+      "bytes": 1791,
+      "sha256": "43b7d54fb204f4c06694e81a7bde6df2a63405f596d98c82d27cb909cbe63a1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-debt/agents/openai.yaml",
+      "bytes": 314,
+      "sha256": "ba1c9a5fccb805eeb4bf980ea4c1b15a28985ce5a47076b3eccd7343c9bd40df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-gain/SKILL.md",
+      "bytes": 1966,
+      "sha256": "05acf61848d5648ea2a14cb97f28c3326c0c178899701511e4af5aeb4c343e1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-gain/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "fd97c4e75f5b50c1430221dd9cd1c5959e447512951e973d7035458108c2c730",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-help/SKILL.md",
+      "bytes": 2647,
+      "sha256": "7bf120f611eeea50d9268748ad4c0a791acf64ea487965dd9e75872b0e1eabd9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-help/agents/openai.yaml",
+      "bytes": 294,
+      "sha256": "b9d5ef1a404a46ceb61c3a5132d890d57ba1f0aa892a555640cfd65e10676a64",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-review/SKILL.md",
+      "bytes": 2213,
+      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail-review/agents/openai.yaml",
+      "bytes": 332,
+      "sha256": "27c45b872ade9c51b16bbf9543e96cd98d549c75efc2e4423db98799d449531e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail/SKILL.md",
+      "bytes": 6460,
+      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/ponytail/agents/openai.yaml",
+      "bytes": 295,
+      "sha256": "32bc816d3979d5b4e6e7a69f25b0e47f2f44afe9c312c0c9ec0fde57c551246b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/product-spec-builder/SKILL.md",
+      "bytes": 1045,
+      "sha256": "e09eaca98a2e1e1d04cac4de37603eea263e8d09e9f55024609a407adc94c4ae",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/product-spec-builder/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "bf768d2201e204ec7079eccf08a43b3344b3cb7e900f739f7abe4a0146426739",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/project-hygiene/SKILL.md",
+      "bytes": 10461,
+      "sha256": "c5f08c8b156cf271235cd7681ad371847cb16bca604a7e7486e12835c1735f0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/project-hygiene/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "487b8ebcbded89494dea8ab45d07f44b49e211e64a3dc0eca6e327a0a8c594bd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/release-builder/SKILL.md",
+      "bytes": 1484,
+      "sha256": "c45b140723673966d369c2cbf8fe6d537d774069a3c8d29df17f3b09ad15c369",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/release-builder/agents/openai.yaml",
+      "bytes": 313,
+      "sha256": "c4cdfb5325ea461c32471d8425b2cdd6a32238f9aaeaa8e3a346d106030d2293",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/skill-builder/SKILL.md",
+      "bytes": 1917,
+      "sha256": "1d813a927a74c9233218d60c108b157b9df8afbd065af3d52a2022fe2a2019ab",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/skill-builder/agents/openai.yaml",
+      "bytes": 321,
+      "sha256": "d71001a032b87ca87c1f2e32c951d02ac23ef60d82c12517c06bb0c1e9deeaf6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/test-engineering/SKILL.md",
+      "bytes": 4235,
+      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/skills/test-engineering/agents/openai.yaml",
+      "bytes": 342,
+      "sha256": "d1dd2b9a84ee64bfc7d7c9b883721008ea7370b37e7ba97811147c9a26761bb8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.agents/task-skill-mapping.json",
+      "bytes": 17278,
+      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Codex适配/.codex/EVOLUTION.md",
+      "bytes": 1430,
+      "sha256": "b4acd27f4435b30236d8a9a2d572ca1c97925b71e053c9b2710701ec053adc9f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/browser-qa.toml",
+      "bytes": 3163,
+      "sha256": "beea58bcd5f5f37b9c4beca03acddf64452060598c163c1ffdeb65eed7d17b4c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/cavecrew-builder.toml",
+      "bytes": 785,
+      "sha256": "f69b75542e25703467f1189070df424075ccba4cf42435c7a3fa57e0d61b4b8d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/cavecrew-investigator.toml",
+      "bytes": 762,
+      "sha256": "125dca6f799fc8e4018a339003f369d4adb4f948375eb599a51c6bcbd704b183",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/cavecrew-reviewer.toml",
+      "bytes": 811,
+      "sha256": "9544082785ac71c6423f97e2fa10ce3085a3309e150cf154b5d9d71697a47655",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/code-reviewer.toml",
+      "bytes": 795,
+      "sha256": "b81c11ac02e309d4fa58b437577f5f8639d67b54967dd37930ebe0e4a1c23e71",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/database-reviewer.toml",
+      "bytes": 1795,
+      "sha256": "cf657787dc32e96c29951fafce44b183b9065aa510d8b7d749fed33019dc28ef",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/evolution-runner.toml",
+      "bytes": 728,
+      "sha256": "d3f96005341f13786de52f9cf40a9f94e513d30517462053e93481dcf11fc65c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/agents/release-verifier.toml",
+      "bytes": 3202,
+      "sha256": "43a04993a46765cef21749ab7ce174da593d66ee632ac2c185820bfc20bc77b5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/config.toml",
+      "bytes": 602,
+      "sha256": "d7dfdcf49317f496c85ef5c4bf0fad66a3d9d304c689d983bc6e6ddb280b1d9e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/evolution/proposals.md",
+      "bytes": 111,
+      "sha256": "83430ea2d0840f67d5d8cca7dc7f809fe58bd4788651927ca119139181bb7a3c",
+      "origin": "empty-evolution-template"
+    },
+    {
+      "path": "Codex适配/.codex/hooks.json",
+      "bytes": 20278,
+      "sha256": "2afbba9edd22da1df79f012e00ff898b7c728d061b2bd0e21e89594a6fbb2640",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/auto-push.ps1",
+      "bytes": 5100,
+      "sha256": "6ea792b99beb884aa289842082180536d952fe6cde2912ff6a9f5b8fc8f2ca8b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/auto-push.sh",
+      "bytes": 3999,
+      "sha256": "ea5baf399f4a5418914897365066369082ae5fe36cfc0043296f791bc4865868",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/check-evolution.ps1",
+      "bytes": 2386,
+      "sha256": "f51df8d65f3bd453bc77bc4d11e92b7b56fad44c4fdfd078e34cc42fe1135cdd",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/check-evolution.sh",
+      "bytes": 1553,
+      "sha256": "decf543632e38246e430c70efda1d1a6cadfb410978cd12814bf6a3c7ef7785e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/check-root-hygiene.ps1",
+      "bytes": 2216,
+      "sha256": "2c0b17b775b4ca62e86cb80a0d78d42b5a3b5ebc5660fd6c40f6a277f7ef50a6",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/check-root-hygiene.sh",
+      "bytes": 1465,
+      "sha256": "bb3f5fc897c8e975a409a615b468f83be0c1394f84e133b882dbb27a72a0145f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/detect-feedback-signal.ps1",
+      "bytes": 3314,
+      "sha256": "2940b5df60f57a843be7d866b1591d5c5d3faba4346bc7085b87a8f9de61a04b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/detect-feedback-signal.sh",
+      "bytes": 2200,
+      "sha256": "da24721f549260dbfb0c5412188c0e40aaeb948ec9a5fcf3680faf3b053e9d7a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/guard-root-write.ps1",
+      "bytes": 2034,
+      "sha256": "f1fd252012a1b5f2f59e51c47c61d3faeb5b3db82d496090273a920e96dd5d7f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/guard-root-write.sh",
+      "bytes": 1240,
+      "sha256": "4dd4f9224873f849770e3a8d2fd6c9dcfe0298f7ea722cb60545268235d51b2b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/mark-review-needed.ps1",
+      "bytes": 7632,
+      "sha256": "e6e3b05095d08d619b19078b420a8d8a3698e9a6253f0db56a3d48d36b323f6f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/mark-review-needed.sh",
+      "bytes": 6161,
+      "sha256": "565c60c3c9bd15f5fe773b24eb19e71bf2ab97079dcd178ca6bbfd4fc05491c5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/patch-outside-root.cjs",
+      "bytes": 5137,
+      "sha256": "eedc382d39e27e326015dcef2f915a647544406eddc8fa9ecd2ea273f97a5e7e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/pre-tool-shell.ps1",
+      "bytes": 3153,
+      "sha256": "f66793d5f0579dfce47d65a57d5169c71d47e1905c0123653cf49183df1fa495",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/pre-tool-shell.sh",
+      "bytes": 2434,
+      "sha256": "0035f5815062c4d590c0ee080c7cde7f9dfe94614d4418e4dce07ef71da00fa9",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/stop-gate.ps1",
+      "bytes": 2614,
+      "sha256": "1c15ac71a9bcc8b4261338fcd734d48544eae89bfece0b19479fa7777ad68b65",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/stop-gate.sh",
+      "bytes": 2054,
+      "sha256": "fced743e22a5ddc200e63552686b5e7e8b62b6db031e3abda08bafd85a8c4685",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/task-state.cjs",
+      "bytes": 4327,
+      "sha256": "dac711c3af8f7c9214bddf884f72c3ca05bb3d29d102fe2876a003b21bf887b5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/task-state.ps1",
+      "bytes": 393,
+      "sha256": "f6ded44ef652f29ef4e239c56121de374a3dc30ae38bf3f1ade107f57ff591f7",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/hooks/task-state.sh",
+      "bytes": 193,
+      "sha256": "58a3840131d79dea650d4e4b52b27e516cab4ebb49b6df001ce997ba84daad9e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/rules/safety.rules",
+      "bytes": 3114,
+      "sha256": "44f2d9c78d1eb2d70cd9e218fa3305176da98bea3b47b708850e4c45eed44685",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/.codex/state/active-task.schema.json",
+      "bytes": 877,
+      "sha256": "e06116c9346e44093ac412f903a569d1002df3e631dc61d90013783eaa816773",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/AGENTS.md",
+      "bytes": 5960,
+      "sha256": "9f3dfd2de4f4bb5814f989f2bf94982a487d60aa83eae5e86f1f7edc63b38997",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Codex适配/CAVEMAN-LICENSE",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Codex适配/PONYTAIL-LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Codex适配/commands/caveman-commit.toml",
+      "bytes": 345,
+      "sha256": "e6c70ea235863492fce6b7b1af8b0b536de2c8c2084bf53fa34cc02b487a3878",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/caveman-compress.toml",
+      "bytes": 308,
+      "sha256": "e41260c50b8b9b4453d2b8bfc56e17dfbec563150fc3b7c5246810f9d748c3d8",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/caveman-help.toml",
+      "bytes": 332,
+      "sha256": "42adb840f5aa9e3d118787bd46069ce3fd6f1fe6607fd46991aa57b62d803f0c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/caveman-review.toml",
+      "bytes": 281,
+      "sha256": "0839b171202b5c468faf9eeb179ad736a401e59d3024f15ce3290ecc426a5b1d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/caveman.toml",
+      "bytes": 317,
+      "sha256": "627dcf84c7fd488678a53dc8538cb8c44e8775116583c97a979e1c9c939bab11",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail-audit.toml",
+      "bytes": 635,
+      "sha256": "d827423227a61d76afd18030b98acba4c6f30762489c5d3102002b7c71daed71",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail-debt.toml",
+      "bytes": 750,
+      "sha256": "721db3b445568032881a2f204033af17c847086cb852d173465c85ce9fde325c",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail-gain.toml",
+      "bytes": 953,
+      "sha256": "08a0614c32f552d79ad051bb06b79af08e7b745541aa24a62e8ebbadef1e0e1b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail-help.toml",
+      "bytes": 1130,
+      "sha256": "3604d73daa8153f9d49799a706b6d71420e905ddda8d98ea3125249cd45f0887",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail-review.toml",
+      "bytes": 544,
+      "sha256": "2bd6392a4b6ec6607cdbf9c5951ecd812cef2499e177802028e655e7370084a3",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/commands/ponytail.toml",
+      "bytes": 531,
+      "sha256": "2d0b0b879efd4dc323c28da04d23afccbd72201c60be74e59e51953cd7160b70",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/scripts/apply-to-project.ps1",
+      "bytes": 587,
+      "sha256": "4467e76642f73889bd052ed0b2c38073575a7a0856427ded16acb0aaa90f5f7d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Codex适配/使用说明.md",
+      "bytes": 815,
+      "sha256": "e743ea9bef501cc465aedca885e49df496fd12a1875e83dce1909b4db2ae90bf",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "DeepSeek-Harness适配/.dsh/README.md",
+      "bytes": 1239,
+      "sha256": "c6381b700c638a4d814c6ef02f4902311b0fde2890ed0820b5bd8068ed94b392",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "DeepSeek-Harness适配/AGENTS.md",
+      "bytes": 562,
+      "sha256": "dfc1980901f41dd291232692db032f0befeb7cf5d2d526efc4dd731e8c86c96f",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "DeepSeek-Harness适配/使用说明.md",
+      "bytes": 826,
+      "sha256": "e47c91dd47f12aca4f2e638415586747ab76564579f3492e5a98008bdc3b74ce",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "EXPORT-POLICY.md",
+      "bytes": 2071,
+      "sha256": "5268b364a17c871fc2431a6330ee68c54597d039f70c14e6079324a45fe6d97d",
+      "origin": "export-policy"
+    },
+    {
+      "path": "Grok适配/.agents/KNOWLEDGE_INDEX.md",
+      "bytes": 15072,
+      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/capability-architecture.json",
+      "bytes": 2532,
+      "sha256": "411c96c918f44cf7248a43d6c9ff0555fdf2d0ae626831d3b73f0f4d4d644ee6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/evals/capability-routing.json",
+      "bytes": 6553,
+      "sha256": "61c9ba89e5c68502b5b23cbf8ffe1fff2b80937db99cbe4abe2e45e32681c706",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/evals/domain-routing.json",
+      "bytes": 3948,
+      "sha256": "b5356914e0b37c3f3061670da1abc6177b24930b54e0a8d9f8c88cac8a36d3b0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/evals/skill-routing.json",
+      "bytes": 30455,
+      "sha256": "18735079af7bbb4d10d8d52ae57e438aabbf9cbaeba11af98b6b919e68339275",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/mcp/catalog.json",
+      "bytes": 153,
+      "sha256": "952fa3cd1bd9008f829551ca229d0d91dd10611dfd7b40ed0fb277af6a3269c7",
+      "origin": "disabled-catalog"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T01-Requirement-Clarification.md",
+      "bytes": 632,
+      "sha256": "c271d7c14b747c53268862b4ef8fd048a1b1e546ba4924bbbe7b7dd8f600b89f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T02-Feature-Implementation.md",
+      "bytes": 10176,
+      "sha256": "8112deabdb44f3ec98d9e4f4ff425e3d9cec11477359b09a9fb353ccddc2f41a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T03-Bug-Reproduction.md",
+      "bytes": 538,
+      "sha256": "8ecf2046ac37abee93a1555549bb84acda58fd239c0b411389cd7eb485258490",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T04-Refactor-With-Safety.md",
+      "bytes": 493,
+      "sha256": "a66656cc8eff353275f1712c6f1840581e9939e5d676243382674010ae1943c6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T05-Unit-Test-Generation.md",
+      "bytes": 484,
+      "sha256": "c6ab190764b46244fabf959b772149726b0c5f3cee5511e58ad9df899de5e4d7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T06-Integration-Test-Plan.md",
+      "bytes": 472,
+      "sha256": "1ec85b123eaafaa5c93d5741ab42c75c9cd75f6d38df183eef2d32917f10a027",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T07-Code-Review.md",
+      "bytes": 483,
+      "sha256": "76530d38c57c28d36a580bcabbd0a11fb01cda54dc47d2c27b3ce7f47d5b9b3c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T08-Architecture-Decision.md",
+      "bytes": 547,
+      "sha256": "8719085125d82da0c1716e5d9874e300d53dc0216d215a48120cf75e68e21bfe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T09-API-Contract-Design.md",
+      "bytes": 423,
+      "sha256": "7c5384af9d68e96cf463a42560002507c936920595baf489f8d74c300102fd7f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T10-SQL-Query-Optimization.md",
+      "bytes": 462,
+      "sha256": "f5267a7b02ed298123bd31f304b757bb3a4907d13104f74dddddf32b216c677e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T11-Security-Review.md",
+      "bytes": 411,
+      "sha256": "f3b85d8d8b5f653964c502fd6d0569594eec525e305dfeb6ff8fed353b7e36e7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T12-Performance-Optimization.md",
+      "bytes": 439,
+      "sha256": "40f3a787eab475521b234106dc2e7acd56e97caf25943f9922c601f63fd685fd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T13-Legacy-Code-Understanding.md",
+      "bytes": 386,
+      "sha256": "50282464839855d074b9c6b7576851f59c7d5e6d4e7d0f443f7ab955d289d329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T14-Documentation-Generation.md",
+      "bytes": 382,
+      "sha256": "8d8c69e2bc355f2479f02a88885be4543cb1dc88616bb771f848b4e0bd0020da",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T15-Project-Hygiene.md",
+      "bytes": 1114,
+      "sha256": "7fe2965667199191ced84c901849f33847c58133285210c94350df6f73b22b5f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T16-Capability-Orchestration.md",
+      "bytes": 1067,
+      "sha256": "ca9405d0c1b1733f556c4f3deb5cb176c41d129d95e81e2bd35aa4a43c38cfd4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T17-Frontend-Engineering.md",
+      "bytes": 793,
+      "sha256": "66811e0a6ef8b05338a04dc590c7e8894f4d3990bb535742c316681e7aba559c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T18-Backend-API-Engineering.md",
+      "bytes": 633,
+      "sha256": "7bb009dd7b008a4b769282f52c4322c4885d61c7cde7e1eb2ae669b135f377e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T19-Database-Change-Safety.md",
+      "bytes": 713,
+      "sha256": "ae0a747a641c4373276eec793cb8d8b5a86037eb411f70416072688976b1f108",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T20-Test-Engineering.md",
+      "bytes": 1075,
+      "sha256": "91a0bdabd2c9db4663c03c5244a3d8828ae41cc287555db7a7fce9348b4f8e43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/prompts/T21-Delivery-Operations.md",
+      "bytes": 738,
+      "sha256": "b0fc50806477dc5f9238e74a8097acd0016f90cb0eb430c8ffa16ef7d002ab8a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/rules/capability-routing.md",
+      "bytes": 3062,
+      "sha256": "a9476849beee422f35396cf538cc233f452034e859bf5a0f6875966496fdd329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/rules/delivery-safety.md",
+      "bytes": 1864,
+      "sha256": "38221ed17ccaf13f9fe732b27996129081349ac7a83a48ea293900d1321ec2b8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/rules/domain-engineering.md",
+      "bytes": 3220,
+      "sha256": "70a8a5cca8464dac4dc45038904dfa95806b425425ba4c2ae86ea804b3970991",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/rules/mcp.md",
+      "bytes": 5468,
+      "sha256": "db79e73a0c5f570538ba9831b09784fed1d8d8af48e330cc3776194c866434e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/rules/ponytail.md",
+      "bytes": 2490,
+      "sha256": "98da99ea9c2e87a4c8a47e712ba470ace6b7bddfeca4de322c59f255ce99e7dc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/antigravity-layout.cjs",
+      "bytes": 8569,
+      "sha256": "47e69bdf6f9647b0b63ae41e496d7fbc5b5e217ec507b460e1db6cbf5fd6d174",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/apply-grok-template.cjs",
+      "bytes": 1203,
+      "sha256": "b706f6cf0e8940e459f19cebb256ae27eb046b5cada86bfb62ae9df4f70100b2",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/audit-skill-triggers.cjs",
+      "bytes": 3460,
+      "sha256": "e28e31910611c77f7b5a94f21649ac964a4d834b7124e200e3e1542e0dcf991d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/check-grok-harness.cjs",
+      "bytes": 4003,
+      "sha256": "d60d06ddd34efa258e568a1cd02313fd24180b83a42d7a10559fee5e29d1b5db",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/check-installed-layout.cjs",
+      "bytes": 6641,
+      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/client-smoke.cjs",
+      "bytes": 12952,
+      "sha256": "560721179bf60228c4f5634dacb0c12dac3c790d561dd46562fd547cff1e0d79",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/detect-project-checks.cjs",
+      "bytes": 5137,
+      "sha256": "fc0a8e3e6d255ba8c55715a2a9dd32041b52f0f45754581d508daa183643f636",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/enable-optional-skills.cjs",
+      "bytes": 6486,
+      "sha256": "1ff49b08fa56dff01bee28f51895bcbf62c779487090d937e6dae003952c3662",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/scan-root-hygiene.cjs",
+      "bytes": 10404,
+      "sha256": "f9213e8220e43569a879c53bbf449c4e671815ea82600fd7fff2f0498888442e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/scan-root-hygiene.mjs",
+      "bytes": 124,
+      "sha256": "0751205fcbe15ce1e7212d7172be7d002269cd794b1767a45be6ea519a3dd5af",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/scripts/validate-grok-template.mjs",
+      "bytes": 1770,
+      "sha256": "47b327beef436c5b3512bfd6d6d6e8735f98fbb968844a0833a3d5fd78216e1c",
+      "origin": "portable-source-validator"
+    },
+    {
+      "path": "Grok适配/.agents/skills-optional/README.md",
+      "bytes": 281,
+      "sha256": "c1bb869cbdcfc7bded051859f0dfc5ae4b0c569986a001581b500d5b95ed2573",
+      "origin": "export-profile-note"
+    },
+    {
+      "path": "Grok适配/.agents/skills-optional/manifest.json",
+      "bytes": 234,
+      "sha256": "8274d993a2af1e5c4e51e366ce622ebef61aee26141d7a807c16cd54790c1223",
+      "origin": "disabled-optional-manifest"
+    },
+    {
+      "path": "Grok适配/.agents/skills/_template/SKILL-TEMPLATE.md",
+      "bytes": 1632,
+      "sha256": "4c50f23093de262e5332265f0832ac11a6cba26c6b5373e8d4b16058e70b6df9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/backend-api-engineering/SKILL.md",
+      "bytes": 3794,
+      "sha256": "87617f158bcc9202f0673f40fa0bbade1d12d9ea3cb3ff1d4cb71affb50cc905",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/backend-api-engineering/agents/openai.yaml",
+      "bytes": 315,
+      "sha256": "bcfdf7e11763599739ddc969af3e52621f1280aa8a0c37d72910a9f524e0facf",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/bug-fixer/SKILL.md",
+      "bytes": 852,
+      "sha256": "57e010004cba6b476d6cb04955f18f3392618e44e5a6d7bdac0d707f6d0a4dd1",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/bug-fixer/agents/openai.yaml",
+      "bytes": 307,
+      "sha256": "78ed8a4bd6c79e2a1be76aa293d6e294ad747c4a34229997b8e7cc32ddae8262",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/cavecrew/SKILL.md",
+      "bytes": 1412,
+      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/cavecrew/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "2fe75871af8dd34eeb834300326363321f041accec469b012abe4536f2859151",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-commit/SKILL.md",
+      "bytes": 1265,
+      "sha256": "2b32541f22e7f0505222a5b848126222438e256660bbdb06ca468d05d56242a8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-commit/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "528337c58b6946d60e818b6989e0a9bd41bcd19a4d19e242ba00a5a3d2246ea4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/SKILL.md",
+      "bytes": 1727,
+      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "9bc4d9181f9465af154fc98017aa00edfe2352751e74af8284ed237377480f8e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/__init__.py",
+      "bytes": 224,
+      "sha256": "429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/__main__.py",
+      "bytes": 30,
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/benchmark.py",
+      "bytes": 2425,
+      "sha256": "84a5a94bebcce03c9dc4a70333f120f03e11075bce9298e1e74b95594e142d43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/cli.py",
+      "bytes": 2089,
+      "sha256": "17edb6b425adc0ea04e35f1e90dfe318ba4232a1b815c5ff7d6cff7d574efea6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/compress.py",
+      "bytes": 13146,
+      "sha256": "9537671f5b8bf81bfe99078666948a93b5a5f1ae07d2f7bc3f085fe1a6b408c0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/detect.py",
+      "bytes": 4064,
+      "sha256": "7ab164dbcbc0b60e04d7f00257e2e691ce75a048f238f9a789c0b890a053f12b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-compress/scripts/validate.py",
+      "bytes": 5752,
+      "sha256": "8b9e752b70868f6e03b3d7e76de19dd6b4ac92dad50522992738340e9916dc0d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-help/SKILL.md",
+      "bytes": 1479,
+      "sha256": "2271e24a0961d5e1de567122b2dbc4c7b85dfb572da72e6a0fa4ceae30b96052",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-help/agents/openai.yaml",
+      "bytes": 281,
+      "sha256": "1d87551f5996c64e33dd0e1df62abdf7f230230be265acb3488c3f6bd95ed7fe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-review/SKILL.md",
+      "bytes": 1260,
+      "sha256": "96ff3bf47f83ca55ca946e85715160c4db9afc73ffea90a78d6f29792be7b41f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman-review/agents/openai.yaml",
+      "bytes": 298,
+      "sha256": "9554160b950cafa538c5f4b1b63629bc2e646c44348533ad9d8faabf7734021f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman/SKILL.md",
+      "bytes": 2688,
+      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/caveman/agents/openai.yaml",
+      "bytes": 293,
+      "sha256": "6f43c9f4d77114b5576b148b4e566429f4ba51ccfe0e39b2e491074ee0c4a25b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/code-review/SKILL.md",
+      "bytes": 5483,
+      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/code-review/agents/openai.yaml",
+      "bytes": 309,
+      "sha256": "7385f431da5393432d76af223714ed131a07767e2e91e35ef099292552fc89ff",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/database-change-safety/SKILL.md",
+      "bytes": 4959,
+      "sha256": "cadddc2b8da20d4b9085f67b1af528c6cb4ca1880bf985ca0365ee57273ccfe4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/database-change-safety/agents/openai.yaml",
+      "bytes": 335,
+      "sha256": "a80a5f8d5780758730f589847cc9cd375f7d5278d100d2b0d3d94e93be20f145",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/delivery-operations/SKILL.md",
+      "bytes": 5483,
+      "sha256": "23255f8a2d746f270e8d25a318992a3ab4209c6dd15c91e29e3d9f4976457ac7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/delivery-operations/agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "a33f8312c75568e99913c2124cb112c71b498b6df25afb58ca724973e1f5026f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/design-brief-builder/SKILL.md",
+      "bytes": 1021,
+      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/design-brief-builder/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "dfa92942f0748ab2faa327eb1bdf3b49c7c505c4b6ce203fe60c468c3ac36eb0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/design-maker/SKILL.md",
+      "bytes": 938,
+      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/design-maker/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "fa24407c60bb83cc0083086c9fa675d99efc4f9d8b2f355cc83e4a0c7aa2d8bc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/dev-builder/SKILL.md",
+      "bytes": 4180,
+      "sha256": "95209594612e5e5a9ec958eea8ec4d0e10f3c03bcda5b387fd65905cb31b457e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/dev-builder/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "bb2ba8e7f411a1d928f26130ef075afdbd9f81ccf14d40cb7a00ef5100d04302",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/dev-planner/SKILL.md",
+      "bytes": 4805,
+      "sha256": "256a28867261826e562789eb3ffb713182d50f96fc8db629a93b49a03cb5963b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/dev-planner/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "43f9c8c7490ee62e5f86eda12ca918617e87c7d268ad5a8584c4560e4e77b003",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/evolution-engine/SKILL.md",
+      "bytes": 3010,
+      "sha256": "007c8b02a3914e8153fc1b4e00f9c4800e4680730134b30ac6386a0bff0d554f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/evolution-engine/agents/openai.yaml",
+      "bytes": 323,
+      "sha256": "066b9cfd8944132d6be69cd7d454bd6fa3643daa44dff674668c5a886f9d8bdd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/frontend-engineering/SKILL.md",
+      "bytes": 2241,
+      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/frontend-engineering/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "6cb74968117416eff455add83f4cf739d4975a00e86fb6bbc91d7bde797d4759",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/goal-creator/SKILL.md",
+      "bytes": 1728,
+      "sha256": "14fdb6e3ee3443b3e0bafb406fd734f26796603f2c72bb0e3dd71c561ce24cca",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/goal-creator/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "7df973ac22f9ae7c50da84221aa54bc361c216ba6214d8d4efc705c5effa8a52",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-audit/SKILL.md",
+      "bytes": 1579,
+      "sha256": "84fa7e8d5c03ab8f8416bada48d438d3b3c94ae09a0d67cef10d0c6347253ec9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-audit/agents/openai.yaml",
+      "bytes": 327,
+      "sha256": "e97015552b787c71aa1ed952e1675b32a359537faf8a08b7c0c1b477d25b5c1c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-debt/SKILL.md",
+      "bytes": 1791,
+      "sha256": "43b7d54fb204f4c06694e81a7bde6df2a63405f596d98c82d27cb909cbe63a1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-debt/agents/openai.yaml",
+      "bytes": 314,
+      "sha256": "ba1c9a5fccb805eeb4bf980ea4c1b15a28985ce5a47076b3eccd7343c9bd40df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-gain/SKILL.md",
+      "bytes": 1966,
+      "sha256": "05acf61848d5648ea2a14cb97f28c3326c0c178899701511e4af5aeb4c343e1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-gain/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "fd97c4e75f5b50c1430221dd9cd1c5959e447512951e973d7035458108c2c730",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-help/SKILL.md",
+      "bytes": 2647,
+      "sha256": "7bf120f611eeea50d9268748ad4c0a791acf64ea487965dd9e75872b0e1eabd9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-help/agents/openai.yaml",
+      "bytes": 294,
+      "sha256": "b9d5ef1a404a46ceb61c3a5132d890d57ba1f0aa892a555640cfd65e10676a64",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-review/SKILL.md",
+      "bytes": 2213,
+      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail-review/agents/openai.yaml",
+      "bytes": 332,
+      "sha256": "27c45b872ade9c51b16bbf9543e96cd98d549c75efc2e4423db98799d449531e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail/SKILL.md",
+      "bytes": 6460,
+      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/ponytail/agents/openai.yaml",
+      "bytes": 295,
+      "sha256": "32bc816d3979d5b4e6e7a69f25b0e47f2f44afe9c312c0c9ec0fde57c551246b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/product-spec-builder/SKILL.md",
+      "bytes": 1045,
+      "sha256": "e09eaca98a2e1e1d04cac4de37603eea263e8d09e9f55024609a407adc94c4ae",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/product-spec-builder/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "bf768d2201e204ec7079eccf08a43b3344b3cb7e900f739f7abe4a0146426739",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/project-hygiene/SKILL.md",
+      "bytes": 10461,
+      "sha256": "c5f08c8b156cf271235cd7681ad371847cb16bca604a7e7486e12835c1735f0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/project-hygiene/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "487b8ebcbded89494dea8ab45d07f44b49e211e64a3dc0eca6e327a0a8c594bd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/release-builder/SKILL.md",
+      "bytes": 1484,
+      "sha256": "c45b140723673966d369c2cbf8fe6d537d774069a3c8d29df17f3b09ad15c369",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/release-builder/agents/openai.yaml",
+      "bytes": 313,
+      "sha256": "c4cdfb5325ea461c32471d8425b2cdd6a32238f9aaeaa8e3a346d106030d2293",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/skill-builder/SKILL.md",
+      "bytes": 1917,
+      "sha256": "1d813a927a74c9233218d60c108b157b9df8afbd065af3d52a2022fe2a2019ab",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/skill-builder/agents/openai.yaml",
+      "bytes": 321,
+      "sha256": "d71001a032b87ca87c1f2e32c951d02ac23ef60d82c12517c06bb0c1e9deeaf6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/test-engineering/SKILL.md",
+      "bytes": 4235,
+      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/skills/test-engineering/agents/openai.yaml",
+      "bytes": 342,
+      "sha256": "d1dd2b9a84ee64bfc7d7c9b883721008ea7370b37e7ba97811147c9a26761bb8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.agents/task-skill-mapping.json",
+      "bytes": 17278,
+      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "Grok适配/.grok/EVOLUTION.md",
+      "bytes": 667,
+      "sha256": "c19f2df195d338a697f8a562e1b71d17074e2e0cc3769725c580e0628d2bfa39",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/browser-qa.md",
+      "bytes": 3299,
+      "sha256": "aec589101cd91dd55e956ba3f428b6dc052c2854fbb8eaac1bfc765bd7029e7f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/cavecrew-builder.md",
+      "bytes": 824,
+      "sha256": "b8dbe56e20d62073f2832398b16b564c3ba1827a6b436226f973831b4f297bb6",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/cavecrew-investigator.md",
+      "bytes": 848,
+      "sha256": "6a013441c0d3a4256d9d5026df5c646dc5376c8eeadb377ad33235958c4efd2f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/cavecrew-reviewer.md",
+      "bytes": 899,
+      "sha256": "4d573459dcb5ece5e8101d657a08d7165a55062bb36027e61db9620637400bd2",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/code-reviewer.md",
+      "bytes": 1195,
+      "sha256": "b687d2989249a216616c6b0a7298ce6bc5681c9c2535880526ad43d315959832",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/database-reviewer.md",
+      "bytes": 1794,
+      "sha256": "91111ca09565f742fa2017ec69c982ff11e164e73c28c78999430babe9959526",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/evolution-runner.md",
+      "bytes": 1108,
+      "sha256": "1ed99a2547b9bf9de0be030e182ccf2d8a27b7cc32ed187ab355f27aaf231bde",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/agents/release-verifier.md",
+      "bytes": 3348,
+      "sha256": "806e0006e535e072bdd08b8ea39d132631a164cfded6c7652f696b0acb3f6af5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/evolution/proposals.md",
+      "bytes": 111,
+      "sha256": "83430ea2d0840f67d5d8cca7dc7f809fe58bd4788651927ca119139181bb7a3c",
+      "origin": "empty-evolution-template"
+    },
+    {
+      "path": "Grok适配/.grok/hooks/harness.json",
+      "bytes": 3131,
+      "sha256": "9f7fc4030e00fcadcb8ddd980e1a55ccbf03081fb81228dee3fdca4f70fc5845",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/hooks/hook-runner.cjs",
+      "bytes": 39064,
+      "sha256": "d5e48600b2c7e4ca00c059072224eeb4608ef658969cf32b1dfa09212a92b4e6",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/hooks/task-state.cjs",
+      "bytes": 3941,
+      "sha256": "e6e12037b530e33e89a58b51735f593a14804408fc04e3eddacd6f02f603d12d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/rules/safety.md",
+      "bytes": 1339,
+      "sha256": "e13945a846031e28be265aa6edb10770e2d1196bc69d8b8a315be31971ef7f53",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/.grok/state/active-task.schema.json",
+      "bytes": 876,
+      "sha256": "70e48167806bcfbb0e63b52a898704979bb8bcd69ef6008c9347885f92ac8b5f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/AGENTS.md",
+      "bytes": 5903,
+      "sha256": "e61cc02967fef855fba14b46f96d669027dcd9961571d5b42aa65b402d703827",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Grok适配/CAVEMAN-LICENSE",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Grok适配/PONYTAIL-LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "Grok适配/commands/caveman-commit.md",
+      "bytes": 336,
+      "sha256": "8728927148e7f44ddd0f2492872e8cea6ddb02f8ee3634af8a24a249e6158f0e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/caveman-compress.md",
+      "bytes": 339,
+      "sha256": "130ef4f33e841ee3c3aa11d0e21dc61beb3b8379c31fa72e3d0193d2ff7932fa",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/caveman-help.md",
+      "bytes": 313,
+      "sha256": "5a35daa8009160d7a2255b49f5520a969280b04cceac9afe680cb257a858ca79",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/caveman-review.md",
+      "bytes": 324,
+      "sha256": "7c120018302e50d6b4c27120edac4ad825d093b88eeef1f05975a048ef871a14",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/caveman.md",
+      "bytes": 275,
+      "sha256": "47fc6a2847b94d3748f45ebcd548a36f742ca5ea5c98fe63a0f674ac6c06e074",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail-audit.md",
+      "bytes": 348,
+      "sha256": "20eabd1372f03a76947608fd66b60b74aed05d3e26626ee9e86d2fc9b84cd95a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail-debt.md",
+      "bytes": 337,
+      "sha256": "a3d4a3dcb03d8c577b86aa96ffb7b3d249bbdbb2f912909d4e8be3665eecd9c0",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail-gain.md",
+      "bytes": 363,
+      "sha256": "b6be7e50e738a468eb062d17ff6cdd019a2e0d17fd87a82d4f38e49a9e9b231b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail-help.md",
+      "bytes": 332,
+      "sha256": "f74cacaa1283bd3938bdd0b75d305af4f748fa47318f60250c2ffae42cf3f31a",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail-review.md",
+      "bytes": 352,
+      "sha256": "d5b60ae780cd9ea16c10ee5ce1589461dd9312824c98b710d6025615609cc626",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/commands/ponytail.md",
+      "bytes": 302,
+      "sha256": "fcef90b7b5d5e6ef0252371ba7ded4fdb8aeb88256a0354d1b86e44f5d7f89eb",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/scripts/apply-to-project.ps1",
+      "bytes": 728,
+      "sha256": "e260e3fb2ea422cf77b8a00baf96b0bb098280b808b0d5a49effd2d1b7ab31aa",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/scripts/sync-agents-from-codex.ps1",
+      "bytes": 2919,
+      "sha256": "70a1dc5b95b12e761663515c7b47f56bcd118fb95d274fddea3afa1303a6612b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "Grok适配/使用说明.md",
+      "bytes": 814,
+      "sha256": "79ef2565cb49b5503af79c8cdeef1ee7500e17c7eb7fe266d5d90c05543b4a5a",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "Orca/README.md",
+      "bytes": 2607,
+      "sha256": "8eedb275aa866dc89b914ff1816beb051275eed89b66a8d34f320b4fff384f8e",
+      "origin": "role-import-documentation"
+    },
+    {
+      "path": "Orca/automations/daily-learning.example.json",
+      "bytes": 549,
+      "sha256": "dc85fd415d1984e58344915384423e34cc3e4fc24144818f9f3fc6d5ed7a4d42",
+      "origin": "disabled-automation-example"
+    },
+    {
+      "path": "Orca/install-skill.cjs",
+      "bytes": 5948,
+      "sha256": "e660fb1ae05b70a363d9d340a63f4031a733b915f182f90256473f2d56682be4",
+      "origin": "role-installer"
+    },
+    {
+      "path": "Orca/notes/daily-learning.md",
+      "bytes": 2344,
+      "sha256": "fd6667fba4147ccc1fbf8f8297ef954a44866c4d6c19742d2ae59a7ecbf8ece7",
+      "origin": "derived-learning-template"
+    },
+    {
+      "path": "Orca/notes/development-knowledge.md",
+      "bytes": 2374,
+      "sha256": "3b906b7ea1ce1e4c86de0d03c23cd063644dce2704c1bdf1c161ad3ddd5632cf",
+      "origin": "derived-general-knowledge"
+    },
+    {
+      "path": "Orca/projects.example.json",
+      "bytes": 56,
+      "sha256": "d3539a32aaf37616f5943cca876ca8cb61bad0dca4ec9360051c405ff99c6cbe",
+      "origin": "empty-project-template"
+    },
+    {
+      "path": "Orca/roles/orca-acceptance-release-gate/SOUL.md",
+      "bytes": 7440,
+      "sha256": "86047147ef92d635d683b38f9699d87ba551ffb562b98956b18df0aa594cf94a",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-acceptance-release-gate/role.example.json",
+      "bytes": 368,
+      "sha256": "c58084dd6f5f4219101a93243d81f194a5089f34e00e77c0c5d17c71721b2f1f",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/roles/orca-evidence-audit/SOUL.md",
+      "bytes": 11850,
+      "sha256": "8017fd91466647eedf06a8aba7d0fbe34f38bac80c69eb55cece2e3edb785177",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-evidence-audit/role.example.json",
+      "bytes": 359,
+      "sha256": "a5e64a2b132a660527922b57c260a51cb43c0908fc82a34dfc7124bf2488e263",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
+      "bytes": 7332,
+      "sha256": "16144a4ad7b9e4d803cec7f54d635af040fcac7f0eb4937d0d221c1fdcf5bdc9",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-fullstack-repro-deliver/role.example.json",
+      "bytes": 368,
+      "sha256": "94e569902058e85a318b5de263a13c3fd00a62d74e12defa8ca54b6c4db9d494",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/roles/orca-legacy-migration-reconcile/SOUL.md",
+      "bytes": 3193,
+      "sha256": "14d2f773c0c9b12580ca19874a5c58fff5848ba86f6dfa6921d7fe97b036fa17",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-legacy-migration-reconcile/role.example.json",
+      "bytes": 371,
+      "sha256": "2c778bed12dd40c3e14a5c67235b577ff566588b568e113eb9be82725ad4ca89",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/roles/orca-product-research-spec/SOUL.md",
+      "bytes": 6289,
+      "sha256": "0b009fa0a5f801481f1c88b459a367549d59833a6ec27f1f93acc5aabd881437",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-product-research-spec/role.example.json",
+      "bytes": 366,
+      "sha256": "1632f747af371019578461e431372a8c4fc07e3ff52b446441fa21717b0a1fb3",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/roles/orca-rule-learning-delta/SOUL.md",
+      "bytes": 4937,
+      "sha256": "a286c064be04be8c8959f3acb124d893a27e293adf32039aeeb811d965d82836",
+      "origin": "derived-formal-role"
+    },
+    {
+      "path": "Orca/roles/orca-rule-learning-delta/role.example.json",
+      "bytes": 364,
+      "sha256": "864cdc67e393628cda8f1bb6ab42cf1166448831d4ca9d2a6e919966ee8101bc",
+      "origin": "disabled-role-example"
+    },
+    {
+      "path": "Orca/skills.json",
+      "bytes": 1463,
+      "sha256": "52892075789389e55f46fed4e3d91cc7a102d86e79058ba79f23fa9b864ca966",
+      "origin": "role-manifest"
+    },
+    {
+      "path": "Orca/skills/orca-acceptance-release-gate/SKILL.md",
+      "bytes": 2761,
+      "sha256": "bc017824d3fbed677779e8a28fac3750c56fa73af3bbc3d71e565c1662c33871",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/skills/orca-evidence-audit/SKILL.md",
+      "bytes": 2501,
+      "sha256": "16a9f31677078f2693149c86531f7105221a109f5368adb7c29954c69e0b696b",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
+      "bytes": 2545,
+      "sha256": "9747ffaf9f0d48d7163dc635e354000c0307114f88eb1423b40d473ee5fa57c3",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/skills/orca-legacy-migration-reconcile/SKILL.md",
+      "bytes": 2769,
+      "sha256": "19706f7742b604e0280ce155b1fc3eef9bdc0db38ce8a5136f282de22ee4ba97",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/skills/orca-product-research-spec/SKILL.md",
+      "bytes": 2529,
+      "sha256": "3073e5f7e6cdba10e73132f25a5a082eb79dbaacd8da71b46a3189eb6e9e4ff0",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/skills/orca-rule-learning-delta/SKILL.md",
+      "bytes": 2555,
+      "sha256": "bf16e1bb0b9d0ea9b15788552d0560f2d85f18ef04e112e9abf7ef2f1de13fc0",
+      "origin": "adapted-role-skill"
+    },
+    {
+      "path": "Orca/verify.py",
+      "bytes": 8027,
+      "sha256": "88ecc98c4d526a7385d78525a7653d0ccbae7571f72456d4c4f03d2738e80b8e",
+      "origin": "adapted-offline-role-verification"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2366,
+      "sha256": "8f029d1e9e4d88e214f7bef010b5b6cfb68c43cbfb5fe82c0b225a93cda96b76",
+      "origin": "import-documentation"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "bytes": 466,
+      "sha256": "ed0a81499fced7b37e5918c250b6c39d517b211a01033253b835d330465b618f",
+      "origin": "license-notice"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 17,
+      "sha256": "92dacb2782f576fa5480ace681fe91b7bf293d70246c76b37d476625406bd28d",
+      "origin": "version"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/KNOWLEDGE_INDEX.md",
+      "bytes": 15072,
+      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/capability-architecture.json",
+      "bytes": 2532,
+      "sha256": "411c96c918f44cf7248a43d6c9ff0555fdf2d0ae626831d3b73f0f4d4d644ee6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/evals/capability-routing.json",
+      "bytes": 6553,
+      "sha256": "61c9ba89e5c68502b5b23cbf8ffe1fff2b80937db99cbe4abe2e45e32681c706",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/evals/domain-routing.json",
+      "bytes": 3948,
+      "sha256": "b5356914e0b37c3f3061670da1abc6177b24930b54e0a8d9f8c88cac8a36d3b0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/evals/skill-routing.json",
+      "bytes": 30455,
+      "sha256": "18735079af7bbb4d10d8d52ae57e438aabbf9cbaeba11af98b6b919e68339275",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/mcp/catalog.json",
+      "bytes": 153,
+      "sha256": "952fa3cd1bd9008f829551ca229d0d91dd10611dfd7b40ed0fb277af6a3269c7",
+      "origin": "disabled-catalog"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T01-Requirement-Clarification.md",
+      "bytes": 632,
+      "sha256": "c271d7c14b747c53268862b4ef8fd048a1b1e546ba4924bbbe7b7dd8f600b89f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T02-Feature-Implementation.md",
+      "bytes": 10176,
+      "sha256": "8112deabdb44f3ec98d9e4f4ff425e3d9cec11477359b09a9fb353ccddc2f41a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T03-Bug-Reproduction.md",
+      "bytes": 538,
+      "sha256": "8ecf2046ac37abee93a1555549bb84acda58fd239c0b411389cd7eb485258490",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T04-Refactor-With-Safety.md",
+      "bytes": 493,
+      "sha256": "a66656cc8eff353275f1712c6f1840581e9939e5d676243382674010ae1943c6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T05-Unit-Test-Generation.md",
+      "bytes": 484,
+      "sha256": "c6ab190764b46244fabf959b772149726b0c5f3cee5511e58ad9df899de5e4d7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T06-Integration-Test-Plan.md",
+      "bytes": 472,
+      "sha256": "1ec85b123eaafaa5c93d5741ab42c75c9cd75f6d38df183eef2d32917f10a027",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T07-Code-Review.md",
+      "bytes": 483,
+      "sha256": "76530d38c57c28d36a580bcabbd0a11fb01cda54dc47d2c27b3ce7f47d5b9b3c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T08-Architecture-Decision.md",
+      "bytes": 547,
+      "sha256": "8719085125d82da0c1716e5d9874e300d53dc0216d215a48120cf75e68e21bfe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T09-API-Contract-Design.md",
+      "bytes": 423,
+      "sha256": "7c5384af9d68e96cf463a42560002507c936920595baf489f8d74c300102fd7f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T10-SQL-Query-Optimization.md",
+      "bytes": 462,
+      "sha256": "f5267a7b02ed298123bd31f304b757bb3a4907d13104f74dddddf32b216c677e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T11-Security-Review.md",
+      "bytes": 411,
+      "sha256": "f3b85d8d8b5f653964c502fd6d0569594eec525e305dfeb6ff8fed353b7e36e7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T12-Performance-Optimization.md",
+      "bytes": 439,
+      "sha256": "40f3a787eab475521b234106dc2e7acd56e97caf25943f9922c601f63fd685fd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T13-Legacy-Code-Understanding.md",
+      "bytes": 386,
+      "sha256": "50282464839855d074b9c6b7576851f59c7d5e6d4e7d0f443f7ab955d289d329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T14-Documentation-Generation.md",
+      "bytes": 382,
+      "sha256": "8d8c69e2bc355f2479f02a88885be4543cb1dc88616bb771f848b4e0bd0020da",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T15-Project-Hygiene.md",
+      "bytes": 1114,
+      "sha256": "7fe2965667199191ced84c901849f33847c58133285210c94350df6f73b22b5f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T16-Capability-Orchestration.md",
+      "bytes": 1067,
+      "sha256": "ca9405d0c1b1733f556c4f3deb5cb176c41d129d95e81e2bd35aa4a43c38cfd4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T17-Frontend-Engineering.md",
+      "bytes": 793,
+      "sha256": "66811e0a6ef8b05338a04dc590c7e8894f4d3990bb535742c316681e7aba559c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T18-Backend-API-Engineering.md",
+      "bytes": 633,
+      "sha256": "7bb009dd7b008a4b769282f52c4322c4885d61c7cde7e1eb2ae669b135f377e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T19-Database-Change-Safety.md",
+      "bytes": 713,
+      "sha256": "ae0a747a641c4373276eec793cb8d8b5a86037eb411f70416072688976b1f108",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T20-Test-Engineering.md",
+      "bytes": 1075,
+      "sha256": "91a0bdabd2c9db4663c03c5244a3d8828ae41cc287555db7a7fce9348b4f8e43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/prompts/T21-Delivery-Operations.md",
+      "bytes": 738,
+      "sha256": "b0fc50806477dc5f9238e74a8097acd0016f90cb0eb430c8ffa16ef7d002ab8a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/rules/capability-routing.md",
+      "bytes": 3062,
+      "sha256": "a9476849beee422f35396cf538cc233f452034e859bf5a0f6875966496fdd329",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/rules/delivery-safety.md",
+      "bytes": 1864,
+      "sha256": "38221ed17ccaf13f9fe732b27996129081349ac7a83a48ea293900d1321ec2b8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/rules/domain-engineering.md",
+      "bytes": 3220,
+      "sha256": "70a8a5cca8464dac4dc45038904dfa95806b425425ba4c2ae86ea804b3970991",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/rules/mcp.md",
+      "bytes": 5468,
+      "sha256": "db79e73a0c5f570538ba9831b09784fed1d8d8af48e330cc3776194c866434e8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/rules/ponytail.md",
+      "bytes": 2490,
+      "sha256": "98da99ea9c2e87a4c8a47e712ba470ace6b7bddfeca4de322c59f255ce99e7dc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/antigravity-layout.cjs",
+      "bytes": 8569,
+      "sha256": "47e69bdf6f9647b0b63ae41e496d7fbc5b5e217ec507b460e1db6cbf5fd6d174",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/apply-workbuddy-template.cjs",
+      "bytes": 1228,
+      "sha256": "a194295bbe61ecd96eb44b248de2855a462eafe762e07d62c76eb64900408fcc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/audit-skill-triggers.cjs",
+      "bytes": 3460,
+      "sha256": "e28e31910611c77f7b5a94f21649ac964a4d834b7124e200e3e1542e0dcf991d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/check-installed-layout.cjs",
+      "bytes": 6641,
+      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/client-smoke.cjs",
+      "bytes": 12952,
+      "sha256": "560721179bf60228c4f5634dacb0c12dac3c790d561dd46562fd547cff1e0d79",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/detect-project-checks.cjs",
+      "bytes": 5137,
+      "sha256": "fc0a8e3e6d255ba8c55715a2a9dd32041b52f0f45754581d508daa183643f636",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/enable-optional-skills.cjs",
+      "bytes": 6486,
+      "sha256": "1ff49b08fa56dff01bee28f51895bcbf62c779487090d937e6dae003952c3662",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/scan-root-hygiene.cjs",
+      "bytes": 10404,
+      "sha256": "f9213e8220e43569a879c53bbf449c4e671815ea82600fd7fff2f0498888442e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/scan-root-hygiene.mjs",
+      "bytes": 124,
+      "sha256": "0751205fcbe15ce1e7212d7172be7d002269cd794b1767a45be6ea519a3dd5af",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/scripts/validate-template.mjs",
+      "bytes": 1452,
+      "sha256": "f2a785176234ca114e862743aed556d8058f8612caa25cb2bf6a892df20a7b17",
+      "origin": "portable-source-validator"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills-optional/README.md",
+      "bytes": 281,
+      "sha256": "c1bb869cbdcfc7bded051859f0dfc5ae4b0c569986a001581b500d5b95ed2573",
+      "origin": "export-profile-note"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills-optional/manifest.json",
+      "bytes": 234,
+      "sha256": "8274d993a2af1e5c4e51e366ce622ebef61aee26141d7a807c16cd54790c1223",
+      "origin": "disabled-optional-manifest"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/_template/SKILL-TEMPLATE.md",
+      "bytes": 1632,
+      "sha256": "4c50f23093de262e5332265f0832ac11a6cba26c6b5373e8d4b16058e70b6df9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/backend-api-engineering/SKILL.md",
+      "bytes": 3794,
+      "sha256": "87617f158bcc9202f0673f40fa0bbade1d12d9ea3cb3ff1d4cb71affb50cc905",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/backend-api-engineering/agents/openai.yaml",
+      "bytes": 315,
+      "sha256": "bcfdf7e11763599739ddc969af3e52621f1280aa8a0c37d72910a9f524e0facf",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/bug-fixer/SKILL.md",
+      "bytes": 852,
+      "sha256": "57e010004cba6b476d6cb04955f18f3392618e44e5a6d7bdac0d707f6d0a4dd1",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/bug-fixer/agents/openai.yaml",
+      "bytes": 307,
+      "sha256": "78ed8a4bd6c79e2a1be76aa293d6e294ad747c4a34229997b8e7cc32ddae8262",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/cavecrew/SKILL.md",
+      "bytes": 1412,
+      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/cavecrew/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "2fe75871af8dd34eeb834300326363321f041accec469b012abe4536f2859151",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-commit/SKILL.md",
+      "bytes": 1265,
+      "sha256": "2b32541f22e7f0505222a5b848126222438e256660bbdb06ca468d05d56242a8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-commit/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "528337c58b6946d60e818b6989e0a9bd41bcd19a4d19e242ba00a5a3d2246ea4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/SKILL.md",
+      "bytes": 1727,
+      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "9bc4d9181f9465af154fc98017aa00edfe2352751e74af8284ed237377480f8e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/__init__.py",
+      "bytes": 224,
+      "sha256": "429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/__main__.py",
+      "bytes": 30,
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/benchmark.py",
+      "bytes": 2425,
+      "sha256": "84a5a94bebcce03c9dc4a70333f120f03e11075bce9298e1e74b95594e142d43",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/cli.py",
+      "bytes": 2089,
+      "sha256": "17edb6b425adc0ea04e35f1e90dfe318ba4232a1b815c5ff7d6cff7d574efea6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/compress.py",
+      "bytes": 13146,
+      "sha256": "9537671f5b8bf81bfe99078666948a93b5a5f1ae07d2f7bc3f085fe1a6b408c0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/detect.py",
+      "bytes": 4064,
+      "sha256": "7ab164dbcbc0b60e04d7f00257e2e691ce75a048f238f9a789c0b890a053f12b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-compress/scripts/validate.py",
+      "bytes": 5752,
+      "sha256": "8b9e752b70868f6e03b3d7e76de19dd6b4ac92dad50522992738340e9916dc0d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-help/SKILL.md",
+      "bytes": 1479,
+      "sha256": "2271e24a0961d5e1de567122b2dbc4c7b85dfb572da72e6a0fa4ceae30b96052",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-help/agents/openai.yaml",
+      "bytes": 281,
+      "sha256": "1d87551f5996c64e33dd0e1df62abdf7f230230be265acb3488c3f6bd95ed7fe",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-review/SKILL.md",
+      "bytes": 1260,
+      "sha256": "96ff3bf47f83ca55ca946e85715160c4db9afc73ffea90a78d6f29792be7b41f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman-review/agents/openai.yaml",
+      "bytes": 298,
+      "sha256": "9554160b950cafa538c5f4b1b63629bc2e646c44348533ad9d8faabf7734021f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman/SKILL.md",
+      "bytes": 2688,
+      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/caveman/agents/openai.yaml",
+      "bytes": 293,
+      "sha256": "6f43c9f4d77114b5576b148b4e566429f4ba51ccfe0e39b2e491074ee0c4a25b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/code-review/SKILL.md",
+      "bytes": 5483,
+      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/code-review/agents/openai.yaml",
+      "bytes": 309,
+      "sha256": "7385f431da5393432d76af223714ed131a07767e2e91e35ef099292552fc89ff",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/database-change-safety/SKILL.md",
+      "bytes": 4959,
+      "sha256": "cadddc2b8da20d4b9085f67b1af528c6cb4ca1880bf985ca0365ee57273ccfe4",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/database-change-safety/agents/openai.yaml",
+      "bytes": 335,
+      "sha256": "a80a5f8d5780758730f589847cc9cd375f7d5278d100d2b0d3d94e93be20f145",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/delivery-operations/SKILL.md",
+      "bytes": 5483,
+      "sha256": "23255f8a2d746f270e8d25a318992a3ab4209c6dd15c91e29e3d9f4976457ac7",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/delivery-operations/agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "a33f8312c75568e99913c2124cb112c71b498b6df25afb58ca724973e1f5026f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/design-brief-builder/SKILL.md",
+      "bytes": 1021,
+      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/design-brief-builder/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "dfa92942f0748ab2faa327eb1bdf3b49c7c505c4b6ce203fe60c468c3ac36eb0",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/design-maker/SKILL.md",
+      "bytes": 938,
+      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/design-maker/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "fa24407c60bb83cc0083086c9fa675d99efc4f9d8b2f355cc83e4a0c7aa2d8bc",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/dev-builder/SKILL.md",
+      "bytes": 4180,
+      "sha256": "95209594612e5e5a9ec958eea8ec4d0e10f3c03bcda5b387fd65905cb31b457e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/dev-builder/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "bb2ba8e7f411a1d928f26130ef075afdbd9f81ccf14d40cb7a00ef5100d04302",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/dev-planner/SKILL.md",
+      "bytes": 4805,
+      "sha256": "256a28867261826e562789eb3ffb713182d50f96fc8db629a93b49a03cb5963b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/dev-planner/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "43f9c8c7490ee62e5f86eda12ca918617e87c7d268ad5a8584c4560e4e77b003",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/evolution-engine/SKILL.md",
+      "bytes": 3010,
+      "sha256": "007c8b02a3914e8153fc1b4e00f9c4800e4680730134b30ac6386a0bff0d554f",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/evolution-engine/agents/openai.yaml",
+      "bytes": 323,
+      "sha256": "066b9cfd8944132d6be69cd7d454bd6fa3643daa44dff674668c5a886f9d8bdd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/frontend-engineering/SKILL.md",
+      "bytes": 2241,
+      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/frontend-engineering/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "6cb74968117416eff455add83f4cf739d4975a00e86fb6bbc91d7bde797d4759",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/goal-creator/SKILL.md",
+      "bytes": 1728,
+      "sha256": "14fdb6e3ee3443b3e0bafb406fd734f26796603f2c72bb0e3dd71c561ce24cca",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/goal-creator/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "7df973ac22f9ae7c50da84221aa54bc361c216ba6214d8d4efc705c5effa8a52",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-audit/SKILL.md",
+      "bytes": 1579,
+      "sha256": "84fa7e8d5c03ab8f8416bada48d438d3b3c94ae09a0d67cef10d0c6347253ec9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-audit/agents/openai.yaml",
+      "bytes": 327,
+      "sha256": "e97015552b787c71aa1ed952e1675b32a359537faf8a08b7c0c1b477d25b5c1c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-debt/SKILL.md",
+      "bytes": 1791,
+      "sha256": "43b7d54fb204f4c06694e81a7bde6df2a63405f596d98c82d27cb909cbe63a1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-debt/agents/openai.yaml",
+      "bytes": 314,
+      "sha256": "ba1c9a5fccb805eeb4bf980ea4c1b15a28985ce5a47076b3eccd7343c9bd40df",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-gain/SKILL.md",
+      "bytes": 1966,
+      "sha256": "05acf61848d5648ea2a14cb97f28c3326c0c178899701511e4af5aeb4c343e1a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-gain/agents/openai.yaml",
+      "bytes": 303,
+      "sha256": "fd97c4e75f5b50c1430221dd9cd1c5959e447512951e973d7035458108c2c730",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-help/SKILL.md",
+      "bytes": 2647,
+      "sha256": "7bf120f611eeea50d9268748ad4c0a791acf64ea487965dd9e75872b0e1eabd9",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-help/agents/openai.yaml",
+      "bytes": 294,
+      "sha256": "b9d5ef1a404a46ceb61c3a5132d890d57ba1f0aa892a555640cfd65e10676a64",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-review/SKILL.md",
+      "bytes": 2213,
+      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail-review/agents/openai.yaml",
+      "bytes": 332,
+      "sha256": "27c45b872ade9c51b16bbf9543e96cd98d549c75efc2e4423db98799d449531e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail/SKILL.md",
+      "bytes": 6460,
+      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/ponytail/agents/openai.yaml",
+      "bytes": 295,
+      "sha256": "32bc816d3979d5b4e6e7a69f25b0e47f2f44afe9c312c0c9ec0fde57c551246b",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/product-spec-builder/SKILL.md",
+      "bytes": 1045,
+      "sha256": "e09eaca98a2e1e1d04cac4de37603eea263e8d09e9f55024609a407adc94c4ae",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/product-spec-builder/agents/openai.yaml",
+      "bytes": 311,
+      "sha256": "bf768d2201e204ec7079eccf08a43b3344b3cb7e900f739f7abe4a0146426739",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/project-hygiene/SKILL.md",
+      "bytes": 10461,
+      "sha256": "c5f08c8b156cf271235cd7681ad371847cb16bca604a7e7486e12835c1735f0a",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/project-hygiene/agents/openai.yaml",
+      "bytes": 334,
+      "sha256": "487b8ebcbded89494dea8ab45d07f44b49e211e64a3dc0eca6e327a0a8c594bd",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/release-builder/SKILL.md",
+      "bytes": 1484,
+      "sha256": "c45b140723673966d369c2cbf8fe6d537d774069a3c8d29df17f3b09ad15c369",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/release-builder/agents/openai.yaml",
+      "bytes": 313,
+      "sha256": "c4cdfb5325ea461c32471d8425b2cdd6a32238f9aaeaa8e3a346d106030d2293",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/skill-builder/SKILL.md",
+      "bytes": 1917,
+      "sha256": "1d813a927a74c9233218d60c108b157b9df8afbd065af3d52a2022fe2a2019ab",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/skill-builder/agents/openai.yaml",
+      "bytes": 321,
+      "sha256": "d71001a032b87ca87c1f2e32c951d02ac23ef60d82c12517c06bb0c1e9deeaf6",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/test-engineering/SKILL.md",
+      "bytes": 4235,
+      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/skills/test-engineering/agents/openai.yaml",
+      "bytes": 342,
+      "sha256": "d1dd2b9a84ee64bfc7d7c9b883721008ea7370b37e7ba97811147c9a26761bb8",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.agents/task-skill-mapping.json",
+      "bytes": 17278,
+      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "origin": "shared-core"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/README.md",
+      "bytes": 1712,
+      "sha256": "e505384e3ac3d56dac23c57621b58a9abce8235e4ebf088c4271791c6fee4844",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/backend-api-engineering/SKILL.md",
+      "bytes": 674,
+      "sha256": "66ebbc34377d70a2e9c74142a3a34f9c494a8882b79c08c6b7fc0c4d58e5a8f9",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/bug-fixer/SKILL.md",
+      "bytes": 366,
+      "sha256": "05729142d0e4541858b76b0c3615de26a5a7503064b3f7e49fb57257f658252e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/cavecrew/SKILL.md",
+      "bytes": 463,
+      "sha256": "fb23c35556b434e3ad4efb9beb9c2637e9a12a2c1c9fc1873febbdc9d2111d81",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/caveman-commit/SKILL.md",
+      "bytes": 455,
+      "sha256": "6e27467e1479ac7f357df0db1210ea6a64a0430dd59086477b1fa7da014636fe",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/caveman-compress/SKILL.md",
+      "bytes": 518,
+      "sha256": "2b52e3f9d927c63db50851f88b6a3653251b564a968e9e724c61a68628dca168",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/caveman-help/SKILL.md",
+      "bytes": 441,
+      "sha256": "df8d1317075dbc5a474593fb9a8f1832d922ca027e6f816346d494055d820e8e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/caveman-review/SKILL.md",
+      "bytes": 377,
+      "sha256": "ba5752dd6411ee14bb1c0e411c32df02dccaa03163d0b087b8afe1d93c15339d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/caveman/SKILL.md",
+      "bytes": 547,
+      "sha256": "4f0cdde2695131805269ee803f4ee74f788d2d9a66fdf83db089dd21be082a36",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/code-review/SKILL.md",
+      "bytes": 407,
+      "sha256": "833d5327a4a4de884a066d6edd154a4d0be7c4ffd59553a159818ae30e48971f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/database-change-safety/SKILL.md",
+      "bytes": 656,
+      "sha256": "fc96c3f1d2b9ce4c3deff19b61ad8da89ce0609ace54ac5aa2f608cf97260fd9",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/delivery-operations/SKILL.md",
+      "bytes": 443,
+      "sha256": "501f74789ba2f5e9fdbf1df2f5a8622a1634f6abff029a121267bb0692cd6a27",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/design-brief-builder/SKILL.md",
+      "bytes": 386,
+      "sha256": "7bba8e625343c2bce4d10648b01e44762b9082f2265517766ea5704ae84571cf",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/design-maker/SKILL.md",
+      "bytes": 369,
+      "sha256": "79d1bf5e602a79340e34197be2dac1e9080d809923f89e80fc6c5d0480273e15",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/dev-builder/SKILL.md",
+      "bytes": 495,
+      "sha256": "5ff69ab8e8dbe6b2b5a8897c57f599d7005338df97899529d8ec607fc129edb2",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/dev-planner/SKILL.md",
+      "bytes": 397,
+      "sha256": "b7c73bc908378c20ea3df3da1c1dc92495db6833aba79e18f6a1127422be47d7",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/evolution-engine/SKILL.md",
+      "bytes": 428,
+      "sha256": "9a0ca7ae34470acd67bd659a5f51cf1d84e604691f6572721e69d78a8c4c02b5",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/frontend-engineering/SKILL.md",
+      "bytes": 531,
+      "sha256": "44348ab0caa37886022e5e5676ade6089e2665c3d0180cf33891ec167fc7355b",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/goal-creator/SKILL.md",
+      "bytes": 365,
+      "sha256": "514a7677142042f2e3d3d3f3ac78d38afb3e4d413fcb92c428de4c2980faebff",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail-audit/SKILL.md",
+      "bytes": 425,
+      "sha256": "1829100c26208f84f41691382fb5b61cd7180a3415ce477b9fe04a8ead67abf3",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail-debt/SKILL.md",
+      "bytes": 640,
+      "sha256": "5d87bdfd55e6168e28e280b3df059961245adc3a2d68cf098d001ebdf95b988f",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail-gain/SKILL.md",
+      "bytes": 592,
+      "sha256": "c75bae3646b7f23f976d68efbf51b6009434054dc116572616b0528923943f04",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail-help/SKILL.md",
+      "bytes": 445,
+      "sha256": "f5326326f9cf623dbdee0841b59be9bed379fb31791683f6e8aae696f4ce0876",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail-review/SKILL.md",
+      "bytes": 437,
+      "sha256": "c204aa53949793a2b9301e1b284b1b34f5be6ef01cce9f6046293eb99e9f712e",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/ponytail/SKILL.md",
+      "bytes": 812,
+      "sha256": "85290dd82d35795170449d680c556a839119a3d0a3625e0893d53eed870b49fd",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/product-spec-builder/SKILL.md",
+      "bytes": 416,
+      "sha256": "9e6bde918c69d5cbfded8abd3d2764f54a4e3b5332c3e8983a12d64965bd7be4",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/project-hygiene/SKILL.md",
+      "bytes": 519,
+      "sha256": "39572fc2e7ad1c6c3133d2d6ff9d38b7fbd95484ee88e821e4ddaf2b5382bba1",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/release-builder/SKILL.md",
+      "bytes": 456,
+      "sha256": "eda60344f95066c4c64a5af808d986302e6d396313db8798db8e9e6543341e43",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/skill-builder/SKILL.md",
+      "bytes": 349,
+      "sha256": "aca81dd1be5292d3a297f4e840bd652740c8568931eba9f156a559bf5e2b2906",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/skills/test-engineering/SKILL.md",
+      "bytes": 468,
+      "sha256": "6c9533828ad1f3d143773e800f65144b75b77e7203c0a27216e95745c42bbee7",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/.workbuddy/state/active-task.schema.json",
+      "bytes": 881,
+      "sha256": "a7de18cd4e395fb6e0078c1c1098cd0020364feec99a035f36c708f6f296b04d",
+      "origin": "adapter-runtime"
+    },
+    {
+      "path": "WorkBuddy适配/AGENTS.md",
+      "bytes": 6035,
+      "sha256": "fc292d27ab80eedb366776fd57aea758c15e6e3cb010546209709e76e9fe778c",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "WorkBuddy适配/CAVEMAN-LICENSE",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "WorkBuddy适配/PONYTAIL-LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "origin": "adapter-entry-or-license"
+    },
+    {
+      "path": "WorkBuddy适配/使用说明.md",
+      "bytes": 819,
+      "sha256": "4c3f45ccd9905e16d27c986390e84d071558a09a04d7bd759ae928f40ac0d991",
+      "origin": "adapter-documentation"
+    },
+    {
+      "path": "scripts/apply-to-project.cjs",
+      "bytes": 2316,
+      "sha256": "099a41eeda85c8969ff98755b46e219c3a70a255413b7d4a5f453487573704da",
+      "origin": "installer"
+    },
+    {
+      "path": "scripts/apply-to-project.ps1",
+      "bytes": 1564,
+      "sha256": "31bbacc138d27c382b0e52bd4d75d75f62be5503291937c3f08d0de4c3a22b65",
+      "origin": "installer"
+    },
+    {
+      "path": "scripts/lib/antigravity-layout.cjs",
+      "bytes": 8569,
+      "sha256": "47e69bdf6f9647b0b63ae41e496d7fbc5b5e217ec507b460e1db6cbf5fd6d174",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/apply-slim-lib.cjs",
+      "bytes": 32751,
+      "sha256": "706107aa7a6eb820e134dba61144fc5f39c515b3edcd434e774deef5276627ca",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/audit-skill-triggers.cjs",
+      "bytes": 3460,
+      "sha256": "e28e31910611c77f7b5a94f21649ac964a4d834b7124e200e3e1542e0dcf991d",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/check-installed-layout.cjs",
+      "bytes": 6641,
+      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/client-smoke.cjs",
+      "bytes": 12952,
+      "sha256": "560721179bf60228c4f5634dacb0c12dac3c790d561dd46562fd547cff1e0d79",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/detect-project-checks.cjs",
+      "bytes": 5137,
+      "sha256": "fc0a8e3e6d255ba8c55715a2a9dd32041b52f0f45754581d508daa183643f636",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/lib/validate-installed-compat.mjs",
+      "bytes": 1108,
+      "sha256": "0863882917ff88e691f07da7951d9924942a73eeee6d6fc8036fe640eb913017",
+      "origin": "installation-check"
+    },
+    {
+      "path": "scripts/tests/development-tools.test.cjs",
+      "bytes": 10516,
+      "sha256": "18b22f3e837d6be7e4a17e94086d91b5039533fb2951dee2d06a1d7012632ec1",
+      "origin": "offline-regression"
+    },
+    {
+      "path": "scripts/tests/hooks-root.test.cjs",
+      "bytes": 11181,
+      "sha256": "87cb0ddfb4d22ca480956741337793d4b8b79bdda9fb4facc59ce83d3017a801",
+      "origin": "offline-regression"
+    },
+    {
+      "path": "scripts/tests/patch-outside-root.test.cjs",
+      "bytes": 4989,
+      "sha256": "f5c03ac1070f9aaf5a828e884ddddfad9337244cc10598121f14b36f91af8885",
+      "origin": "offline-regression"
+    },
+    {
+      "path": "scripts/tests/portable-install.test.cjs",
+      "bytes": 4611,
+      "sha256": "3968ed5355626bffc8e4fe076b41e5fe9a238c529c201f2aadc769ef9ae83459",
+      "origin": "portable-offline-verification"
+    },
+    {
+      "path": "scripts/tests/quoted-shell-redirection.test.cjs",
+      "bytes": 5164,
+      "sha256": "69b9bf3eafb61d202004a2734549b0e6cf350ad7884588e7d323adc9f1fcd3ed",
+      "origin": "offline-regression"
+    },
+    {
+      "path": "scripts/tests/stream-redirection.test.cjs",
+      "bytes": 5752,
+      "sha256": "178ab28021f637582acc19d54df3d1a5d3925eaf68628983d2fc74cda7e56b8a",
+      "origin": "offline-regression"
+    },
+    {
+      "path": "scripts/validate-skill.py",
+      "bytes": 576,
+      "sha256": "774b18d857245dbc714db75be9218275417c5d0cd50fb5cd3dcba239963e60a6",
+      "origin": "portable-offline-verification"
+    },
+    {
+      "path": "scripts/verify-portable-export.py",
+      "bytes": 3791,
+      "sha256": "2c1f428bc08578332e9f08871c41e246fecca747eb1e6e2c8f02bfb4b7a5edfb",
+      "origin": "portable-offline-verification"
+    },
+    {
+      "path": "应用到项目.md",
+      "bytes": 1751,
+      "sha256": "da3ea625c83af1982721651b40a0cdade2afc5de188bd5e6d5e4d493267fe069",
+      "origin": "import-documentation"
+    }
+  ]
+}

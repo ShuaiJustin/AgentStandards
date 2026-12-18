@@ -1,0 +1,6 @@
+interface:
+  display_name: "Evolution Engine"
+  short_description: "把用户纠正、重复失败和工作摩擦整理为有证据且待确认的规则改进建议"
+  default_prompt: "Use $evolution-engine to turn these repeated corrections into a reviewed rule-change proposal."
+policy:
+  allow_implicit_invocation: true

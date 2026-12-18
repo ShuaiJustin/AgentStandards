@@ -1,0 +1,6 @@
+interface:
+  display_name: "Backend API Engineering"
+  short_description: "设计和实现后端与 API 契约、认证授权、错误模型、幂等与兼容性"
+  default_prompt: "Use $backend-api-engineering to design, implement, and verify this backend or API change."
+policy:
+  allow_implicit_invocation: true

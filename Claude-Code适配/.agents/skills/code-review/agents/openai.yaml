@@ -1,0 +1,6 @@
+interface:
+  display_name: "Code Review"
+  short_description: "审查需求正确性、工程质量、安全、测试、设计还原与 Git 变更边界"
+  default_prompt: "Use $code-review to perform an evidence-based review of the current implementation and diff."
+policy:
+  allow_implicit_invocation: true

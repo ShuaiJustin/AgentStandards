@@ -1,0 +1,6 @@
+interface:
+  display_name: "Test Engineering"
+  short_description: "制定风险匹配的测试策略，覆盖真实行为、数据隔离、不稳定根因与回归证据"
+  default_prompt: "Use $test-engineering to choose the right test layers and prove the requested behavior with fresh evidence."
+policy:
+  allow_implicit_invocation: true

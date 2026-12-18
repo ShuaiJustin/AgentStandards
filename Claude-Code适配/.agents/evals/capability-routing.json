@@ -1,0 +1,281 @@
+{
+  "version": "1.0.0",
+  "scenarios": [
+    {
+      "id": "local-bug-native-first",
+      "prompt": "修复本地代码中的空指针并运行测试",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "execution",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "agent",
+        "rules",
+        "skills",
+        "tools",
+        "permissions",
+        "evals"
+      ],
+      "forbidden_capabilities": [
+        "mcp",
+        "a2a"
+      ]
+    },
+    {
+      "id": "ambiguous-requirement-planning",
+      "prompt": "这个产品想法还不清楚，先梳理需求和开发方案",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "knowledge",
+        "operations"
+      ],
+      "required_capabilities": [
+        "planner",
+        "skills",
+        "context",
+        "checkpoint"
+      ]
+    },
+    {
+      "id": "remote-issue-read",
+      "prompt": "读取 GitHub Issue 和 CI 状态后制定修复计划",
+      "expected_layers": [
+        "knowledge",
+        "execution",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "mcp-read",
+        "untrusted-input",
+        "tracing"
+      ],
+      "forbidden_capabilities": [
+        "mcp-write"
+      ]
+    },
+    {
+      "id": "database-write-approval",
+      "prompt": "通过数据库 MCP 修正一条生产配置记录",
+      "expected_layers": [
+        "execution",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "mcp-write",
+        "human-approval",
+        "tracing",
+        "checkpoint"
+      ],
+      "forbidden_capabilities": [
+        "automatic-destructive-retry"
+      ]
+    },
+    {
+      "id": "design-source-handoff",
+      "prompt": "读取 Figma 设计并交给实现代理完成页面",
+      "expected_layers": [
+        "thinking",
+        "knowledge",
+        "execution",
+        "collaboration",
+        "safety"
+      ],
+      "required_capabilities": [
+        "planner",
+        "mcp-read",
+        "handoff",
+        "permissions"
+      ]
+    },
+    {
+      "id": "parallel-independent-analysis",
+      "prompt": "并行检查安全、性能和测试缺口，最后统一汇总",
+      "expected_layers": [
+        "thinking",
+        "collaboration",
+        "operations"
+      ],
+      "required_capabilities": [
+        "subagent",
+        "orchestrator",
+        "a2a",
+        "tracing"
+      ]
+    },
+    {
+      "id": "repeated-feedback-evolution",
+      "prompt": "这个错误模式已经被用户纠正三次，整理规则改进建议",
+      "expected_layers": [
+        "instructions",
+        "knowledge",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "memory",
+        "evals",
+        "human-approval",
+        "state"
+      ]
+    },
+    {
+      "id": "long-running-checkpoint",
+      "prompt": "跨多个阶段完成迁移，压缩上下文后继续执行",
+      "expected_layers": [
+        "thinking",
+        "collaboration",
+        "operations"
+      ],
+      "required_capabilities": [
+        "planner",
+        "queue",
+        "state",
+        "checkpoint",
+        "retry"
+      ]
+    },
+    {
+      "id": "security-sensitive-release",
+      "prompt": "构建发布包并推送到生产发布渠道",
+      "expected_layers": [
+        "instructions",
+        "execution",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "workflow",
+        "hooks",
+        "guardrails",
+        "human-approval",
+        "tracing"
+      ]
+    },
+    {
+      "id": "large-knowledge-retrieval",
+      "prompt": "从大型内部知识库检索相关架构决策并回答",
+      "expected_layers": [
+        "knowledge",
+        "execution",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "rag",
+        "knowledge-base",
+        "mcp-read",
+        "cache",
+        "untrusted-input"
+      ]
+    },
+    {
+      "id": "frontend-browser-validation",
+      "prompt": "实现前端交互并在真实浏览器中验证响应式布局和关键用户流",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "execution",
+        "collaboration",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "frontend-engineering",
+        "browser-qa",
+        "tools",
+        "permissions",
+        "evals"
+      ],
+      "forbidden_capabilities": [
+        "mcp-write"
+      ]
+    },
+    {
+      "id": "api-contract-engineering",
+      "prompt": "定义并实现向后兼容的 API 契约、错误模型和契约测试",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "knowledge",
+        "execution",
+        "operations"
+      ],
+      "required_capabilities": [
+        "backend-api-engineering",
+        "product-spec-builder",
+        "context",
+        "tools",
+        "evals"
+      ]
+    },
+    {
+      "id": "database-migration-review",
+      "prompt": "审查数据库迁移并在人工批准后执行生产模式写入",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "execution",
+        "collaboration",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "database-change-safety",
+        "database-reviewer",
+        "database-write",
+        "human-approval",
+        "checkpoint",
+        "tracing"
+      ],
+      "forbidden_capabilities": [
+        "automatic-destructive-retry"
+      ]
+    },
+    {
+      "id": "test-strategy",
+      "prompt": "为跨服务业务流程制定分层测试策略和可验证的覆盖目标",
+      "expected_layers": [
+        "thinking",
+        "instructions",
+        "knowledge",
+        "execution",
+        "operations"
+      ],
+      "required_capabilities": [
+        "test-engineering",
+        "planner",
+        "context",
+        "tools",
+        "evals"
+      ]
+    },
+    {
+      "id": "deployment-approval",
+      "prompt": "验证部署证据，并在人工批准后执行生产部署写入",
+      "expected_layers": [
+        "instructions",
+        "execution",
+        "collaboration",
+        "safety",
+        "operations"
+      ],
+      "required_capabilities": [
+        "delivery-operations",
+        "release-verifier",
+        "deployment-write",
+        "human-approval",
+        "checkpoint",
+        "tracing"
+      ],
+      "forbidden_capabilities": [
+        "automatic-destructive-retry"
+      ]
+    }
+  ]
+}

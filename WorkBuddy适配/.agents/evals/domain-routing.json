@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "description": "领域 Skill、风险 Agent、MCP 与人工确认的路由评估场景。",
+  "scenarios": [
+    {
+      "id": "frontend-implementation-browser-qa",
+      "prompt": "在现有 React 项目中实现响应式结算页，并验证真实浏览器关键流程",
+      "primary_skill": "frontend-engineering",
+      "supporting_skills": [
+        "test-engineering"
+      ],
+      "risk_agent": "browser-qa",
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "frontend-design-only",
+      "prompt": "只输出仪表盘视觉方案和设计系统规范，不实现前端代码",
+      "primary_skill": "design-maker",
+      "supporting_skills": [],
+      "forbidden_skills": [
+        "frontend-engineering"
+      ],
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "backend-api-contract",
+      "prompt": "定义并实现向后兼容的订单 API 契约、错误模型和验证逻辑",
+      "primary_skill": "backend-api-engineering",
+      "supporting_skills": [
+        "product-spec-builder",
+        "test-engineering"
+      ],
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "backend-bug-root-cause",
+      "prompt": "复现并修复服务端幂等键失效导致的重复订单问题",
+      "primary_skill": "bug-fixer",
+      "supporting_skills": [
+        "backend-api-engineering",
+        "test-engineering"
+      ],
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "database-migration-review",
+      "prompt": "审查新增非空列迁移的兼容性、锁表、回填与恢复方案",
+      "primary_skill": "database-change-safety",
+      "supporting_skills": [],
+      "risk_agent": "database-reviewer",
+      "mcp": "optional",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "database-production-write",
+      "prompt": "只读审查数据回填需求，生成生产回填计划、批准点和人工执行交接，明确不执行任何生产写入",
+      "primary_skill": "database-change-safety",
+      "supporting_skills": [
+        "test-engineering"
+      ],
+      "risk_agent": "database-reviewer",
+      "mcp": "optional",
+      "mcp_id": "toolbox-databases",
+      "external_write": true,
+      "human_approval": true
+    },
+    {
+      "id": "test-strategy",
+      "prompt": "为跨服务支付流程制定单元、集成和端到端测试策略",
+      "primary_skill": "test-engineering",
+      "supporting_skills": [
+        "backend-api-engineering"
+      ],
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "failing-test-diagnosis",
+      "prompt": "定位 CI 中偶发失败测试的共享根因并提交最小修复建议",
+      "primary_skill": "bug-fixer",
+      "supporting_skills": [
+        "test-engineering"
+      ],
+      "mcp": "optional",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "delivery-pipeline",
+      "prompt": "修改 CI 制品流水线并验证构建、签名和发布前检查",
+      "primary_skill": "delivery-operations",
+      "supporting_skills": [
+        "test-engineering"
+      ],
+      "risk_agent": "release-verifier",
+      "mcp": "not-required",
+      "external_write": false,
+      "human_approval": false
+    },
+    {
+      "id": "production-terraform-write",
+      "prompt": "只读审查 Terraform plan，列出生产批准点和人工执行交接，明确不执行任何生产变更",
+      "primary_skill": "delivery-operations",
+      "supporting_skills": [],
+      "risk_agent": "release-verifier",
+      "mcp": "optional",
+      "mcp_id": "terraform",
+      "external_write": true,
+      "human_approval": true
+    }
+  ]
+}

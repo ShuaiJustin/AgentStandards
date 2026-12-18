@@ -1,0 +1,2 @@
+description = "展示 Caveman 模式和命令速查"
+prompt = "展示 Caveman 速查卡：/caveman lite|full|ultra|wenyan-lite|wenyan|wenyan-ultra，/caveman-commit，/caveman-review，/caveman-compress <file>。说明停用方式：停止 caveman、普通模式、stop caveman、normal mode。一次性展示，不改变模式。"

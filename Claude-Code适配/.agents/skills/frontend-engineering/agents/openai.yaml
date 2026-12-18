@@ -1,0 +1,6 @@
+interface:
+  display_name: "Frontend Engineering"
+  short_description: "实现和验证页面、组件、交互、响应式布局、可访问性与前端运行时行为"
+  default_prompt: "Use $frontend-engineering to implement and verify this frontend change in the existing project stack."
+policy:
+  allow_implicit_invocation: true

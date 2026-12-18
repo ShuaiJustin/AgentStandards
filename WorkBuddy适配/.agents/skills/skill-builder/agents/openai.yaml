@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill Builder"
+  short_description: "在现有技能确实无法覆盖高频工作时创建、修订并验证精简的项目技能"
+  default_prompt: "Use $skill-builder to update or create the smallest reusable skill for this approved workflow gap."
+policy:
+  allow_implicit_invocation: true

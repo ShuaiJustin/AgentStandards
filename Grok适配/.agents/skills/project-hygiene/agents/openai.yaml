@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Hygiene"
+  short_description: "整齐应用 AI 模板、归位项目文件、清理临时产物并保护 Git 提交边界"
+  default_prompt: "Use $project-hygiene to apply this template without polluting the repository or overwriting project conventions."
+policy:
+  allow_implicit_invocation: true

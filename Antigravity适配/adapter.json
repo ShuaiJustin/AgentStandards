@@ -1,0 +1,13 @@
+{
+  "adapter": "antigravity",
+  "version": 1,
+  "verified_on": "2026-12-14",
+  "shared_source": "Codex适配/.agents",
+  "native_rule_entry": "AGENTS.md",
+  "native_rule_body": ".agents/AGENTS.md",
+  "native_rule_directory": ".agents/rules",
+  "native_skill_directory": ".agents/skills",
+  "hook_runtime": false,
+  "mcp_config_installed": false,
+  "legacy_workflows_installed": false
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bug Fixer"
+  short_description: "基于证据复现、诊断并修复缺陷、回归测试失败和安全问题"
+  default_prompt: "Use $bug-fixer to reproduce this failure, identify the root cause, and verify the smallest correct fix."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,2 @@
+description = "生成简短 Conventional Commit 提交信息"
+prompt = "为当前变更生成简短提交信息。使用 Conventional Commits。主题尽量不超过 50 字符，祈使语气，无句号。正文只在原因、breaking change、迁移、安全修复或回滚不明显时写。只输出可直接使用的提交信息代码块。"

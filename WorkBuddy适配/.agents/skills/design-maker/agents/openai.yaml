@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Maker"
+  short_description: "把已明确的界面需求转成页面状态、组件结构和可交付的具体设计产物"
+  default_prompt: "Use $design-maker to produce the concrete UI states and component structure for this approved brief."
+policy:
+  allow_implicit_invocation: true

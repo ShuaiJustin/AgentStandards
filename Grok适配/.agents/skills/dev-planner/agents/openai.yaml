@@ -1,0 +1,6 @@
+interface:
+  display_name: "Development Planner"
+  short_description: "将明确需求和设计拆成有序开发阶段、依赖、风险以及可验证步骤"
+  default_prompt: "Use $dev-planner to create an ordered DEV-PLAN.md with dependencies, risks, and verification steps."
+policy:
+  allow_implicit_invocation: true

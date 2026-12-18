@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail Gain"
+  short_description: "展示 Ponytail 基准测试中的代码量、成本和速度收益计分卡与适用边界"
+  default_prompt: "Use $ponytail-gain to show the measured Ponytail benchmark impact and its limits."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Brief Builder"
+  short_description: "在界面开发前澄清视觉方向、交互风格与体验要求并形成设计简报"
+  default_prompt: "Use $design-brief-builder to turn this vague interface idea into a concrete Design-Brief.md."
+policy:
+  allow_implicit_invocation: true

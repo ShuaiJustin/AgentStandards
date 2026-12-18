@@ -1,0 +1,6 @@
+interface:
+  display_name: "Delivery Operations"
+  short_description: "设计和验证 CI/CD、质量门、灰度发布、健康监控、停止与回滚路径"
+  default_prompt: "Use $delivery-operations to define and verify the quality gates, rollout, observability, and rollback plan."
+policy:
+  allow_implicit_invocation: true

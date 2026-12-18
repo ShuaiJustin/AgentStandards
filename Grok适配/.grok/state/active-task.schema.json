@@ -1,0 +1,51 @@
+{
+  "title": "Grok active task state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "goal",
+    "phase",
+    "next_step",
+    "changed_files",
+    "verification",
+    "updated_at"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "goal": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "phase": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "next_step": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "changed_files": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "maxLength": 200
+      }
+    },
+    "verification": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "maxLength": 200
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "maxLength": 80
+    }
+  }
+}

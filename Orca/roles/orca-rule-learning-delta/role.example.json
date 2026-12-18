@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "role": "规则学习",
+  "skill": "orca-rule-learning-delta",
+  "enabled": false,
+  "projects": [],
+  "model_policy": {
+    "routine": "gpt-6.1-sol",
+    "complex_judgment": "gpt-6.3-astra",
+    "effort": "max",
+    "rate_limit": "checkpoint-and-pause",
+    "automatic_upgrade": false
+  },
+  "permissions": "explicitly-authorized-scope-only"
+}

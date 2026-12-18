@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail"
+  short_description: "在代码任务中选择最小正确实现并避免无用抽象、样板代码和额外依赖"
+  default_prompt: "Use $ponytail to find the smallest correct implementation for this code task."
+policy:
+  allow_implicit_invocation: true

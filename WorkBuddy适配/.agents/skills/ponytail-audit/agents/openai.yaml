@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail Audit"
+  short_description: "扫描整个代码库并按收益排序报告可以删除、简化或替换的过度工程"
+  default_prompt: "Use $ponytail-audit to inspect the whole repository for removable complexity and unnecessary dependencies."
+policy:
+  allow_implicit_invocation: true

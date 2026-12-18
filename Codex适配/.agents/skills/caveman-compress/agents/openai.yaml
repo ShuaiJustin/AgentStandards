@@ -1,0 +1,6 @@
+interface:
+  display_name: "Caveman Compress"
+  short_description: "压缩 AGENTS、项目笔记和待办等记忆文件并保留命令、路径与技术实质"
+  default_prompt: "Use $caveman-compress to reduce this memory file while preserving its technical meaning and structure."
+policy:
+  allow_implicit_invocation: true

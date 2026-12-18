@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "kind": "portable-template",
+  "enabled": false,
+  "name": "开发规范每日学习",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0;BYSECOND=0"
+  },
+  "role": "orca-rule-learning-delta",
+  "projects": [],
+  "instructions_file": "../notes/daily-learning.md",
+  "model": "gpt-6.1-sol",
+  "effort": "max",
+  "on_rate_limit": "checkpoint-and-pause",
+  "permission_scope": "read-only-research; writes require existing project authorization",
+  "creates_additional_automations": false
+}

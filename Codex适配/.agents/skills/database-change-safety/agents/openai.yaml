@@ -1,0 +1,6 @@
+interface:
+  display_name: "Database Change Safety"
+  short_description: "审查数据库 Schema、迁移、索引、锁、回填、恢复和生产变更风险"
+  default_prompt: "Use $database-change-safety to review this database change and produce a reversible, verifiable execution plan."
+policy:
+  allow_implicit_invocation: true

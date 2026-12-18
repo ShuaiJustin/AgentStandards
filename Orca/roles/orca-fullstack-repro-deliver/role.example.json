@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "role": "全栈交付",
+  "skill": "orca-fullstack-repro-deliver",
+  "enabled": false,
+  "projects": [],
+  "model_policy": {
+    "routine": "gpt-6.1-sol",
+    "complex_judgment": "gpt-6.3-astra",
+    "effort": "max",
+    "rate_limit": "checkpoint-and-pause",
+    "automatic_upgrade": false
+  },
+  "permissions": "explicitly-authorized-scope-only"
+}

@@ -1,0 +1,2 @@
+description = "把 ponytail: 注释收集成可跟踪的债务台账"
+prompt = "收集本仓库中所有 `ponytail:` 注释，形成债务台账，避免延期项变成“以后再说就是永远不做”。在整棵目录树里搜索注释标记（grep -rnE '(#|//) ?ponytail:' .，跳过 node_modules/.git/build 产物）。按文件分组，每个标记一行：<file>:<line> - <what was simplified>. ceiling: <the limit named in the comment>. upgrade: <the trigger to revisit>. 对没有写明升级路径或触发条件的标记打上 no-trigger 标签，这类最容易悄悄腐化。最后输出标记总数，以及缺少触发条件的数量。如果没有发现，输出：'No ponytail: debt. Clean ledger.' 只报告，不修改文件。"

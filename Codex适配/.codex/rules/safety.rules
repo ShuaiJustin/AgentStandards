@@ -1,0 +1,77 @@
+# High-risk commands require an explicit approval before they can run outside the sandbox.
+
+prefix_rule(
+    pattern = ["git", "reset", "--hard"],
+    decision = "prompt",
+    justification = "A hard reset can discard local work; confirm the exact target and impact first.",
+    match = ["git reset --hard", "git reset --hard HEAD", "git reset --hard origin/main"],
+    not_match = ["git reset --soft HEAD~1", "git status"],
+)
+
+prefix_rule(
+    pattern = ["git", "clean"],
+    decision = "prompt",
+    justification = "git clean can permanently delete untracked files; inspect with git clean -n first.",
+    match = ["git clean -fd", "git clean -fdx", "git clean -n"],
+    not_match = ["git status", "git diff"],
+)
+
+prefix_rule(
+    pattern = ["git", "push", ["--force", "--force-with-lease", "-f"]],
+    decision = "prompt",
+    justification = "Force-pushing rewrites remote history; confirm the branch and collaborators first.",
+    match = [
+        "git push --force origin main",
+        "git push --force-with-lease origin feature",
+        "git push -f origin topic",
+    ],
+    not_match = ["git push origin main", "git push"],
+)
+
+prefix_rule(
+    pattern = [["rm", "rmdir"], ["-rf", "-fr", "-r", "--recursive"]],
+    decision = "prompt",
+    justification = "Recursive deletion is irreversible; verify the resolved target stays inside the intended directory.",
+    match = ["rm -rf build", "rm -r dist", "rmdir --recursive cache"],
+    not_match = ["rm file.txt", "rmdir empty-dir"],
+)
+
+prefix_rule(
+    pattern = ["Remove-Item"],
+    decision = "prompt",
+    justification = "PowerShell deletion can be destructive; verify literal resolved paths before approval.",
+    match = ["Remove-Item -LiteralPath temp.txt", "Remove-Item -Recurse -LiteralPath build"],
+    not_match = ["Get-Item temp.txt", "Test-Path temp.txt"],
+)
+
+prefix_rule(
+    pattern = ["terraform", "destroy"],
+    decision = "prompt",
+    justification = "Infrastructure destruction requires explicit confirmation of workspace and plan.",
+    match = ["terraform destroy", "terraform destroy -auto-approve"],
+    not_match = ["terraform plan", "terraform validate"],
+)
+
+prefix_rule(
+    pattern = ["kubectl", "delete"],
+    decision = "prompt",
+    justification = "Deleting cluster resources requires explicit confirmation of context, namespace, and target.",
+    match = ["kubectl delete pod api-0", "kubectl delete namespace staging"],
+    not_match = ["kubectl get pods", "kubectl describe pod api-0"],
+)
+
+prefix_rule(
+    pattern = ["docker", "system", "prune"],
+    decision = "prompt",
+    justification = "Docker system prune can remove shared local images, caches, networks, and volumes.",
+    match = ["docker system prune", "docker system prune -a"],
+    not_match = ["docker system df", "docker ps"],
+)
+
+prefix_rule(
+    pattern = [["npm", "pnpm", "yarn"], "publish"],
+    decision = "prompt",
+    justification = "Publishing creates an external package release; confirm registry, package, and version.",
+    match = ["npm publish", "pnpm publish", "yarn publish"],
+    not_match = ["npm pack", "pnpm build", "yarn test"],
+)

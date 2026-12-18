@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail Debt"
+  short_description: "收集代码库中的 ponytail 延期注释并形成可追踪的一次性技术债台账"
+  default_prompt: "Use $ponytail-debt to inventory all deferred Ponytail shortcuts and comments in this repository."
+policy:
+  allow_implicit_invocation: true

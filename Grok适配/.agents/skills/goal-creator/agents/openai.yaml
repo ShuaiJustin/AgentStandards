@@ -1,0 +1,6 @@
+interface:
+  display_name: "Goal Creator"
+  short_description: "把边界清晰的阶段任务转换成可持续执行且具有可验证完成条件的目标"
+  default_prompt: "Use $goal-creator to define a measurable execution goal and its completion conditions."
+policy:
+  allow_implicit_invocation: true

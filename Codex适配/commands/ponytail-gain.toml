@@ -1,0 +1,2 @@
+description = "展示 ponytail 的已测量影响计分卡（更少代码、成本和时间）"
+prompt = "展示 ponytail 收益计分卡。一次性运行，不修改任何状态：不要切换模式，不要写 flag 文件，不要持久化。把已发布的基准测试中位数（5 个日常任务；模型 Haiku、Sonnet、Opus；来源 benchmarks/ 和 README）渲染为纯 ASCII 条形图：代码行数，no-skill 100% 对比 ponytail 6-20%（减少 80-94%）；成本，no-skill 100% 对比 ponytail 23-53%（减少 47-77%）；速度，ponytail 快 3-6 倍。条形长度表示测量范围，标签承载精确数字。这些是基准测试中位数，不是当前仓库数字。绝不要输出当前仓库节省数：未构建版本从未写出来，真实仓库里没有可相减的基线。要查看当前仓库真实信息，指向 /ponytail-debt（已计数的捷径台账）和 /ponytail-audit（仍可删除的内容）。只报告。"

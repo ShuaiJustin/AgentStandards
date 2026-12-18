@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cavecrew"
+  short_description: "将独立的定位、小改和审查任务分派给压缩输出子代理并节省上下文"
+  default_prompt: "Use $cavecrew to split these independent investigations into focused, compressed subagent tasks."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Caveman Review"
+  short_description: "用高信号短句审查代码差异并给出位置、问题和最小修复建议"
+  default_prompt: "Use $caveman-review to review this diff with concise, location-specific findings only."
+policy:
+  allow_implicit_invocation: true

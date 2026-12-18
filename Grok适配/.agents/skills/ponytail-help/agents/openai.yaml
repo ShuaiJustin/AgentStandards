@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ponytail Help"
+  short_description: "展示 Ponytail 模式、强度、相关技能和命令的单次快速参考与说明"
+  default_prompt: "Use $ponytail-help to show the available Ponytail modes, skills, and commands."
+policy:
+  allow_implicit_invocation: false

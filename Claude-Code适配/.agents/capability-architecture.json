@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "layers": [
+    {
+      "id": "thinking",
+      "name": "思考层",
+      "capabilities": [
+        "model",
+        "agent",
+        "planner",
+        "subagent"
+      ]
+    },
+    {
+      "id": "instructions",
+      "name": "指令层",
+      "capabilities": [
+        "prompt",
+        "instructions",
+        "rules",
+        "skills"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "name": "知识层",
+      "capabilities": [
+        "context",
+        "memory",
+        "rag",
+        "knowledge-base"
+      ]
+    },
+    {
+      "id": "execution",
+      "name": "执行层",
+      "capabilities": [
+        "tools",
+        "mcp",
+        "api",
+        "workflow",
+        "hooks"
+      ]
+    },
+    {
+      "id": "collaboration",
+      "name": "协作层",
+      "capabilities": [
+        "orchestrator",
+        "handoff",
+        "a2a",
+        "queue"
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "安全层",
+      "capabilities": [
+        "guardrails",
+        "permissions",
+        "sandbox",
+        "human-approval"
+      ]
+    },
+    {
+      "id": "operations",
+      "name": "运维层",
+      "capabilities": [
+        "state",
+        "checkpoint",
+        "tracing",
+        "evals",
+        "retry",
+        "cache"
+      ]
+    }
+  ],
+  "routing_order": [
+    "classify-task-and-risk",
+    "load-applicable-instructions-and-skills",
+    "select-domain-skill-and-risk-agent",
+    "select-context-and-knowledge-sources",
+    "prefer-native-tools-before-mcp-or-api",
+    "choose-agent-orchestration-only-when-beneficial",
+    "apply-permissions-sandbox-and-human-approval",
+    "checkpoint-long-work-and-record-verification",
+    "turn-repeated-feedback-into-reviewed-proposals"
+  ],
+  "mcp_policy": {
+    "catalog": ".agents/mcp/catalog.json",
+    "default": "optional",
+    "native_first": true,
+    "external_content_is_untrusted": true,
+    "human_approval_for_writes": true,
+    "credentials": "environment-or-oauth",
+    "destructive_retry": "forbidden",
+    "project_specific_configuration": true
+  },
+  "learning_policy": {
+    "mode": "controlled-evolution",
+    "capture_repeated_feedback": true,
+    "proposal_before_change": true,
+    "human_approval_before_rule_change": true,
+    "validate_before_rollout": true
+  },
+  "operations_policy": {
+    "checkpoint_long_tasks": true,
+    "trace_external_actions": true,
+    "retry_only_reversible_operations": true,
+    "cache_only_with_invalidation": true,
+    "fresh_evidence_before_completion": true
+  }
+}

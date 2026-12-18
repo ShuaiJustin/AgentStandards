@@ -1,0 +1,16 @@
+# Local material is outside the portable export profile.
+.env
+.env.*
+**/MEMORY.md
+**/memory/
+**/memories/
+**/logs/
+**/screenshots/
+**/backups/
+**/incoming/
+**/__pycache__/
+**/*.pyc
+**/*.log
+**/active-task.json
+.github/workflows/
+export-audit/

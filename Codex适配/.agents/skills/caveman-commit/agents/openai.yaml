@@ -1,0 +1,6 @@
+interface:
+  display_name: "Caveman Commit"
+  short_description: "根据实际变更生成简短准确并符合 Conventional Commits 的提交信息"
+  default_prompt: "Use $caveman-commit to produce a concise Conventional Commit message for the current diff."
+policy:
+  allow_implicit_invocation: true

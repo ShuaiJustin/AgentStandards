@@ -1,0 +1,6 @@
+interface:
+  display_name: "Caveman Help"
+  short_description: "展示 Caveman 模式、强度、技能和命令的单次快速参考与使用说明"
+  default_prompt: "Use $caveman-help to show the available Caveman modes and commands."
+policy:
+  allow_implicit_invocation: false

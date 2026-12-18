@@ -1,0 +1,937 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "bug-fixer",
+      "display_name": "Bug Fixer",
+      "short_description": "基于证据复现、诊断并修复缺陷、回归测试失败和安全问题",
+      "default_prompt": "Use $bug-fixer to reproduce this failure, identify the root cause, and verify the smallest correct fix.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "登录接口返回错误，测试也失败了，帮我定位并修复缺陷",
+          "top_k": 3
+        },
+        {
+          "prompt": "这个安全漏洞怎样复现和修复",
+          "top_k": 3
+        },
+        {
+          "prompt": "修复这个回归问题，先拿证据再动代码",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "审查这个 PR 的整体工程质量",
+          "owner": "code-review"
+        },
+        {
+          "prompt": "为新功能规划开发阶段",
+          "owner": "dev-planner"
+        }
+      ]
+    },
+    {
+      "name": "cavecrew",
+      "display_name": "Cavecrew",
+      "short_description": "将独立的定位、小改和审查任务分派给压缩输出子代理并节省上下文",
+      "default_prompt": "Use $cavecrew to split these independent investigations into focused, compressed subagent tasks.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "use cavecrew 并行定位这三个互不相关的问题",
+          "top_k": 1
+        },
+        {
+          "prompt": "派发压缩输出子代理检查两个独立模块",
+          "top_k": 3
+        },
+        {
+          "prompt": "这个排查会吃很多上下文，用子代理压缩结果",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "只需要把最终回答写短一点",
+          "owner": "caveman"
+        },
+        {
+          "prompt": "审查这个完整 PR 的需求正确性",
+          "owner": "code-review"
+        }
+      ]
+    },
+    {
+      "name": "caveman",
+      "display_name": "Caveman",
+      "short_description": "在保持技术准确性的前提下压缩回答、减少无效表达并节省输出上下文",
+      "default_prompt": "Use $caveman to answer this task with concise, technically complete wording.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "caveman full，少说废话但保留风险",
+          "top_k": 1
+        },
+        {
+          "prompt": "请简短回答并减少输出 token",
+          "top_k": 3
+        },
+        {
+          "prompt": "压缩输出，只给高信号结论",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "压缩 AGENTS.md 这个记忆文件",
+          "owner": "caveman-compress"
+        },
+        {
+          "prompt": "派三个子代理并压缩它们的结果",
+          "owner": "cavecrew"
+        }
+      ]
+    },
+    {
+      "name": "caveman-commit",
+      "display_name": "Caveman Commit",
+      "short_description": "根据实际变更生成简短准确并符合 Conventional Commits 的提交信息",
+      "default_prompt": "Use $caveman-commit to produce a concise Conventional Commit message for the current diff.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "为当前 diff 写一个简短 commit message",
+          "top_k": 1
+        },
+        {
+          "prompt": "生成符合 Conventional Commits 的提交信息",
+          "top_k": 1
+        },
+        {
+          "prompt": "用 caveman-commit 总结这次变更",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "准备构建并发布新版本",
+          "owner": "release-builder"
+        },
+        {
+          "prompt": "压缩这份项目笔记",
+          "owner": "caveman-compress"
+        }
+      ]
+    },
+    {
+      "name": "caveman-compress",
+      "display_name": "Caveman Compress",
+      "short_description": "压缩 AGENTS、项目笔记和待办等记忆文件并保留命令、路径与技术实质",
+      "default_prompt": "Use $caveman-compress to reduce this memory file while preserving its technical meaning and structure.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "压缩这份 AGENTS.md，保留路径和命令",
+          "top_k": 1
+        },
+        {
+          "prompt": "减少项目笔记占用的 token",
+          "top_k": 3
+        },
+        {
+          "prompt": "用 caveman-compress 精简 todo 记忆文件",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "最终回复请尽量简短",
+          "owner": "caveman"
+        },
+        {
+          "prompt": "生成简短提交信息",
+          "owner": "caveman-commit"
+        }
+      ]
+    },
+    {
+      "name": "caveman-help",
+      "display_name": "Caveman Help",
+      "short_description": "展示 Caveman 模式、强度、技能和命令的单次快速参考与使用说明",
+      "default_prompt": "Use $caveman-help to show the available Caveman modes and commands.",
+      "allow_implicit_invocation": false,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "caveman 有哪些命令",
+          "top_k": 1
+        },
+        {
+          "prompt": "显示 caveman 帮助和模式说明",
+          "top_k": 1
+        },
+        {
+          "prompt": "/caveman-help",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "ponytail 有哪些功能",
+          "owner": "ponytail-help"
+        },
+        {
+          "prompt": "把这个回答压缩到三句话",
+          "owner": "caveman"
+        }
+      ]
+    },
+    {
+      "name": "caveman-review",
+      "display_name": "Caveman Review",
+      "short_description": "用高信号短句审查代码差异并给出位置、问题和最小修复建议",
+      "default_prompt": "Use $caveman-review to review this diff with concise, location-specific findings only.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "用短句审查这个 diff，每条带位置",
+          "top_k": 3
+        },
+        {
+          "prompt": "caveman-review this PR",
+          "top_k": 1
+        },
+        {
+          "prompt": "给我高信号、压缩格式的代码审查意见",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "全面审查需求、安全、测试和 git 变更范围",
+          "owner": "code-review"
+        },
+        {
+          "prompt": "只找这个 diff 中的过度工程",
+          "owner": "ponytail-review"
+        },
+        {
+          "prompt": "审查这个 PR 的正确性、安全和测试",
+          "owner": "code-review"
+        }
+      ]
+    },
+    {
+      "name": "code-review",
+      "display_name": "Code Review",
+      "short_description": "审查需求正确性、工程质量、安全、测试、设计还原与 Git 变更边界",
+      "default_prompt": "Use $code-review to perform an evidence-based review of the current implementation and diff.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "全面审查这个实现是否符合需求并检查安全和测试",
+          "top_k": 3
+        },
+        {
+          "prompt": "review this PR，按严重程度列出问题",
+          "top_k": 3
+        },
+        {
+          "prompt": "检查设计还原和 git 变更里有没有误提交 AI 配置",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "只找过度工程和可以删除的代码",
+          "owner": "ponytail-review"
+        },
+        {
+          "prompt": "用极短句输出审查结果",
+          "owner": "caveman-review"
+        }
+      ]
+    },
+    {
+      "name": "design-brief-builder",
+      "display_name": "Design Brief Builder",
+      "short_description": "在界面开发前澄清视觉方向、交互风格与体验要求并形成设计简报",
+      "default_prompt": "Use $design-brief-builder to turn this vague interface idea into a concrete Design-Brief.md.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "界面方向还很模糊，先整理视觉和交互简报",
+          "top_k": 3
+        },
+        {
+          "prompt": "开发前生成 Design-Brief.md",
+          "top_k": 1
+        },
+        {
+          "prompt": "澄清这个产品应该是什么视觉风格",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "按已经确认的设计产出页面组件和状态",
+          "owner": "design-maker"
+        },
+        {
+          "prompt": "把产品想法整理成验收需求",
+          "owner": "product-spec-builder"
+        }
+      ]
+    },
+    {
+      "name": "design-maker",
+      "display_name": "Design Maker",
+      "short_description": "把已明确的界面需求转成页面状态、组件结构和可交付的具体设计产物",
+      "default_prompt": "Use $design-maker to produce the concrete UI states and component structure for this approved brief.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "根据设计简报产出完整页面和各状态",
+          "top_k": 3
+        },
+        {
+          "prompt": "给出这个界面的组件结构和设计交付",
+          "top_k": 3
+        },
+        {
+          "prompt": "功能已经明确，现在做具体 UI 设计",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "视觉方向不清楚，先写设计简报",
+          "owner": "design-brief-builder"
+        },
+        {
+          "prompt": "按照现有计划直接实现代码",
+          "owner": "dev-builder"
+        }
+      ]
+    },
+    {
+      "name": "dev-builder",
+      "display_name": "Development Builder",
+      "short_description": "按产品规格、设计简报和开发计划实现限定范围并提供完整验证证据",
+      "default_prompt": "Use $dev-builder to implement the approved plan with scoped changes and fresh verification evidence.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "按 Product-Spec 和 DEV-PLAN 实现这个功能",
+          "top_k": 3
+        },
+        {
+          "prompt": "需求与设计已确认，现在开始编码并验证",
+          "top_k": 3
+        },
+        {
+          "prompt": "根据计划完成限定范围的产品开发",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "先把实现阶段、依赖和风险规划出来",
+          "owner": "dev-planner"
+        },
+        {
+          "prompt": "产品需求还不清楚，先写规格",
+          "owner": "product-spec-builder"
+        }
+      ]
+    },
+    {
+      "name": "dev-planner",
+      "display_name": "Development Planner",
+      "short_description": "将明确需求和设计拆成有序开发阶段、依赖、风险以及可验证步骤",
+      "default_prompt": "Use $dev-planner to create an ordered DEV-PLAN.md with dependencies, risks, and verification steps.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "创建 DEV-PLAN.md，列出阶段、依赖和验证",
+          "top_k": 1
+        },
+        {
+          "prompt": "需求已明确，先规划开发顺序和风险",
+          "top_k": 3
+        },
+        {
+          "prompt": "规划 GitHub MCP、多个子代理和 tracing 的七层能力路由",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "按照计划开始编码",
+          "owner": "dev-builder"
+        },
+        {
+          "prompt": "把模糊想法整理成产品需求",
+          "owner": "product-spec-builder"
+        }
+      ]
+    },
+    {
+      "name": "evolution-engine",
+      "display_name": "Evolution Engine",
+      "short_description": "把用户纠正、重复失败和工作摩擦整理为有证据且待确认的规则改进建议",
+      "default_prompt": "Use $evolution-engine to turn these repeated corrections into a reviewed rule-change proposal.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "把最近反复出现的用户纠正整理成规则建议",
+          "top_k": 3
+        },
+        {
+          "prompt": "分析进化信号并提出可确认的模板改进",
+          "top_k": 3
+        },
+        {
+          "prompt": "这个失败模式重复很多次，应该更新规则",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "新建一个专门处理发布流程的技能",
+          "owner": "skill-builder"
+        },
+        {
+          "prompt": "修复当前测试失败",
+          "owner": "bug-fixer"
+        }
+      ]
+    },
+    {
+      "name": "goal-creator",
+      "display_name": "Goal Creator",
+      "short_description": "把边界清晰的阶段任务转换成可持续执行且具有可验证完成条件的目标",
+      "default_prompt": "Use $goal-creator to define a measurable execution goal and its completion conditions.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "把这个完整阶段创建成可验证的执行目标",
+          "top_k": 3
+        },
+        {
+          "prompt": "定义目标条件，让任务持续执行直到完成",
+          "top_k": 3
+        },
+        {
+          "prompt": "为这项边界清楚的工作建立 measurable goal",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "把功能拆成详细开发步骤",
+          "owner": "dev-planner"
+        },
+        {
+          "prompt": "需求仍然模糊，需要产品规格",
+          "owner": "product-spec-builder"
+        }
+      ]
+    },
+    {
+      "name": "ponytail",
+      "display_name": "Ponytail",
+      "short_description": "在代码任务中选择最小正确实现并避免无用抽象、样板代码和额外依赖",
+      "default_prompt": "Use $ponytail to find the smallest correct implementation for this code task.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "用最简单的正确方案实现，不要过度工程",
+          "top_k": 3
+        },
+        {
+          "prompt": "ponytail full，优先标准库和现有依赖",
+          "top_k": 1
+        },
+        {
+          "prompt": "这个实现太膨胀了，走最短路径",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "扫描整个仓库并列出可删除的过度工程",
+          "owner": "ponytail-audit"
+        },
+        {
+          "prompt": "审查这个 diff 里有哪些推测性抽象",
+          "owner": "ponytail-review"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-audit",
+      "display_name": "Ponytail Audit",
+      "short_description": "扫描整个代码库并按收益排序报告可以删除、简化或替换的过度工程",
+      "default_prompt": "Use $ponytail-audit to inspect the whole repository for removable complexity and unnecessary dependencies.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "审计整个代码库有哪些膨胀可以删",
+          "top_k": 3
+        },
+        {
+          "prompt": "ponytail-audit 这个仓库的过度工程",
+          "top_k": 1
+        },
+        {
+          "prompt": "扫描全仓并给出按收益排序的简化清单",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "只审查当前 diff 的过度设计",
+          "owner": "ponytail-review"
+        },
+        {
+          "prompt": "列出代码里的 ponytail 延期注释",
+          "owner": "ponytail-debt"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-debt",
+      "display_name": "Ponytail Debt",
+      "short_description": "收集代码库中的 ponytail 延期注释并形成可追踪的一次性技术债台账",
+      "default_prompt": "Use $ponytail-debt to inventory all deferred Ponytail shortcuts and comments in this repository.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "列出仓库里所有 ponytail 延后处理的事项",
+          "top_k": 1
+        },
+        {
+          "prompt": "生成 ponytail debt 技术债台账",
+          "top_k": 1
+        },
+        {
+          "prompt": "我们标记了哪些以后再做的捷径",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "扫描整个仓库的所有过度工程",
+          "owner": "ponytail-audit"
+        },
+        {
+          "prompt": "显示 Ponytail 的基准收益",
+          "owner": "ponytail-gain"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-gain",
+      "display_name": "Ponytail Gain",
+      "short_description": "展示 Ponytail 基准测试中的代码量、成本和速度收益计分卡与适用边界",
+      "default_prompt": "Use $ponytail-gain to show the measured Ponytail benchmark impact and its limits.",
+      "allow_implicit_invocation": false,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "show ponytail impact scoreboard",
+          "top_k": 1
+        },
+        {
+          "prompt": "Ponytail 基准测试节省了多少",
+          "top_k": 1
+        },
+        {
+          "prompt": "/ponytail-gain",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "Ponytail 有哪些命令",
+          "owner": "ponytail-help"
+        },
+        {
+          "prompt": "列出仓库里的 Ponytail 技术债",
+          "owner": "ponytail-debt"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-help",
+      "display_name": "Ponytail Help",
+      "short_description": "展示 Ponytail 模式、强度、相关技能和命令的单次快速参考与说明",
+      "default_prompt": "Use $ponytail-help to show the available Ponytail modes, skills, and commands.",
+      "allow_implicit_invocation": false,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "ponytail 有哪些命令",
+          "top_k": 1
+        },
+        {
+          "prompt": "显示 ponytail 帮助和模式说明",
+          "top_k": 1
+        },
+        {
+          "prompt": "/ponytail-help",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "caveman 有哪些命令",
+          "owner": "caveman-help"
+        },
+        {
+          "prompt": "显示 Ponytail 的节省计分卡",
+          "owner": "ponytail-gain"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-review",
+      "display_name": "Ponytail Review",
+      "short_description": "专门审查当前差异中的重复实现、不必要依赖、推测性抽象和无用灵活性",
+      "default_prompt": "Use $ponytail-review to find removable overengineering in this diff without performing a general review.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": true,
+      "positive": [
+        {
+          "prompt": "审查这个 diff 有没有过度工程和不必要依赖",
+          "top_k": 3
+        },
+        {
+          "prompt": "哪些推测性抽象可以直接删除",
+          "top_k": 3
+        },
+        {
+          "prompt": "ponytail-review 当前改动",
+          "top_k": 1
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "扫描整个代码库并按收益排序简化项",
+          "owner": "ponytail-audit"
+        },
+        {
+          "prompt": "全面审查正确性、安全和测试",
+          "owner": "code-review"
+        }
+      ]
+    },
+    {
+      "name": "product-spec-builder",
+      "display_name": "Product Spec Builder",
+      "short_description": "把模糊产品想法转成用户、问题、范围、约束、需求和验收标准规格",
+      "default_prompt": "Use $product-spec-builder to turn this product idea into a testable Product-Spec.md.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "这个产品想法还不清楚，先整理需求和验收标准",
+          "top_k": 3
+        },
+        {
+          "prompt": "生成 Product-Spec.md，明确范围和约束",
+          "top_k": 1
+        },
+        {
+          "prompt": "把功能请求整理成可测试的产品规格",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "需求已经明确，创建开发计划",
+          "owner": "dev-planner"
+        },
+        {
+          "prompt": "视觉体验还很模糊，先写设计简报",
+          "owner": "design-brief-builder"
+        }
+      ]
+    },
+    {
+      "name": "project-hygiene",
+      "display_name": "Project Hygiene",
+      "short_description": "整齐应用 AI 模板、归位项目文件、清理临时产物并保护 Git 提交边界",
+      "default_prompt": "Use $project-hygiene to apply this template without polluting the repository or overwriting project conventions.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "把规则和 skills 整齐应用到现有项目",
+          "top_k": 3
+        },
+        {
+          "prompt": "清理根目录并检查仓库健康和 git 忽略边界",
+          "top_k": 3
+        },
+        {
+          "prompt": "避免 AI 本地配置和临时文档被误提交",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "发布前构建、打包并检查交付物",
+          "owner": "release-builder"
+        },
+        {
+          "prompt": "现有技能覆盖不了高频工作，需要新建技能",
+          "owner": "skill-builder"
+        }
+      ]
+    },
+    {
+      "name": "release-builder",
+      "display_name": "Release Builder",
+      "short_description": "执行构建、打包、安装验证、发布说明和产物隐私/密钥检查",
+      "default_prompt": "Use $release-builder to prepare and verify this release in an environment matching the final delivery.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "准备构建、打包并验证这个版本的安装包",
+          "top_k": 3
+        },
+        {
+          "prompt": "生成发布说明并验证安装包",
+          "top_k": 3
+        },
+        {
+          "prompt": "检查构建产物中的隐私数据、密钥和本机路径",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "为当前 diff 生成提交信息",
+          "owner": "caveman-commit"
+        },
+        {
+          "prompt": "整理项目目录和临时文件",
+          "owner": "project-hygiene"
+        }
+      ]
+    },
+    {
+      "name": "skill-builder",
+      "display_name": "Skill Builder",
+      "short_description": "在现有技能确实无法覆盖高频工作时创建、修订并验证精简的项目技能",
+      "default_prompt": "Use $skill-builder to update or create the smallest reusable skill for this approved workflow gap.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "现有 skill 覆盖不了这项重复工作，创建一个新技能",
+          "top_k": 3
+        },
+        {
+          "prompt": "修订项目技能并验证触发描述",
+          "top_k": 3
+        },
+        {
+          "prompt": "用户已批准把这个高频流程沉淀成 SKILL.md",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "把反复出现的用户纠正整理成规则建议",
+          "owner": "evolution-engine"
+        },
+        {
+          "prompt": "应用现有技能模板并整理仓库",
+          "owner": "project-hygiene"
+        }
+      ]
+    },
+    {
+      "name": "frontend-engineering",
+      "display_name": "Frontend Engineering",
+      "short_description": "实现和验证页面、组件、交互、响应式布局、可访问性与前端运行时行为",
+      "default_prompt": "Use $frontend-engineering to implement and verify this frontend change in the existing project stack.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "在现有前端项目中实现响应式页面组件并完成真实浏览器验证",
+          "top_k": 3
+        },
+        {
+          "prompt": "完善页面状态管理和键盘可访问性，检查 Console 与 Network",
+          "top_k": 3
+        },
+        {
+          "prompt": "优化 Web 性能并验证加载、空、错误和权限状态",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "功能包含界面，先用设计工具产出页面状态和组件结构再开发",
+          "owner": "design-maker"
+        },
+        {
+          "prompt": "设计实现 REST API 契约、认证授权和幂等服务",
+          "owner": "backend-api-engineering"
+        }
+      ]
+    },
+    {
+      "name": "backend-api-engineering",
+      "display_name": "Backend API Engineering",
+      "short_description": "设计和实现后端与 API 契约、认证授权、错误模型、幂等与兼容性",
+      "default_prompt": "Use $backend-api-engineering to design, implement, and verify this backend or API change.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "实现 REST API 契约、错误模型、认证授权和幂等处理",
+          "top_k": 3
+        },
+        {
+          "prompt": "为 GraphQL 服务增加限流并保持旧调用方兼容",
+          "top_k": 3
+        },
+        {
+          "prompt": "修改 RPC 后台任务，验证依赖失败和消息处理路径",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "行为异常且测试失败，先复现并修复现有缺陷",
+          "owner": "bug-fixer"
+        },
+        {
+          "prompt": "执行数据库 Schema 迁移、索引回填和生产 SQL 审查",
+          "owner": "database-change-safety"
+        }
+      ]
+    },
+    {
+      "name": "database-change-safety",
+      "display_name": "Database Change Safety",
+      "short_description": "审查数据库 Schema、迁移、索引、锁、回填、恢复和生产变更风险",
+      "default_prompt": "Use $database-change-safety to review this database change and produce a reversible, verifiable execution plan.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "设计零停机数据库 Schema 迁移和数据回填方案",
+          "top_k": 3
+        },
+        {
+          "prompt": "审查索引、事务、锁和查询计划的生产风险",
+          "top_k": 3
+        },
+        {
+          "prompt": "制定备份恢复与生产 SQL 数据校验计划",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "数据库相关行为异常，先复现失败并修复现有缺陷",
+          "owner": "bug-fixer"
+        },
+        {
+          "prompt": "设计 CI/CD 灰度发布、健康检查、监控和回滚策略",
+          "owner": "delivery-operations"
+        }
+      ]
+    },
+    {
+      "name": "test-engineering",
+      "display_name": "Test Engineering",
+      "short_description": "制定风险匹配的测试策略，覆盖真实行为、数据隔离、不稳定根因与回归证据",
+      "default_prompt": "Use $test-engineering to choose the right test layers and prove the requested behavior with fresh evidence.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "制定单元、集成、契约和 E2E 测试策略",
+          "top_k": 3
+        },
+        {
+          "prompt": "为真实行为补充回归测试并隔离测试数据和 Mock 边界",
+          "top_k": 3
+        },
+        {
+          "prompt": "定位测试不稳定的根因并用失败先行证明修复",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "测试失败且行为异常，复现根因并修复现有缺陷",
+          "owner": "bug-fixer"
+        },
+        {
+          "prompt": "需求设计和开发计划已确认，开始编码实现限定范围",
+          "owner": "dev-builder"
+        }
+      ]
+    },
+    {
+      "name": "delivery-operations",
+      "display_name": "Delivery Operations",
+      "short_description": "设计和验证 CI/CD、质量门、灰度发布、健康监控、停止与回滚路径",
+      "default_prompt": "Use $delivery-operations to define and verify the quality gates, rollout, observability, and rollback plan.",
+      "allow_implicit_invocation": true,
+      "plugin_surface": false,
+      "positive": [
+        {
+          "prompt": "设计 CI/CD 质量门、灰度发布、健康检查和回滚策略",
+          "top_k": 3
+        },
+        {
+          "prompt": "验证容器与 IaC 交付，补齐日志、指标、Trace 和告警",
+          "top_k": 3
+        },
+        {
+          "prompt": "收集生产运行证据并定义停止条件和事故诊断路径",
+          "top_k": 3
+        }
+      ],
+      "negative": [
+        {
+          "prompt": "准备构建、打包、编写发布说明并验证安装包",
+          "owner": "release-builder"
+        },
+        {
+          "prompt": "整理项目结构，清理临时产物并保护 git 忽略边界",
+          "owner": "project-hygiene"
+        }
+      ]
+    }
+  ]
+}
