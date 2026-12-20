@@ -51,7 +51,7 @@ function agentTypeOf(payload) {
 
 function repoRoot(cwd) {
   // Prefer the nearest harness project root over a parent monorepo git root.
-  // contract-tool may live under a parent git repo without its own .git.
+  // A nested project may live under a parent git repo without its own .git.
   const start = path.resolve(
     process.env.CODEX_WORKSPACE_ROOT ||
       process.env.GROK_WORKSPACE_ROOT ||

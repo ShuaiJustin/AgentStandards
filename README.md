@@ -1,8 +1,14 @@
 # AgentStandards
 
-可移植开发规范导出，版本 **3.5.2-portable.1**，基于内容版本 3.5.2，导出日期 2026-12-18。
+可移植开发规范导出，版本 **3.5.2-portable.2**，基于内容版本 3.5.2，导出日期 2026-12-20。
 
-包含 Codex、Claude Code、Grok、WorkBuddy、DeepSeek Harness、Antigravity 六端安装适配，29 个共用核心 Skills、原有 Hook、安装与离线验证工具，以及六个 Orca 角色技能、脱敏角色规则、默认禁用的自动化示例和通用经验。
+包含 Codex、Claude Code、Grok、WorkBuddy、DeepSeek Harness、Antigravity 六端安装适配，29 个共用核心 Skills、原有 Hook、安装与离线验证工具，以及五个 Orca 角色技能、脱敏角色规则、默认禁用的每周维护示例和通用经验。
+
+## 迁移与兼容
+
+内容版本沿用 3.5.2，适配器 ID、受管标记、环境变量及 `docs/ai-harness/` 路径保持兼容。移动或重命名套件后，先核对实际源根与客户端登记位置。旧入口如通过目录联接兼容，应确认它与新入口指向同一物理目录，避免将别名当成第二份源或重复更新。此导出不会创建联接或更改工作区绑定。
+
+## 安装
 
 在本套件根运行统一安装器，只向已授权且已存在的项目应用。先预览，再安装；保留项目自定义规则、客户端文件和未提交工作。
 
@@ -12,7 +18,7 @@ node scripts/apply-to-project.cjs --target "<PROJECT_ROOT>" --adapters all
 node scripts/apply-to-project.cjs --target "<PROJECT_ROOT>" --adapters codex
 ```
 
-PowerShell 入口为 `scripts/apply-to-project.ps1`，参数为 `-Target`、`-Adapters`、`-DryRun`。安装后在项目根运行 `node .agents/scripts/check-installed-layout.cjs`。本套件移动后，可由调用进程设置 `HARNESS_KIT_ROOT` 为当前套件位置。
+PowerShell 入口为 `scripts/apply-to-project.ps1`，参数为 `-Target`、`-Adapters`、`-DryRun`。安装后在项目根运行 `node .agents/scripts/check-installed-layout.cjs`。本套件移动后，可由调用进程设置 `HARNESS_KIT_ROOT` 为实际源根，供项目内更新器定位套件。
 
 | 端 | 原生入口 | Hook 范围 |
 | --- | --- | --- |

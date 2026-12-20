@@ -1,7 +1,7 @@
 # Local material is outside the portable export profile.
 .env
 .env.*
-**/MEMORY.md
+**/[Mm][Ee][Mm][Oo][Rr][Yy].md
 **/memory/
 **/memories/
 **/logs/

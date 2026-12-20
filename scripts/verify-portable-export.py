@@ -50,11 +50,29 @@ def main():
     hits = collections.Counter()
     if set(expected) != set(actual):
         failures.append('Manifest path set differs')
+    if (manifest['profile'] != 'portable-core-six-adapters-five-roles'
+            or manifest['version'] != (ROOT / 'VERSION').read_text(encoding='utf-8').strip()
+            or manifest['file_count_including_manifest'] != len(actual) + 1
+            or len(expected) != len(manifest['files']) or manifest['manifest_self_excluded'] is not True):
+        failures.append('Manifest metadata differs')
     for rel, p in actual.items():
         parts = pathlib.PurePosixPath(rel).parts
         if any(x.lower() in ('memory', 'memories', 'logs', 'screenshots', 'backups', 'incoming') for x in parts) or rel.startswith('.github/workflows/'):
             failures.append('Forbidden export path')
+        if p.stem.lower() == 'memory' or p.suffix.lower() in ('.log', '.bak', '.jsonl', '.png', '.jpg'):
+            failures.append('Forbidden export material')
         data = p.read_bytes()
+        if b'\r' in data:
+            failures.append('Expected LF')
+        if rel.endswith('/.agents/mcp/catalog.json'):
+            catalog = json.loads(data)
+            if (catalog['default_enabled'] is not False or catalog['configuration_included'] is not False
+                    or catalog['servers'] != []):
+                failures.append('MCP catalog must be empty and disabled')
+        if rel.endswith('/.agents/skills-optional/manifest.json'):
+            optional = json.loads(data)
+            if optional['default_enabled'] is not False or optional['packs'] != {}:
+                failures.append('Optional packs must be empty and disabled')
         if data.startswith(b'\xef\xbb\xbf') or b'\0' in data:
             failures.append('Invalid text encoding or binary material')
         try:

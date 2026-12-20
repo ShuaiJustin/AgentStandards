@@ -1,43 +1,37 @@
 {
   "schema": 1,
-  "version": "3.5.2-portable.1",
+  "version": "3.5.2-portable.2",
   "optional": true,
   "skills": [
     {
       "bot": "规则学习",
       "name": "orca-rule-learning-delta",
       "path": "skills/orca-rule-learning-delta/SKILL.md",
-      "sha256": "bf16e1bb0b9d0ea9b15788552d0560f2d85f18ef04e112e9abf7ef2f1de13fc0"
+      "sha256": "d47ffc0a01c5aea764ba639237bd94c9a7539c6f5d45fc2b41147632b4755d1f"
     },
     {
       "bot": "协调审计",
       "name": "orca-evidence-audit",
       "path": "skills/orca-evidence-audit/SKILL.md",
-      "sha256": "16a9f31677078f2693149c86531f7105221a109f5368adb7c29954c69e0b696b"
+      "sha256": "c78d63f002f79e2739b22fe5b55230d9d99e832944db4122a7b74e221c142d4b"
     },
     {
       "bot": "产品调研",
       "name": "orca-product-research-spec",
       "path": "skills/orca-product-research-spec/SKILL.md",
-      "sha256": "3073e5f7e6cdba10e73132f25a5a082eb79dbaacd8da71b46a3189eb6e9e4ff0"
+      "sha256": "890b52357d31f00a480eaed7c3265b29e58af92c139f6c41a1001b2df5c0d2a3"
     },
     {
       "bot": "全栈交付",
       "name": "orca-fullstack-repro-deliver",
       "path": "skills/orca-fullstack-repro-deliver/SKILL.md",
-      "sha256": "9747ffaf9f0d48d7163dc635e354000c0307114f88eb1423b40d473ee5fa57c3"
+      "sha256": "a8a67137d4911dc55b82845e0f85940d4a3cc7fb722ed16ad703d9e5f2c3e734"
     },
     {
       "bot": "独立验收",
       "name": "orca-acceptance-release-gate",
       "path": "skills/orca-acceptance-release-gate/SKILL.md",
-      "sha256": "bc017824d3fbed677779e8a28fac3750c56fa73af3bbc3d71e565c1662c33871"
-    },
-    {
-      "bot": "旧新迁移",
-      "name": "orca-legacy-migration-reconcile",
-      "path": "skills/orca-legacy-migration-reconcile/SKILL.md",
-      "sha256": "19706f7742b604e0280ce155b1fc3eef9bdc0db38ce8a5136f282de22ee4ba97"
+      "sha256": "5674f861c58f57cc112b74bb9b7047e3b52e24223c9b399b9e30bf34cb4cd8e6"
     }
   ]
 }
