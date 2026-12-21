@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "3.5.2-portable.2",
+  "version": "3.5.2-portable.3",
   "optional": true,
   "skills": [
     {
@@ -25,13 +25,13 @@
       "bot": "全栈交付",
       "name": "orca-fullstack-repro-deliver",
       "path": "skills/orca-fullstack-repro-deliver/SKILL.md",
-      "sha256": "a8a67137d4911dc55b82845e0f85940d4a3cc7fb722ed16ad703d9e5f2c3e734"
+      "sha256": "75f7b6c5548b1a7762ecb1a38ac10227d7e238e9b94bf10e50317969b1c8478d"
     },
     {
       "bot": "独立验收",
       "name": "orca-acceptance-release-gate",
       "path": "skills/orca-acceptance-release-gate/SKILL.md",
-      "sha256": "5674f861c58f57cc112b74bb9b7047e3b52e24223c9b399b9e30bf34cb4cd8e6"
+      "sha256": "36681047a569fd33bed9461b230bec788552011d6a16be7f5d096309eb23ad5e"
     }
   ]
 }
