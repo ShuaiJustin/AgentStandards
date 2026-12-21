@@ -3008,8 +3008,8 @@
     },
     {
       "path": "Orca/roles/orca-acceptance-release-gate/SOUL.md",
-      "bytes": 4788,
-      "sha256": "6ee8f7bc61fe4c7a4d14c6c5abed6023dc62464cb41d863d029f18c09af5598f",
+      "bytes": 5044,
+      "sha256": "991fbbb938cda8ca90220a4bcfa52d24f7ec2c877420cec0ceab215db69a3056",
       "origin": "derived-formal-role"
     },
     {
@@ -3020,8 +3020,8 @@
     },
     {
       "path": "Orca/roles/orca-evidence-audit/SOUL.md",
-      "bytes": 4035,
-      "sha256": "1a81487b2e9675c8efd074c765276b006d8cc1002230c561d5145f762eb5aec3",
+      "bytes": 4273,
+      "sha256": "c5de6c3dbb8d23c13a8e256e18f8d34a5182896f4d3b0139a926e470efff1194",
       "origin": "derived-formal-role"
     },
     {
@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 4887,
-      "sha256": "1e0e1af55cdea8de3f91335411b9856ae3d72e5f2b86cfcb4189bcfb6975eecc",
+      "bytes": 5117,
+      "sha256": "45a619a2043f80f7933a3b33ff86e904dd31abcf7860fc2caecc24fa25ccae24",
       "origin": "derived-formal-role"
     },
     {
@@ -3044,8 +3044,8 @@
     },
     {
       "path": "Orca/roles/orca-product-research-spec/SOUL.md",
-      "bytes": 4001,
-      "sha256": "91f79b7c7136f397b265be5a7e174da9fbdf74d57426158660bb750c6f7ec613",
+      "bytes": 5677,
+      "sha256": "1656f912954ef0914d18e543451d8a76f87079166b55a944a7d72324e2d50852",
       "origin": "derived-formal-role"
     },
     {
@@ -3069,7 +3069,7 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "990fa624dab9c333c7e3c6f9628be96ac9b777a40a3d089643fcd1ef24874d1b",
+      "sha256": "adc8a6c0203d2f2ce038b71fca001aadc10ac6704938e7ad22f2a065687c2dd9",
       "origin": "role-manifest"
     },
     {
@@ -3092,8 +3092,8 @@
     },
     {
       "path": "Orca/skills/orca-product-research-spec/SKILL.md",
-      "bytes": 4897,
-      "sha256": "890b52357d31f00a480eaed7c3265b29e58af92c139f6c41a1001b2df5c0d2a3",
+      "bytes": 5911,
+      "sha256": "d861718ac32c2bac964d32da144f3c4bd6ebefa485e21fa8aee4a984d31c81df",
       "origin": "adapted-role-skill"
     },
     {
