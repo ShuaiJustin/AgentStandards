@@ -3020,8 +3020,8 @@
     },
     {
       "path": "Orca/roles/orca-evidence-audit/SOUL.md",
-      "bytes": 4662,
-      "sha256": "ff53d40c451d5a45eb5ca0a359b833fa3cf4dc823e290239fd23bc8425609d1e",
+      "bytes": 4822,
+      "sha256": "c2ad2a908b06d838571703e730afa31ed349459ae66ac72bf8986f320d3f7165",
       "origin": "derived-formal-role"
     },
     {
