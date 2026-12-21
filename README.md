@@ -1,6 +1,6 @@
 # AgentStandards
 
-可移植开发规范导出，版本 **3.5.2-portable.3**，基于内容版本 3.5.2，导出日期 2026-12-21。
+可移植开发规范导出，版本 **3.5.2-portable.4**，基于内容版本 3.5.2，导出日期 2026-12-21。
 
 包含 Codex、Claude Code、Grok、WorkBuddy、DeepSeek Harness、Antigravity 六端安装适配，29 个共用核心 Skills、原有 Hook、安装与离线验证工具，以及五个 Orca 角色技能、脱敏角色规则、默认禁用的每周维护示例和通用经验。
 
