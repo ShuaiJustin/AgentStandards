@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 5117,
-      "sha256": "45a619a2043f80f7933a3b33ff86e904dd31abcf7860fc2caecc24fa25ccae24",
+      "bytes": 5831,
+      "sha256": "aa5b03603295415cadef02d08aae35f90b7de4a77070f85236ea58a5d3bc503b",
       "origin": "derived-formal-role"
     },
     {
@@ -3069,7 +3069,7 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "adc8a6c0203d2f2ce038b71fca001aadc10ac6704938e7ad22f2a065687c2dd9",
+      "sha256": "1f5c78fd542b8bf99191b4d924419b7667807fdc025558d926112a27dfdaad16",
       "origin": "role-manifest"
     },
     {
@@ -3086,8 +3086,8 @@
     },
     {
       "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
-      "bytes": 3140,
-      "sha256": "75f7b6c5548b1a7762ecb1a38ac10227d7e238e9b94bf10e50317969b1c8478d",
+      "bytes": 3365,
+      "sha256": "8da8b96a8251174cf5ef0e564f8e6e249f0d8660877c3723b27aa8cef551a2a1",
       "origin": "adapted-role-skill"
     },
     {
