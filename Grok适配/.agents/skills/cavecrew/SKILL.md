@@ -32,7 +32,7 @@ totals: 2 defs, 5 refs.
 
 ```text
 path:line-range — 改动摘要。
-verified: re-read OK.
+verified: <实际执行的构建/测试命令与结果；未运行须明写 NOT RUN 及原因>
 ```
 
 `cavecrew-reviewer`：
@@ -44,6 +44,8 @@ totals: 1 严重, 2 风险.
 
 ## 边界
 
+- **禁止把“重读代码”当验证**；改了可执行逻辑须附真实命令/测试结果或明写未运行。
+- 当前环境无 `cavecrew-*` 子角色（如 `WorkBuddy`、`Antigravity`、`DeepSeek-Harness`）时，直接由主线程单人执行，不得因缺子角色失败或悬空派发。
 - 子代理输出给主线程看，不一定给用户直接看；交付给用户前可转成正常中文。
 - 安全警告、不可逆操作、可能误读的步骤必须恢复完整表达。
 - 不把 5 文件重构硬塞给 `cavecrew-builder`。

@@ -8,7 +8,11 @@ description: >
 
 # Caveman Compress
 
-压缩自然语言文件，减少后续输入 token。原文件会被覆盖，备份保存为 `<filename>.original.md`。
+压缩自然语言文件，减少后续输入 token。**默认输出到 `<filename>.compressed.md`，严禁未经用户明确确认直接覆盖原文件。**
+
+> **外发数据警告**：`scripts/compress.py` 默认使用 `claude-sonnet-4-5`（Anthropic SDK 或 `claude --print`），**会把目标文件原始内容发送至外部 Anthropic API**。运行前必须确认文件不含任何凭据、私人记录、商业机密或未获授权外发的源码，并经用户明确同意。
+
+> **依赖路径说明**：Claude Code 与 WorkBuddy 的短入口 stub 目录不含 `scripts/`；如需运行脚本，须使用 `.agents/skills/caveman-compress/` 完整目录。
 
 ## 适用文件
 
@@ -64,7 +68,7 @@ python -m scripts "<absolute_filepath>"
 - 删除寒暄、套话、重复表达。
 - “为了能够”改成“为”。
 - “你应该确保运行测试”改成“运行测试”。
-- 多个重复示例只保留一个。
+- **保留边界用例和独特示例**，不盲目删去可能包含边界条件的不同示例；确属逐字重复时方可提示并经确认合并。
 - 片段可接受，但不能造成顺序歧义。
 
 ## 边界

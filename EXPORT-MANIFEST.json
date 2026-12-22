@@ -3,7 +3,7 @@
   "version": "3.5.2-portable.4",
   "date": "2026-12-21",
   "profile": "portable-core-six-adapters-five-roles",
-  "file_count_including_manifest": 685,
+  "file_count_including_manifest": 687,
   "manifest_self_excluded": true,
   "files": [
     {
@@ -56,8 +56,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/KNOWLEDGE_INDEX.md",
-      "bytes": 15072,
-      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "bytes": 16302,
+      "sha256": "7466dd99085eea9daceebd51d4df06b18dd6f2c5b618b53d8dab2ab28dba2462",
       "origin": "shared-core"
     },
     {
@@ -350,8 +350,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/cavecrew/SKILL.md",
-      "bytes": 1412,
-      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "bytes": 1787,
+      "sha256": "fa2952d8d15c1f75f81e7c470040d7a93fb28b4837abf23cd27c4bcb04283cce",
       "origin": "shared-core"
     },
     {
@@ -374,8 +374,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/caveman-compress/SKILL.md",
-      "bytes": 1727,
-      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "bytes": 2385,
+      "sha256": "0c3b87e710f68dfcb18f5edfbcac5c609066a7478337d2694fa819a20f8b752b",
       "origin": "shared-core"
     },
     {
@@ -452,8 +452,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/caveman/SKILL.md",
-      "bytes": 2688,
-      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "bytes": 2864,
+      "sha256": "30a9f2efdf325803c7a66e45eb93f9551b491fac357442d15203b13d86e0bb94",
       "origin": "shared-core"
     },
     {
@@ -464,8 +464,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/code-review/SKILL.md",
-      "bytes": 5483,
-      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "bytes": 5863,
+      "sha256": "b3380acf12dbae4aad03f829374a9331c0954f5997366f95c598142cd04a3e7a",
       "origin": "shared-core"
     },
     {
@@ -500,8 +500,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/design-brief-builder/SKILL.md",
-      "bytes": 1021,
-      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "bytes": 2028,
+      "sha256": "dadf88f10d3649246cb8d075c2aa53960ee40df16f892970d956b3c62af48e41",
       "origin": "shared-core"
     },
     {
@@ -512,8 +512,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 938,
-      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "bytes": 1515,
+      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
       "origin": "shared-core"
     },
     {
@@ -560,8 +560,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/frontend-engineering/SKILL.md",
-      "bytes": 2241,
-      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "bytes": 2936,
+      "sha256": "58b4d68bee4c97e3dc094bd15dfc32bcaf37381772188a4b3080dd3a899ef9ca",
       "origin": "shared-core"
     },
     {
@@ -632,8 +632,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/ponytail-review/SKILL.md",
-      "bytes": 2213,
-      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "bytes": 2286,
+      "sha256": "cf92da05776e4bbdb9d879cabdaec26b4cac7bd25251693bd69d86dc4a9fa046",
       "origin": "shared-core"
     },
     {
@@ -644,8 +644,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/ponytail/SKILL.md",
-      "bytes": 6460,
-      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "bytes": 6353,
+      "sha256": "7d9909ade253fd5c859284a0aae1a2e7b3224d24224c3a652b0609bb8f6166a8",
       "origin": "shared-core"
     },
     {
@@ -704,8 +704,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/test-engineering/SKILL.md",
-      "bytes": 4235,
-      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "bytes": 4152,
+      "sha256": "41fbcc97efcfa93b9e7329311aafcab46b497ba82f931a52aaaf43a7d2e1e45a",
       "origin": "shared-core"
     },
     {
@@ -716,8 +716,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/task-skill-mapping.json",
-      "bytes": 17278,
-      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "bytes": 18556,
+      "sha256": "986961c8517499a87cbc2d4ff5dbfd8787a896798e9af2d43a877f5b7faa92a0",
       "origin": "shared-core"
     },
     {
@@ -728,8 +728,8 @@
     },
     {
       "path": "Claude-Code适配/.claude/agents/browser-qa.md",
-      "bytes": 3250,
-      "sha256": "35d3c7448ef6fbd70b86a8099783677119a2fd4aa8f02c32ed0240625303b127",
+      "bytes": 1880,
+      "sha256": "813f595d1834d3d8c91296ab087f9fbb0048064e4a1a4aa044adbf76404a85d2",
       "origin": "adapter-runtime"
     },
     {
@@ -836,8 +836,8 @@
     },
     {
       "path": "Claude-Code适配/.claude/settings.json",
-      "bytes": 3780,
-      "sha256": "111f37e9d75a1b8580034e2f988b818375ffa9c2231d4e714a7def61703b21b7",
+      "bytes": 3855,
+      "sha256": "c29dcd4db20b7d3716cc694862ffd063314d51da2ea252732a42b5570be181de",
       "origin": "adapter-runtime"
     },
     {
@@ -1118,8 +1118,8 @@
     },
     {
       "path": "Codex适配/.agents/KNOWLEDGE_INDEX.md",
-      "bytes": 15072,
-      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "bytes": 16302,
+      "sha256": "7466dd99085eea9daceebd51d4df06b18dd6f2c5b618b53d8dab2ab28dba2462",
       "origin": "shared-core"
     },
     {
@@ -1412,8 +1412,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/cavecrew/SKILL.md",
-      "bytes": 1412,
-      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "bytes": 1787,
+      "sha256": "fa2952d8d15c1f75f81e7c470040d7a93fb28b4837abf23cd27c4bcb04283cce",
       "origin": "shared-core"
     },
     {
@@ -1436,8 +1436,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/caveman-compress/SKILL.md",
-      "bytes": 1727,
-      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "bytes": 2385,
+      "sha256": "0c3b87e710f68dfcb18f5edfbcac5c609066a7478337d2694fa819a20f8b752b",
       "origin": "shared-core"
     },
     {
@@ -1514,8 +1514,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/caveman/SKILL.md",
-      "bytes": 2688,
-      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "bytes": 2864,
+      "sha256": "30a9f2efdf325803c7a66e45eb93f9551b491fac357442d15203b13d86e0bb94",
       "origin": "shared-core"
     },
     {
@@ -1526,8 +1526,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/code-review/SKILL.md",
-      "bytes": 5483,
-      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "bytes": 5863,
+      "sha256": "b3380acf12dbae4aad03f829374a9331c0954f5997366f95c598142cd04a3e7a",
       "origin": "shared-core"
     },
     {
@@ -1562,8 +1562,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/design-brief-builder/SKILL.md",
-      "bytes": 1021,
-      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "bytes": 2028,
+      "sha256": "dadf88f10d3649246cb8d075c2aa53960ee40df16f892970d956b3c62af48e41",
       "origin": "shared-core"
     },
     {
@@ -1574,8 +1574,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 938,
-      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "bytes": 1515,
+      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
       "origin": "shared-core"
     },
     {
@@ -1622,8 +1622,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/frontend-engineering/SKILL.md",
-      "bytes": 2241,
-      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "bytes": 2936,
+      "sha256": "58b4d68bee4c97e3dc094bd15dfc32bcaf37381772188a4b3080dd3a899ef9ca",
       "origin": "shared-core"
     },
     {
@@ -1694,8 +1694,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/ponytail-review/SKILL.md",
-      "bytes": 2213,
-      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "bytes": 2286,
+      "sha256": "cf92da05776e4bbdb9d879cabdaec26b4cac7bd25251693bd69d86dc4a9fa046",
       "origin": "shared-core"
     },
     {
@@ -1706,8 +1706,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/ponytail/SKILL.md",
-      "bytes": 6460,
-      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "bytes": 6353,
+      "sha256": "7d9909ade253fd5c859284a0aae1a2e7b3224d24224c3a652b0609bb8f6166a8",
       "origin": "shared-core"
     },
     {
@@ -1766,8 +1766,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/test-engineering/SKILL.md",
-      "bytes": 4235,
-      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "bytes": 4152,
+      "sha256": "41fbcc97efcfa93b9e7329311aafcab46b497ba82f931a52aaaf43a7d2e1e45a",
       "origin": "shared-core"
     },
     {
@@ -1778,8 +1778,8 @@
     },
     {
       "path": "Codex适配/.agents/task-skill-mapping.json",
-      "bytes": 17278,
-      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "bytes": 18556,
+      "sha256": "986961c8517499a87cbc2d4ff5dbfd8787a896798e9af2d43a877f5b7faa92a0",
       "origin": "shared-core"
     },
     {
@@ -1790,8 +1790,8 @@
     },
     {
       "path": "Codex适配/.codex/agents/browser-qa.toml",
-      "bytes": 3163,
-      "sha256": "beea58bcd5f5f37b9c4beca03acddf64452060598c163c1ffdeb65eed7d17b4c",
+      "bytes": 1750,
+      "sha256": "186b869971e43081a028deadd12a753d8c3a53b7bca4a51934855cef5969e948",
       "origin": "adapter-runtime"
     },
     {
@@ -1838,8 +1838,8 @@
     },
     {
       "path": "Codex适配/.codex/config.toml",
-      "bytes": 602,
-      "sha256": "d7dfdcf49317f496c85ef5c4bf0fad66a3d9d304c689d983bc6e6ddb280b1d9e",
+      "bytes": 596,
+      "sha256": "239033afec606fcdff5d33db9baebb9b5ae998ef9942f344b6cb73aeb8c788d0",
       "origin": "adapter-runtime"
     },
     {
@@ -1851,7 +1851,7 @@
     {
       "path": "Codex适配/.codex/hooks.json",
       "bytes": 20278,
-      "sha256": "2afbba9edd22da1df79f012e00ff898b7c728d061b2bd0e21e89594a6fbb2640",
+      "sha256": "4edceba8c024572b245b91a194b9f67ebf3b0686489eb345bfd1ff439e770186",
       "origin": "adapter-runtime"
     },
     {
@@ -2108,8 +2108,8 @@
     },
     {
       "path": "Grok适配/.agents/KNOWLEDGE_INDEX.md",
-      "bytes": 15072,
-      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "bytes": 16302,
+      "sha256": "7466dd99085eea9daceebd51d4df06b18dd6f2c5b618b53d8dab2ab28dba2462",
       "origin": "shared-core"
     },
     {
@@ -2408,8 +2408,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/cavecrew/SKILL.md",
-      "bytes": 1412,
-      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "bytes": 1787,
+      "sha256": "fa2952d8d15c1f75f81e7c470040d7a93fb28b4837abf23cd27c4bcb04283cce",
       "origin": "shared-core"
     },
     {
@@ -2432,8 +2432,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/caveman-compress/SKILL.md",
-      "bytes": 1727,
-      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "bytes": 2385,
+      "sha256": "0c3b87e710f68dfcb18f5edfbcac5c609066a7478337d2694fa819a20f8b752b",
       "origin": "shared-core"
     },
     {
@@ -2510,8 +2510,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/caveman/SKILL.md",
-      "bytes": 2688,
-      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "bytes": 2864,
+      "sha256": "30a9f2efdf325803c7a66e45eb93f9551b491fac357442d15203b13d86e0bb94",
       "origin": "shared-core"
     },
     {
@@ -2522,8 +2522,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/code-review/SKILL.md",
-      "bytes": 5483,
-      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "bytes": 5863,
+      "sha256": "b3380acf12dbae4aad03f829374a9331c0954f5997366f95c598142cd04a3e7a",
       "origin": "shared-core"
     },
     {
@@ -2558,8 +2558,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/design-brief-builder/SKILL.md",
-      "bytes": 1021,
-      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "bytes": 2028,
+      "sha256": "dadf88f10d3649246cb8d075c2aa53960ee40df16f892970d956b3c62af48e41",
       "origin": "shared-core"
     },
     {
@@ -2570,8 +2570,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 938,
-      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "bytes": 1515,
+      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
       "origin": "shared-core"
     },
     {
@@ -2618,8 +2618,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/frontend-engineering/SKILL.md",
-      "bytes": 2241,
-      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "bytes": 2936,
+      "sha256": "58b4d68bee4c97e3dc094bd15dfc32bcaf37381772188a4b3080dd3a899ef9ca",
       "origin": "shared-core"
     },
     {
@@ -2690,8 +2690,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/ponytail-review/SKILL.md",
-      "bytes": 2213,
-      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "bytes": 2286,
+      "sha256": "cf92da05776e4bbdb9d879cabdaec26b4cac7bd25251693bd69d86dc4a9fa046",
       "origin": "shared-core"
     },
     {
@@ -2702,8 +2702,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/ponytail/SKILL.md",
-      "bytes": 6460,
-      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "bytes": 6353,
+      "sha256": "7d9909ade253fd5c859284a0aae1a2e7b3224d24224c3a652b0609bb8f6166a8",
       "origin": "shared-core"
     },
     {
@@ -2762,8 +2762,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/test-engineering/SKILL.md",
-      "bytes": 4235,
-      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "bytes": 4152,
+      "sha256": "41fbcc97efcfa93b9e7329311aafcab46b497ba82f931a52aaaf43a7d2e1e45a",
       "origin": "shared-core"
     },
     {
@@ -2774,8 +2774,8 @@
     },
     {
       "path": "Grok适配/.agents/task-skill-mapping.json",
-      "bytes": 17278,
-      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "bytes": 18556,
+      "sha256": "986961c8517499a87cbc2d4ff5dbfd8787a896798e9af2d43a877f5b7faa92a0",
       "origin": "shared-core"
     },
     {
@@ -2786,8 +2786,8 @@
     },
     {
       "path": "Grok适配/.grok/agents/browser-qa.md",
-      "bytes": 3299,
-      "sha256": "aec589101cd91dd55e956ba3f428b6dc052c2854fbb8eaac1bfc765bd7029e7f",
+      "bytes": 1929,
+      "sha256": "4880f0353bffb6b123fdaaa647c4d64ca02599e9dbc9bfcdafb983e8c90696e3",
       "origin": "adapter-runtime"
     },
     {
@@ -2840,8 +2840,8 @@
     },
     {
       "path": "Grok适配/.grok/hooks/harness.json",
-      "bytes": 3131,
-      "sha256": "9f7fc4030e00fcadcb8ddd980e1a55ccbf03081fb81228dee3fdca4f70fc5845",
+      "bytes": 2905,
+      "sha256": "1326df59cd17944d1154f8cb9e3420ed717db1bf87d1fc3e98fbb2334d2534e8",
       "origin": "adapter-runtime"
     },
     {
@@ -2978,14 +2978,14 @@
     },
     {
       "path": "Orca/automations/weekly-maintenance.example.json",
-      "bytes": 564,
-      "sha256": "bc198c2522e9c11b7b82f6cfa07762138ee7af2d95e13acb183e1878c27e1e8c",
+      "bytes": 628,
+      "sha256": "9d8d578a0ce7da99103d2d86b3216c23ba35672f0f57f4751fcc7bf9fd3be87a",
       "origin": "disabled-automation-example"
     },
     {
       "path": "Orca/install-skill.cjs",
-      "bytes": 5948,
-      "sha256": "e660fb1ae05b70a363d9d340a63f4031a733b915f182f90256473f2d56682be4",
+      "bytes": 5971,
+      "sha256": "fea39308c7149543926a066f4696d458c2ca48818096c8860f6103e1d3a6c9fe",
       "origin": "role-installer"
     },
     {
@@ -3008,8 +3008,8 @@
     },
     {
       "path": "Orca/roles/orca-acceptance-release-gate/SOUL.md",
-      "bytes": 5644,
-      "sha256": "ca25fdea21f25f9d5638c357b2b70cadab1245121cdc25174ecff51232a07cf9",
+      "bytes": 2983,
+      "sha256": "8d17e7c8f5b91de777b37705b3fae45e5b9961f8d697ea4b2ee303bd7fffabdf",
       "origin": "derived-formal-role"
     },
     {
@@ -3020,8 +3020,8 @@
     },
     {
       "path": "Orca/roles/orca-evidence-audit/SOUL.md",
-      "bytes": 4822,
-      "sha256": "c2ad2a908b06d838571703e730afa31ed349459ae66ac72bf8986f320d3f7165",
+      "bytes": 2955,
+      "sha256": "b31fdfb426a50ccb936e0bbb20b03fdc7ce455ceecd7758f0d2687b02287ae89",
       "origin": "derived-formal-role"
     },
     {
@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 6148,
-      "sha256": "7efe07f7a2947d5247c1dad74f1692ec460346bc853888e0fda201c1084b7ec2",
+      "bytes": 3285,
+      "sha256": "b388f8ec81645783268644ff6592b9a844e0134558cda0edb14e4760279c291b",
       "origin": "derived-formal-role"
     },
     {
@@ -3044,8 +3044,8 @@
     },
     {
       "path": "Orca/roles/orca-product-research-spec/SOUL.md",
-      "bytes": 5677,
-      "sha256": "1656f912954ef0914d18e543451d8a76f87079166b55a944a7d72324e2d50852",
+      "bytes": 2627,
+      "sha256": "42d6e9818043531b4711a34046d0754adeb2594335b8af8bb99a06916fc224b5",
       "origin": "derived-formal-role"
     },
     {
@@ -3056,8 +3056,8 @@
     },
     {
       "path": "Orca/roles/orca-rule-learning-delta/SOUL.md",
-      "bytes": 3238,
-      "sha256": "ee1acd1eb9a9067a9b950d1533745a258aa30e754a8f8b053fd5b5d4d8eac289",
+      "bytes": 2391,
+      "sha256": "89025cad15561a101c89de9b647433dbda2b3d2662724b6fd0833c24b4df04ab",
       "origin": "derived-formal-role"
     },
     {
@@ -3069,31 +3069,31 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "1f5c78fd542b8bf99191b4d924419b7667807fdc025558d926112a27dfdaad16",
+      "sha256": "ee0db2b1a90c071157f748c2ff132f36e4704d52044ae5b75d9459456f9f696d",
       "origin": "role-manifest"
     },
     {
       "path": "Orca/skills/orca-acceptance-release-gate/SKILL.md",
-      "bytes": 3242,
-      "sha256": "36681047a569fd33bed9461b230bec788552011d6a16be7f5d096309eb23ad5e",
+      "bytes": 3310,
+      "sha256": "10d61659ef92bf76f130f25c3f797c84d02a7ffc1e8e14785d9a7477928f874a",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-evidence-audit/SKILL.md",
-      "bytes": 3022,
-      "sha256": "c78d63f002f79e2739b22fe5b55230d9d99e832944db4122a7b74e221c142d4b",
+      "bytes": 1512,
+      "sha256": "95b5132e5c0b04d7200139041e09af8bcb607d011a8bc0ef0f98790769b3b61c",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
-      "bytes": 3365,
-      "sha256": "8da8b96a8251174cf5ef0e564f8e6e249f0d8660877c3723b27aa8cef551a2a1",
+      "bytes": 3435,
+      "sha256": "59160f0a4eccd7da9206c52f56ea4b8fc2b350ecab8797ddbcf1789bd6f487d1",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-product-research-spec/SKILL.md",
-      "bytes": 5911,
-      "sha256": "d861718ac32c2bac964d32da144f3c4bd6ebefa485e21fa8aee4a984d31c81df",
+      "bytes": 6082,
+      "sha256": "b852063d22c9c8fff4fdd899dda4010f535895aa938665595efe7272dc72bd23",
       "origin": "adapted-role-skill"
     },
     {
@@ -3104,8 +3104,8 @@
     },
     {
       "path": "Orca/verify.py",
-      "bytes": 10092,
-      "sha256": "16c79384c79f6d7f5c7634664381902faf1c9fcbfdc7ded8536414729aaf7bf8",
+      "bytes": 8139,
+      "sha256": "b837c1b1f9275874dfeae9b8a6a190061614c180e55cba77ff097ea0d7836275",
       "origin": "adapted-offline-role-verification"
     },
     {
@@ -3128,8 +3128,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/KNOWLEDGE_INDEX.md",
-      "bytes": 15072,
-      "sha256": "195d9dbb233f8deb953e82e21e42e332fc287782cea40652ddc556db4667a3ad",
+      "bytes": 16302,
+      "sha256": "7466dd99085eea9daceebd51d4df06b18dd6f2c5b618b53d8dab2ab28dba2462",
       "origin": "shared-core"
     },
     {
@@ -3422,8 +3422,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/cavecrew/SKILL.md",
-      "bytes": 1412,
-      "sha256": "7cb6c8b3787090791c0cb1b14ebd5edf82574f12d199709eef609f444695e494",
+      "bytes": 1787,
+      "sha256": "fa2952d8d15c1f75f81e7c470040d7a93fb28b4837abf23cd27c4bcb04283cce",
       "origin": "shared-core"
     },
     {
@@ -3446,8 +3446,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/caveman-compress/SKILL.md",
-      "bytes": 1727,
-      "sha256": "3b4d1e5284b4710b4fa2b59a7b72dd5b30546b8152127ae404a99fb9e65af27f",
+      "bytes": 2385,
+      "sha256": "0c3b87e710f68dfcb18f5edfbcac5c609066a7478337d2694fa819a20f8b752b",
       "origin": "shared-core"
     },
     {
@@ -3524,8 +3524,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/caveman/SKILL.md",
-      "bytes": 2688,
-      "sha256": "e4ea1dfd7685112bf4e8068522fafbc09a754d6c44f27623a8f277d8fc21f5df",
+      "bytes": 2864,
+      "sha256": "30a9f2efdf325803c7a66e45eb93f9551b491fac357442d15203b13d86e0bb94",
       "origin": "shared-core"
     },
     {
@@ -3536,8 +3536,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/code-review/SKILL.md",
-      "bytes": 5483,
-      "sha256": "707288fcf76da449b10a1010084dad38cba6e04f78f2b0cdb8bf929db004a49c",
+      "bytes": 5863,
+      "sha256": "b3380acf12dbae4aad03f829374a9331c0954f5997366f95c598142cd04a3e7a",
       "origin": "shared-core"
     },
     {
@@ -3572,8 +3572,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/design-brief-builder/SKILL.md",
-      "bytes": 1021,
-      "sha256": "da70d704a914fae17b563df34220d9d7fbb20cfb3de918f69b3082088f56403d",
+      "bytes": 2028,
+      "sha256": "dadf88f10d3649246cb8d075c2aa53960ee40df16f892970d956b3c62af48e41",
       "origin": "shared-core"
     },
     {
@@ -3584,8 +3584,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 938,
-      "sha256": "f68470f63039a6fe3b6fb35f2699f4fc47b0e600ce7055b61adf256160dacf0a",
+      "bytes": 1515,
+      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
       "origin": "shared-core"
     },
     {
@@ -3632,8 +3632,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/frontend-engineering/SKILL.md",
-      "bytes": 2241,
-      "sha256": "ae0c3e5e906b9a2bf179632caafa04ef05bbe493856a327480cb534cf5179557",
+      "bytes": 2936,
+      "sha256": "58b4d68bee4c97e3dc094bd15dfc32bcaf37381772188a4b3080dd3a899ef9ca",
       "origin": "shared-core"
     },
     {
@@ -3704,8 +3704,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/ponytail-review/SKILL.md",
-      "bytes": 2213,
-      "sha256": "20070b1722e51ca77e095f5d8685f5441a2abd775b7762d6f0fc4f4d1b13bdb6",
+      "bytes": 2286,
+      "sha256": "cf92da05776e4bbdb9d879cabdaec26b4cac7bd25251693bd69d86dc4a9fa046",
       "origin": "shared-core"
     },
     {
@@ -3716,8 +3716,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/ponytail/SKILL.md",
-      "bytes": 6460,
-      "sha256": "ff01c7c0118a8051def040419cb9b4481f4f7487c678480bd5a1f5d281a40bd2",
+      "bytes": 6353,
+      "sha256": "7d9909ade253fd5c859284a0aae1a2e7b3224d24224c3a652b0609bb8f6166a8",
       "origin": "shared-core"
     },
     {
@@ -3776,8 +3776,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/test-engineering/SKILL.md",
-      "bytes": 4235,
-      "sha256": "1f489cb1c307efa40e58f6481fab4f80d4c734bf4c978edf209d02bd7e29347e",
+      "bytes": 4152,
+      "sha256": "41fbcc97efcfa93b9e7329311aafcab46b497ba82f931a52aaaf43a7d2e1e45a",
       "origin": "shared-core"
     },
     {
@@ -3788,8 +3788,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/task-skill-mapping.json",
-      "bytes": 17278,
-      "sha256": "91918019feeded527c37df5510bc3937656524779a34bdfbb2ef78070ddb865c",
+      "bytes": 18556,
+      "sha256": "986961c8517499a87cbc2d4ff5dbfd8787a896798e9af2d43a877f5b7faa92a0",
       "origin": "shared-core"
     },
     {
@@ -4010,8 +4010,8 @@
     },
     {
       "path": "scripts/apply-to-project.ps1",
-      "bytes": 1564,
-      "sha256": "31bbacc138d27c382b0e52bd4d75d75f62be5503291937c3f08d0de4c3a22b65",
+      "bytes": 1858,
+      "sha256": "5a7cde1e6d8a39fbcca6c492261dec97fc1cc78be320beca606211505d23a2a0",
       "origin": "installer"
     },
     {
@@ -4100,8 +4100,8 @@
     },
     {
       "path": "scripts/verify-portable-export.py",
-      "bytes": 5013,
-      "sha256": "435a0b23ba949000cb7d10de60a3e7158ba8ae751022a1cf4fd81d1f64ba3292",
+      "bytes": 5172,
+      "sha256": "86a9e58151cdf595d6a91e547466fe6f3ea731f716ef9e552051a7957d51a70d",
       "origin": "portable-offline-verification"
     },
     {
@@ -4109,6 +4109,18 @@
       "bytes": 1751,
       "sha256": "c0bc30582598f2ba7604b47b048fe1c4559e62765ef1ae8edef29eaf0f62abae",
       "origin": "import-documentation"
+    },
+    {
+      "path": "Orca/design-tokens.example.json",
+      "bytes": 2785,
+      "sha256": "c14fe1b985c3f65d00a62b855773f0d37a627c9d2b1fbc431f95e2b43160f0d0",
+      "origin": "design-system-example"
+    },
+    {
+      "path": "Orca/notes/common-baseline.md",
+      "bytes": 2095,
+      "sha256": "03862ed890522e6aaf930e054b128fe98930e60c2908b15619bf7a5227d550da",
+      "origin": "portable-common-baseline"
     }
   ]
 }

@@ -27,21 +27,30 @@ if (-not (Test-Path -LiteralPath $script)) {
     throw "Missing $script"
 }
 
-$env:HARNESS_KIT_ROOT = $KitRoot
-$nodeArgs = @(
-    $script,
-    "--target", $Target,
-    "--adapters", $Adapters
-)
-if ($WithDocs) { $nodeArgs += "--with-docs" }
-if ($DryRun) { $nodeArgs += "--dry-run" }
-if ($NoClean) { $nodeArgs += "--no-clean" }
-if ($KeepAgentsMd) { $nodeArgs += "--keep-agents-md" }
-if ($KeepClaudeMd) { $nodeArgs += "--keep-claude-md" }
-if ($NoExclude) { $nodeArgs += "--no-exclude" }
-if ($NoValidate) { $nodeArgs += "--no-validate" }
+$prevKitRoot = $env:HARNESS_KIT_ROOT
+try {
+    $env:HARNESS_KIT_ROOT = $KitRoot
+    $nodeArgs = @(
+        $script,
+        "--target", $Target,
+        "--adapters", $Adapters
+    )
+    if ($WithDocs) { $nodeArgs += "--with-docs" }
+    if ($DryRun) { $nodeArgs += "--dry-run" }
+    if ($NoClean) { $nodeArgs += "--no-clean" }
+    if ($KeepAgentsMd) { $nodeArgs += "--keep-agents-md" }
+    if ($KeepClaudeMd) { $nodeArgs += "--keep-claude-md" }
+    if ($NoExclude) { $nodeArgs += "--no-exclude" }
+    if ($NoValidate) { $nodeArgs += "--no-validate" }
 
-Write-Host "[apply-to-project] kit=$KitRoot"
-Write-Host "[apply-to-project] node $($nodeArgs -join ' ')"
-& node @nodeArgs
-exit $LASTEXITCODE
+    Write-Host "[apply-to-project] kit=$KitRoot"
+    Write-Host "[apply-to-project] node $($nodeArgs -join ' ')"
+    & node @nodeArgs
+    exit $LASTEXITCODE
+} finally {
+    if ($null -eq $prevKitRoot) {
+        Remove-Item Env:HARNESS_KIT_ROOT -ErrorAction SilentlyContinue
+    } else {
+        $env:HARNESS_KIT_ROOT = $prevKitRoot
+    }
+}

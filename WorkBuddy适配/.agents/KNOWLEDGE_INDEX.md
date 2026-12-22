@@ -382,4 +382,15 @@ Caveman 用于减少无效输出 token。它只压缩表达，不降低技术准
 - [ ] 有边界和异常路径说明
 - [ ] 有安全风险检查
 
-本可移植导出不随附外部选配包；查看 `.agents/skills-optional/README.md`。MCP catalog 为空且默认关闭。
+## 扩展任务与核心领域技能（T17–T22）
+
+| 任务 | 核心技能 | 关键交付与门禁 |
+| --- | --- | --- |
+| T17 前端工程 | `frontend-engineering`、`design-maker`、`test-engineering` | 复用 `design-tokens.json`（无系统用保守默认基准），桌面 + 窄屏真实截图与只读浏览器检查 |
+| T18 后端与 API 工程 | `backend-api-engineering`、`test-engineering` | 契约、错误模型、认证授权、幂等兼容与契约测试 |
+| T19 数据库变更安全 | `database-change-safety`、`test-engineering` | 目标环境、兼容窗口、锁/容量评估、恢复方案与数据校验 |
+| T20 测试工程 | `test-engineering`（含 T05 单元测试） | 按风险分层、真实断言、内置 6 项轻量只读浏览器视觉检查表 |
+| T21 交付与运维 | `delivery-operations`、`release-builder` | 质量门、可复现产物、健康监控、灰度回滚与人工确认 |
+| T22 界面设计与 Token 契约 | `design-brief-builder`、`design-maker` | 可走通原型 + 可机读 `design-tokens.json`（色板/字阶/间距/形状/组件状态/断点） |
+
+- 其余辅助与治理技能：`evolution-engine`、`goal-creator`、`skill-builder`、`ponytail-audit`、`ponytail-debt`、`ponytail-gain`、`ponytail-help`（已统一登记在 `task-skill-mapping.json` 的 `global_skills.utility_skills`）。

@@ -4,14 +4,14 @@
   "enabled": false,
   "name": "开发规范每周轻量增量维护",
   "schedule": {
-    "timezone": "Asia/Shanghai",
+    "timezone": "replace-with-configured-timezone",
     "rrule": "FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=0"
   },
   "role": "orca-rule-learning-delta",
   "projects": [],
   "instructions_file": "../notes/weekly-maintenance.md",
-  "model": "gpt-6.1-sol",
-  "effort": "max",
+  "model": "replace-with-configured-model",
+  "effort": "replace-with-configured-effort",
   "on_rate_limit": "checkpoint-and-pause",
   "permission_scope": "read-only-research; writes require existing project authorization",
   "creates_additional_automations": false

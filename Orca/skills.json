@@ -13,25 +13,25 @@
       "bot": "协调审计",
       "name": "orca-evidence-audit",
       "path": "skills/orca-evidence-audit/SKILL.md",
-      "sha256": "c78d63f002f79e2739b22fe5b55230d9d99e832944db4122a7b74e221c142d4b"
+      "sha256": "95b5132e5c0b04d7200139041e09af8bcb607d011a8bc0ef0f98790769b3b61c"
     },
     {
       "bot": "产品调研",
       "name": "orca-product-research-spec",
       "path": "skills/orca-product-research-spec/SKILL.md",
-      "sha256": "d861718ac32c2bac964d32da144f3c4bd6ebefa485e21fa8aee4a984d31c81df"
+      "sha256": "b852063d22c9c8fff4fdd899dda4010f535895aa938665595efe7272dc72bd23"
     },
     {
       "bot": "全栈交付",
       "name": "orca-fullstack-repro-deliver",
       "path": "skills/orca-fullstack-repro-deliver/SKILL.md",
-      "sha256": "8da8b96a8251174cf5ef0e564f8e6e249f0d8660877c3723b27aa8cef551a2a1"
+      "sha256": "59160f0a4eccd7da9206c52f56ea4b8fc2b350ecab8797ddbcf1789bd6f487d1"
     },
     {
       "bot": "独立验收",
       "name": "orca-acceptance-release-gate",
       "path": "skills/orca-acceptance-release-gate/SKILL.md",
-      "sha256": "36681047a569fd33bed9461b230bec788552011d6a16be7f5d096309eb23ad5e"
+      "sha256": "10d61659ef92bf76f130f25c3f797c84d02a7ffc1e8e14785d9a7477928f874a"
     }
   ]
 }

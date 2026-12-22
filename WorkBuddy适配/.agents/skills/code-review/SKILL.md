@@ -11,11 +11,11 @@ description: 当需要 review PR、代码审查、全面审查正确性、安全
 
 ## 输入
 
-- `Product-Spec.md`。
-- `DEV-PLAN.md`。
-- 相关的 `Design-Brief.md` 或设计产物。
-- 差异和变更文件。
-- `.agents/capability-architecture.json`、能力路由与 MCP 规则，以及实际 MCP、Agent、Hook 和运维配置。
+- 差异和变更文件（必选）。
+- `Product-Spec.md`、`DEV-PLAN.md`、`Design-Brief.md` 或 `design-tokens.json`（**可选**：存在时对照，缺失不作阻塞）。
+- `.agents/capability-architecture.json`、能力路由与 MCP 规则，以及实际 MCP、Agent、Hook 和运维配置（如适用）。
+
+> **审查入口分工**：本技能是**正式审查主入口**（正确性、安全、性能、测试与需求）；`ponytail-review` 仅查过度工程/精简度；`caveman-review` 仅用于压缩 PR 评注文案；`cavecrew-reviewer` 仅作主线程调用的并行只读子审。
 
 ## 产出
 
@@ -41,11 +41,11 @@ description: 当需要 review PR、代码审查、全面审查正确性、安全
 - 若看到为了本地 AI 模板修改 `.gitignore`，优先建议改用 `.git/info/exclude`；若看到 `git rm --cached` 导致文档显示删除，必须说明这是索引变更而非普通忽略。
 - 双阶段审查都通过后删除当前平台审查标记：Codex 为 `.codex/evolution/review-needed.flag`，Claude Code 为 `.claude/evolution/review-needed.flag`；任一阶段失败时保留对应标记。
 
-## WorkBuddy 路径契约
+## WorkBuddy / Grok / Antigravity / DeepSeek-Harness 路径契约
 
-- WorkBuddy 审查将 `.workbuddy/` 纳入 AI 本地配置变更范围；长任务状态检查 `.workbuddy/state/active-task.json` 与 `.workbuddy/state/active-task.schema.json` 的一致性、阶段更新及完成后仅清理活动状态、保留 schema 的要求。
-- WorkBuddy 无模板 Hook，不要求其它端的 evolution 文件或 `review-needed.flag`；上述审查标记清理规则不适用于 WorkBuddy。不得将缺少这些文件判为阻塞，不得为审查创建标记、伪造信号或 Hook 执行证据。
-- WorkBuddy 手动进化建议可记录在现有项目文档或会话中，不新建 evolution 运行时；真实审查证据与双阶段门禁仍须满足，原三端行为不变。
+- `WorkBuddy` 审查将 `.workbuddy/` 纳入 AI 本地配置变更范围；长任务状态检查 `.workbuddy/state/active-task.json` 与 `.workbuddy/state/active-task.schema.json` 的一致性、阶段更新及完成后仅清理活动状态、保留 schema 的要求。
+- `WorkBuddy`、`Grok`、`Antigravity`、`DeepSeek-Harness` 无默认 evolution Hook 时，不要求其它端的 evolution 文件或 `review-needed.flag`；不得将缺少这些文件判为阻塞，也不得为审查创建标记或伪造 Hook 执行证据。
+- 手动进化建议可记录在现有项目文档或会话中，不新建 evolution 运行时；真实审查证据与双阶段门禁仍须满足。
 
 ## 检查清单
 
@@ -70,9 +70,7 @@ description: 当需要 review PR、代码审查、全面审查正确性、安全
 - [ ] 修改的理由只有一个
 
 **开闭原则 (O)**
-- [ ] 新功能通过扩展（继承/组合）而非修改实现
-- [ ] 核心逻辑依赖抽象而非具体实现
-- [ ] 使用了策略模式、工厂模式等扩展友好的设计
+- [ ] 如规格确有多变体扩展点，新功能通过扩展而非修改核心实现（**单一实现且无扩展需求时，不强求工厂/策略模式，避免与 `ponytail` 冲突**）
 
 **里氏代换原则 (L)**
 - [ ] 子类可以安全替换父类

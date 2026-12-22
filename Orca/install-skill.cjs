@@ -31,7 +31,7 @@ function main() {
   const entry = manifest.skills.find((x) => x.name === skill);
   if (!entry || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(skill)) fail('unknown_skill');
   const dir = options['--skills-dir'];
-  if (!dir || !path.isAbsolute(dir) || !fs.statSync(dir).isDirectory()) fail('skills_dir_must_exist_and_be_absolute');
+  if (!dir || !path.isAbsolute(dir) || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) fail('skills_dir_must_exist_and_be_absolute');
   const root = fs.realpathSync(dir); // Existing home aliases/junctions may resolve here.
   const packageRoot = fs.realpathSync(__dirname);
   if (within(packageRoot, root) || within(root, packageRoot)) fail('target_overlaps_source_package');

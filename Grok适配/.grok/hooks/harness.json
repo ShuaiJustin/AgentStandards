@@ -20,16 +20,6 @@
             "timeout": 10
           }
         ]
-      },
-      {
-        "matcher": "resume|compact",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \".grok/hooks/task-state.cjs\"",
-            "timeout": 10
-          }
-        ]
       }
     ],
     "PreCompact": [

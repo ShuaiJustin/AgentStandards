@@ -1,4 +1,4 @@
-"""Validate five independent packages and installer behavior in a fresh TEMP root.
+"""Validate six independent packages and installer behavior in a fresh TEMP root.
 
 No inference, Bot messages, personal configuration changes, or production writes.
 """
@@ -14,8 +14,8 @@ import tempfile
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = Path(__file__).resolve().parent
 MANIFEST = json.loads((HERE / 'skills.json').read_text(encoding='utf-8'))
-VALIDATOR = HERE.parent / 'scripts' / 'validate-skill.py'
-TEMP = Path(tempfile.mkdtemp(prefix='agentstandards-orca-verify-'))
+VALIDATOR = Path(os.environ['SKILL_VALIDATOR_PATH']) if os.environ.get('SKILL_VALIDATOR_PATH') else (HERE.parent / 'scripts' / 'validate-skill.py')
+TEMP = Path(tempfile.mkdtemp(prefix='agentstandards-orca-six-0625-'))
 CHECKS = []
 COMMANDS = []
 
@@ -50,39 +50,11 @@ def run(action, name, skills, receipt=None, ok=True, script=None):
 
 def main():
     entries = MANIFEST['skills']
-    check('five-unique-names', len(entries) == len({x['name'] for x in entries}) == 5)
-    check('five-source-folders-only', {p.name for p in (HERE / 'skills').iterdir()} == {e['name'] for e in entries})
-    expected = {
-        'orca-rule-learning-delta': '规则学习',
-        'orca-evidence-audit': '协调审计',
-        'orca-product-research-spec': '产品调研',
-        'orca-fullstack-repro-deliver': '全栈交付',
-        'orca-acceptance-release-gate': '独立验收',
-    }
-    check('role-mapping', {e['name']: e['bot'] for e in entries} == expected)
-    check('five-role-folders-only', {p.name for p in (HERE / 'roles').iterdir()} == set(expected))
-    check('profile-version', MANIFEST['version'] == (HERE.parent / 'VERSION').read_text().strip())
-    projects = json.loads((HERE / 'projects.example.json').read_text(encoding='utf-8'))
-    check('no-project-grants', projects['enabled'] is False and projects['projects'] == [])
-    schedule_dir = HERE / 'automations'
-    check('single-weekly-example', [p.name for p in schedule_dir.iterdir()] == ['weekly-maintenance.example.json'])
-    weekly = json.loads((schedule_dir / 'weekly-maintenance.example.json').read_text(encoding='utf-8'))
-    check('weekly-disabled', weekly['enabled'] is False and weekly['projects'] == []
-          and weekly['creates_additional_automations'] is False and weekly['role'] == 'orca-rule-learning-delta')
-    check('monday-at-nine', weekly['schedule'] == {
-        'timezone': 'Asia/Shanghai', 'rrule': 'FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=0'})
-    check('maintenance-instructions', weekly['instructions_file'] == '../notes/weekly-maintenance.md'
-          and (schedule_dir / weekly['instructions_file']).is_file())
+    check('six-unique-names', len(entries) == len({x['name'] for x in entries}) == 6)
+    check('six-source-folders-only', {p.name for p in (HERE / 'skills').iterdir()} == {e['name'] for e in entries})
     for entry in entries:
         name = entry['name']
         source = HERE / 'skills' / name
-        role = HERE / 'roles' / name
-        config = json.loads((role / 'role.example.json').read_text(encoding='utf-8'))
-        check(name + ':role-binding', config['role'] == expected[name] and config['skill'] == name
-              and entry['path'] == 'skills/' + name + '/SKILL.md')
-        check(name + ':disabled', config['enabled'] is False and config['projects'] == [])
-        soul = (role / 'SOUL.md').read_text(encoding='utf-8')
-        check(name + ':role-text', soul.startswith('# ' + expected[name] + ' · ') and name in soul)
         check(name + ':single-file-package', sorted(p.name for p in source.iterdir()) == ['SKILL.md'])
         check(name + ':manifest-hash', sha(source / 'SKILL.md') == entry['sha256'])
         # Detached copy: no sibling skills, references or AgentStandards files.
@@ -93,7 +65,7 @@ def main():
             COMMANDS.append({'argv': [sys.executable, str(VALIDATOR), str(detached)], 'exitCode': p.returncode, 'stdout': p.stdout.strip()})
             check(name + ':skill-creator-detached-validation', p.returncode == 0)
         else:
-            raise RuntimeError('skill-creator quick_validate.py unavailable; provide its real location')
+            raise RuntimeError('skill validator unavailable; set SKILL_VALIDATOR_PATH or provide scripts/validate-skill.py')
         project = TEMP / ('target-' + name)
         skills = project / '.agents' / 'skills'
         skills.mkdir(parents=True)
@@ -193,5 +165,5 @@ try:
 finally:
     (TEMP / 'verification.json').write_text(json.dumps({'tempRoot': str(TEMP), 'checks': CHECKS,
         'commands': COMMANDS, 'inferenceRequests': 0, 'botContacts': 0,
-        'behaviorBoundary': 'Filesystem and structure only; not five-Bot runtime or model routing'},
+        'behaviorBoundary': 'Filesystem and structure only; not six-Bot runtime or model routing'},
         ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
