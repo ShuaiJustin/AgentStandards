@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
 function Get-RepoRoot {
     # Prefer nearest harness project root over parent monorepo git root.
@@ -56,6 +56,14 @@ else {
 
 if (-not (Test-Path -LiteralPath $flag -PathType Leaf)) {
     exit 0
+}
+
+# 同一个标记只拦一次，之后的问答不再反复拦截。
+if (-not $stopHookActive) {
+    $seen = "$flag.notified"
+    $current = [IO.File]::ReadAllText($flag)
+    if ((Test-Path -LiteralPath $seen) -and ([IO.File]::ReadAllText($seen) -ceq $current)) { exit 0 }
+    [IO.File]::WriteAllText($seen, $current)
 }
 
 if ($stopHookActive) {

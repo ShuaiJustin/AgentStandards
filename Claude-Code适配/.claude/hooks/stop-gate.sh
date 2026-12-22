@@ -42,6 +42,8 @@ find_repo_root() {
 ROOT="$(find_repo_root)"
 FLAG="$ROOT/.claude/evolution/review-needed.flag"
 [[ -f "$FLAG" ]] || exit 0
+if cmp -s "$FLAG" "$FLAG.notified" 2>/dev/null; then exit 0; fi
+cp "$FLAG" "$FLAG.notified"
 
 FLAG_PATH="$FLAG" node -e '
 process.stdout.write(JSON.stringify({

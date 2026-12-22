@@ -31,7 +31,7 @@
       "bot": "独立验收",
       "name": "orca-acceptance-release-gate",
       "path": "skills/orca-acceptance-release-gate/SKILL.md",
-      "sha256": "10d61659ef92bf76f130f25c3f797c84d02a7ffc1e8e14785d9a7477928f874a"
+      "sha256": "c26608a1e27c6f6bf2d1f4a8c95adefd719d989389b98b01774a0b8a326bfa55"
     }
   ]
 }

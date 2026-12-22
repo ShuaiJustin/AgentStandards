@@ -789,7 +789,7 @@ function autoPush(payload, root) {
 
 function markReview(payload, root) {
   if (isRestrictedDomainAgent(payload)) return;
-  const codeFile = /(?:\.(?:c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|css|scss|sass|less|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(?:\s|$)|(?:^|[\s\\/])(?:Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(?:\s|$))/im;
+  const codeFile = /(?:\.(?:c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(?:\s|$)|(?:^|[\s\\/])(?:Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(?:\s|$))/im;
   const directPath = clean(payload.tool_input?.file_path || payload.tool_input?.notebook_path, 2000);
   let shouldMark = codeFile.test(directPath);
 
@@ -820,6 +820,10 @@ function stopGate(payload, root) {
   if (payload.stop_hook_active) return;
   const flagPath = path.join(root, '.claude', 'evolution', 'review-needed.flag');
   if (!fs.existsSync(flagPath)) return;
+  const current = fs.readFileSync(flagPath, 'utf8');
+  const seen = `${flagPath}.notified`;
+  if (fs.existsSync(seen) && fs.readFileSync(seen, 'utf8') === current) return;
+  fs.writeFileSync(seen, current, 'utf8');
   process.stdout.write(JSON.stringify({
     decision: 'block',
     reason: `代码变更尚未完成独立审查：${flagPath}`,

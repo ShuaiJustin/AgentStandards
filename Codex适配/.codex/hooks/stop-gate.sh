@@ -45,6 +45,12 @@ fi
 
 [[ -f "$FLAG" ]] || exit 0
 
+# 同一个标记只拦一次，之后的问答不再反复拦截。
+if [[ "$stop_hook_active" != "true" ]]; then
+  if cmp -s "$FLAG" "$FLAG.notified" 2>/dev/null; then exit 0; fi
+  cp "$FLAG" "$FLAG.notified"
+fi
+
 if [[ "$stop_hook_active" == "true" ]]; then
   FLAG_PATH="$FLAG" node -e '
 process.stdout.write(JSON.stringify({

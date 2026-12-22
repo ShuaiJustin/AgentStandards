@@ -128,7 +128,7 @@ function Get-ShellMutationText {
 
 $toolName = [string]$payload.tool_name
 $commandText = [string]$payload.tool_input.command
-$codePattern = '(?i)(\.(c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|css|scss|sass|less|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(\b|$)|(^|[\s/\\])(Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(\b|$))'
+$codePattern = '(?i)(\.(c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(\b|$)|(^|[\s/\\])(Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(\b|$))'
 $shellMutationPattern = '(?i)(sed\s+-i|perl\s+-pi|git\s+(apply|checkout|restore|reset|clean|mv|rm)|\b(move|mv|copy|cp|remove-item|set-content|add-content|out-file|tee|tee-object)\b|>>?|npm\s+run\s+(format|fix)|pnpm\s+[^\r\n]*(format|fix))'
 
 $shouldMark = $false

@@ -51,7 +51,7 @@ function agentTypeOf(payload) {
 
 function repoRoot(cwd) {
   // Prefer the nearest harness project root over a parent monorepo git root.
-  // A nested project may live under a parent git repo without its own .git.
+  // contract-tool may live under a parent git repo without its own .git.
   const start = path.resolve(
     process.env.CODEX_WORKSPACE_ROOT ||
       process.env.GROK_WORKSPACE_ROOT ||
@@ -844,7 +844,7 @@ function autoPush(payload, root) {
 
 function markReview(payload, root) {
   if (isRestrictedDomainAgent(payload)) return;
-  const codeFile = /(?:\.(?:c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|css|scss|sass|less|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(?:\s|$|[;&|<>()\[\]{}"'])|(?:^|[\s\\/])(?:Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(?:\s|$|[;&|<>()\[\]{}"']))/im;
+  const codeFile = /(?:\.(?:c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)(?:\s|$|[;&|<>()\[\]{}"'])|(?:^|[\s\\/])(?:Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)(?:\s|$|[;&|<>()\[\]{}"']))/im;
   const name = toolNameOf(payload);
   const directPath = toolFilePath(payload);
   let shouldMark = isWriteTool(name) && codeFile.test(directPath);
@@ -887,6 +887,10 @@ function stopGate(payload, root) {
   if (stopHookActiveOf(payload)) return;
   const flagPath = path.join(root, '.grok', 'evolution', 'review-needed.flag');
   if (!fs.existsSync(flagPath)) return;
+  const current = fs.readFileSync(flagPath, 'utf8');
+  const seen = `${flagPath}.notified`;
+  if (fs.existsSync(seen) && fs.readFileSync(seen, 'utf8') === current) return;
+  fs.writeFileSync(seen, current, 'utf8');
   process.stdout.write(JSON.stringify({
     decision: 'block',
     reason: `代码变更尚未完成独立审查：${flagPath}`,

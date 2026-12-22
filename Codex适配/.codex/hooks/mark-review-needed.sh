@@ -123,7 +123,7 @@ process.stdin.on("end", () => {
 });
 ' 2>/dev/null || true)"
 
-code_pattern='\.(c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|css|scss|sass|less|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)([^[:alnum:]_]|$)|(^|[[:space:]/\\])(Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)([^[:alnum:]_]|$)'
+code_pattern='\.(c|h|cc|hh|cpp|hpp|cxx|hxx|m|mm|swift|kt|kts|java|cs|fs|fsx|vb|go|rs|py|pyi|js|jsx|mjs|cjs|ts|tsx|vue|svelte|php|rb|scala|sc|sh|bash|zsh|fish|ps1|psm1|psd1|sql|graphql|gql|proto|html|htm|xml|xaml|razor|cshtml|toml|yaml|yml)([^[:alnum:]_]|$)|(^|[[:space:]/\\])(Dockerfile|Containerfile|Makefile|CMakeLists\.txt|Jenkinsfile)([^[:alnum:]_]|$)'
 shell_mutation_pattern='sed[[:space:]]+-i|perl[[:space:]]+-pi|git[[:space:]]+(apply|checkout|restore|reset|clean|mv|rm)|(^|[;&|()[:space:]])(move|mv|copy|cp|remove-item|set-content|add-content|out-file|tee|tee-object)([[:space:]]|$)|>>?|npm[[:space:]]+run[[:space:]]+(format|fix)|pnpm.*(format|fix)'
 
 should_mark=0

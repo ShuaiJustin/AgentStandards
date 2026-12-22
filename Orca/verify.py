@@ -50,8 +50,8 @@ def run(action, name, skills, receipt=None, ok=True, script=None):
 
 def main():
     entries = MANIFEST['skills']
-    check('six-unique-names', len(entries) == len({x['name'] for x in entries}) == 6)
-    check('six-source-folders-only', {p.name for p in (HERE / 'skills').iterdir()} == {e['name'] for e in entries})
+    check('five-unique-names', len(entries) == len({x['name'] for x in entries}) == 5)
+    check('five-source-folders-only', {p.name for p in (HERE / 'skills').iterdir()} == {e['name'] for e in entries})
     for entry in entries:
         name = entry['name']
         source = HERE / 'skills' / name
