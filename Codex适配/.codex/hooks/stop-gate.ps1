@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 
 function Get-RepoRoot {
     # Prefer nearest harness project root over parent monorepo git root.

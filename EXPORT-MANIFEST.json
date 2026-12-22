@@ -806,8 +806,8 @@
     },
     {
       "path": "Claude-Code适配/.claude/hooks/mark-review-needed.sh",
-      "bytes": 2102,
-      "sha256": "d7a00b7d644b2f9357dfba699d8db7c22538d0d261e0bd56eddba79698b12e6a",
+      "bytes": 2101,
+      "sha256": "bd004f0504fac85fa1c5201258ef209c35627ce803f1253797d67c2ca2b09efd",
       "origin": "adapter-runtime"
     },
     {
@@ -1946,8 +1946,8 @@
     },
     {
       "path": "Codex适配/.codex/hooks/stop-gate.ps1",
-      "bytes": 2938,
-      "sha256": "824cb98f021d403e886d40b8a2fd46ba97067dc8a0e77723932fdc62b4b3b3fd",
+      "bytes": 2935,
+      "sha256": "96855d9c2b78095ca28d93a61e9bca78f6d89a8d3fe05119d1862ed0f0cffe78",
       "origin": "adapter-runtime"
     },
     {
