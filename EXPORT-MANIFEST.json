@@ -1946,8 +1946,8 @@
     },
     {
       "path": "Codex适配/.codex/hooks/stop-gate.ps1",
-      "bytes": 2935,
-      "sha256": "96855d9c2b78095ca28d93a61e9bca78f6d89a8d3fe05119d1862ed0f0cffe78",
+      "bytes": 2944,
+      "sha256": "72fd05781c9870f8e517894b621c75ab2fcd3865a8102c1bec684c9a1d859a3b",
       "origin": "adapter-runtime"
     },
     {

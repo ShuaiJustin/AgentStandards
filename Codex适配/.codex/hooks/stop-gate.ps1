@@ -58,7 +58,7 @@ if (-not (Test-Path -LiteralPath $flag -PathType Leaf)) {
     exit 0
 }
 
-# 同一个标记只拦一次，之后的问答不再反复拦截。
+# Notify once per flag content so follow-up turns are not repeatedly blocked.
 if (-not $stopHookActive) {
     $seen = "$flag.notified"
     $current = [IO.File]::ReadAllText($flag)
