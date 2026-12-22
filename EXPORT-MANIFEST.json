@@ -3008,8 +3008,8 @@
     },
     {
       "path": "Orca/roles/orca-acceptance-release-gate/SOUL.md",
-      "bytes": 5349,
-      "sha256": "40ae7bec67200bdcd00ba71b1ef7da0c9911af63ee24a851e680750cd89f078f",
+      "bytes": 5644,
+      "sha256": "ca25fdea21f25f9d5638c357b2b70cadab1245121cdc25174ecff51232a07cf9",
       "origin": "derived-formal-role"
     },
     {
@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 5831,
-      "sha256": "aa5b03603295415cadef02d08aae35f90b7de4a77070f85236ea58a5d3bc503b",
+      "bytes": 6148,
+      "sha256": "7efe07f7a2947d5247c1dad74f1692ec460346bc853888e0fda201c1084b7ec2",
       "origin": "derived-formal-role"
     },
     {
