@@ -3020,8 +3020,8 @@
     },
     {
       "path": "Orca/roles/orca-evidence-audit/SOUL.md",
-      "bytes": 3395,
-      "sha256": "28f77bb7dc9d0db19469ba99d76655d59d2429fc33bd27cd986425ef9db0f708",
+      "bytes": 3522,
+      "sha256": "cf819ad14dceb57b4ef8a43f6072b753e4f8c65c560a61c97a29fc6585823135",
       "origin": "derived-formal-role"
     },
     {
@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 3771,
-      "sha256": "9394b0926974399a29157721e3c3186c764b3516056149326ab1bd9d4a984770",
+      "bytes": 3973,
+      "sha256": "b48c941fed2233f431b3cbeafb29f55e612a35e867ab26a738fcfff642d7f2b9",
       "origin": "derived-formal-role"
     },
     {
@@ -3074,8 +3074,8 @@
     },
     {
       "path": "Orca/skills/orca-acceptance-release-gate/SKILL.md",
-      "bytes": 3373,
-      "sha256": "c26608a1e27c6f6bf2d1f4a8c95adefd719d989389b98b01774a0b8a326bfa55",
+      "bytes": 1983,
+      "sha256": "6f5cde67f5bacdbfad250e98ea29d78e0bb806090379769086492e2d2ed2c654",
       "origin": "adapted-role-skill"
     },
     {
@@ -3086,20 +3086,20 @@
     },
     {
       "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
-      "bytes": 3435,
-      "sha256": "59160f0a4eccd7da9206c52f56ea4b8fc2b350ecab8797ddbcf1789bd6f487d1",
+      "bytes": 1890,
+      "sha256": "65102875c8b1897c2bf6205c7f36eca1b7804bf4aa06c302d7b6d31d9c8f4b1d",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-product-research-spec/SKILL.md",
-      "bytes": 6082,
-      "sha256": "b852063d22c9c8fff4fdd899dda4010f535895aa938665595efe7272dc72bd23",
+      "bytes": 3862,
+      "sha256": "4704051f4531e51f40d4ff3afe54e9db06fa784073e4d0d8e58ec563fa721537",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-rule-learning-delta/SKILL.md",
-      "bytes": 2847,
-      "sha256": "d47ffc0a01c5aea764ba639237bd94c9a7539c6f5d45fc2b41147632b4755d1f",
+      "bytes": 1699,
+      "sha256": "aed4da23195e782c25a7aa81211ce5450c7ca13f132fb78e405fb93f8b687f3e",
       "origin": "adapted-role-skill"
     },
     {
@@ -4118,8 +4118,8 @@
     },
     {
       "path": "Orca/notes/common-baseline.md",
-      "bytes": 2947,
-      "sha256": "25a1cc7e886f4dd785ba6935cff26a9dc0c0b63f123da7bf5476351bea179b64",
+      "bytes": 2990,
+      "sha256": "cca071b18e2f795ce475061c01e25441615291a40f8f35acfe2e0b91d9f5f43f",
       "origin": "portable-common-baseline"
     }
   ]
