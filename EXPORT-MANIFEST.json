@@ -3008,8 +3008,8 @@
     },
     {
       "path": "Orca/roles/orca-acceptance-release-gate/SOUL.md",
-      "bytes": 3284,
-      "sha256": "cb171ab11f894671523e822add2c33e655c5ad60ef3d69e9d337c375625d663f",
+      "bytes": 3375,
+      "sha256": "a4c062e82d350f516383073e3d7b9cef7a3fc0b91e86990253710f23e3337f1f",
       "origin": "derived-formal-role"
     },
     {
@@ -3020,8 +3020,8 @@
     },
     {
       "path": "Orca/roles/orca-evidence-audit/SOUL.md",
-      "bytes": 3522,
-      "sha256": "cf819ad14dceb57b4ef8a43f6072b753e4f8c65c560a61c97a29fc6585823135",
+      "bytes": 3617,
+      "sha256": "fbf371a8fbfcd5f6b8c7989ea0151a1366fb6057bec6b65d477cb29c53ff2a6d",
       "origin": "derived-formal-role"
     },
     {
@@ -3032,8 +3032,8 @@
     },
     {
       "path": "Orca/roles/orca-fullstack-repro-deliver/SOUL.md",
-      "bytes": 3973,
-      "sha256": "b48c941fed2233f431b3cbeafb29f55e612a35e867ab26a738fcfff642d7f2b9",
+      "bytes": 4034,
+      "sha256": "0e187ebd01a91fce6d9b707521258537e920edf8b84c03255d9fc6edb73a9cda",
       "origin": "derived-formal-role"
     },
     {
@@ -4118,8 +4118,8 @@
     },
     {
       "path": "Orca/notes/common-baseline.md",
-      "bytes": 2990,
-      "sha256": "cca071b18e2f795ce475061c01e25441615291a40f8f35acfe2e0b91d9f5f43f",
+      "bytes": 3102,
+      "sha256": "6142add4841a586ec62e467ef3b6212f93c5e2b00a0e73eacd4243ce407b28fc",
       "origin": "portable-common-baseline"
     }
   ]
