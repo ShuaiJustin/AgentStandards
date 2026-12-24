@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "3.5.2-portable.4",
+  "version": "3.5.2-portable.5",
   "optional": true,
   "skills": [
     {
       "bot": "规则学习",
       "name": "orca-rule-learning-delta",
       "path": "skills/orca-rule-learning-delta/SKILL.md",
-      "sha256": "aed4da23195e782c25a7aa81211ce5450c7ca13f132fb78e405fb93f8b687f3e"
+      "sha256": "6b7d2648c40bd8f3aa15a380b5d8adccc3bcc1e80b31ddf99e61d47f6edba1a1"
     },
     {
       "bot": "协调审计",

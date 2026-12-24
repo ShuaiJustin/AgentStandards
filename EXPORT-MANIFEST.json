@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "3.5.2-portable.4",
-  "date": "2026-12-21",
+  "version": "3.5.2-portable.5",
+  "date": "2026-12-24",
   "profile": "portable-core-six-adapters-five-roles",
   "file_count_including_manifest": 687,
   "manifest_self_excluded": true,
@@ -3069,7 +3069,7 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "cf868f277cdcad0d6da1001bca53d0393c0bdf8edcb2f566e0e44461d90d092e",
+      "sha256": "91508dbca4a500f0c26e9d17952b3049bc90c301c336cb2cfb0a60a81250a1bd",
       "origin": "role-manifest"
     },
     {
@@ -3098,8 +3098,8 @@
     },
     {
       "path": "Orca/skills/orca-rule-learning-delta/SKILL.md",
-      "bytes": 1699,
-      "sha256": "aed4da23195e782c25a7aa81211ce5450c7ca13f132fb78e405fb93f8b687f3e",
+      "bytes": 2388,
+      "sha256": "6b7d2648c40bd8f3aa15a380b5d8adccc3bcc1e80b31ddf99e61d47f6edba1a1",
       "origin": "adapted-role-skill"
     },
     {
@@ -3122,8 +3122,8 @@
     },
     {
       "path": "VERSION",
-      "bytes": 17,
-      "sha256": "1242b5e81978013ccc964ea166114dfccebe8720538adeb8416dcf2a61b18d0e",
+      "bytes": 16,
+      "sha256": "7faad416b41b27f43a4413227d71b9f80ef0258e2e07eecebab8b548596e1e5e",
       "origin": "version"
     },
     {
@@ -4118,8 +4118,8 @@
     },
     {
       "path": "Orca/notes/common-baseline.md",
-      "bytes": 3502,
-      "sha256": "973dfaba56fe1a4c5c49e8da93f0179136592efedb6254e484cf3df8c12693bd",
+      "bytes": 5103,
+      "sha256": "2eb10fc8af01cd502b2c78efca9321b02104bc3d71831f0f525c0fa108618dac",
       "origin": "portable-common-baseline"
     }
   ]
