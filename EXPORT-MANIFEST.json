@@ -3069,31 +3069,31 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "91508dbca4a500f0c26e9d17952b3049bc90c301c336cb2cfb0a60a81250a1bd",
+      "sha256": "64027b8f6e2e7b10347c582de395ff56bc93444f0ec5be17804d88b825cab002",
       "origin": "role-manifest"
     },
     {
       "path": "Orca/skills/orca-acceptance-release-gate/SKILL.md",
-      "bytes": 2674,
-      "sha256": "79ac77ccea17a33d61967f9896683728654c412e45c3edef58c69df8488f3237",
+      "bytes": 3215,
+      "sha256": "0002914684df66388338c1863fae13c19c6a7f2dea31f581ebd08da4f8990386",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-evidence-audit/SKILL.md",
-      "bytes": 2447,
-      "sha256": "96a355f6ce66ced9cbc91cad0c919563d0c830ce11c49e1988d7b46ed20e767c",
+      "bytes": 3311,
+      "sha256": "a17af5fb8ca8bbe9ac2f7c85dcfb1aec7a914ca6e480dc52f792dfd146f055df",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
-      "bytes": 3528,
-      "sha256": "2ec5bcab8a00ff9d36498ea2dd36394eb19f489d483212acd5e7ee90ed44a0fe",
+      "bytes": 4186,
+      "sha256": "2a95f4df2396f98befa6133e0039b89d6f89297be19dc379f65920adc9bc2eda",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-product-research-spec/SKILL.md",
-      "bytes": 4634,
-      "sha256": "58d9e516d0b6d13f31fb9aa6dfa5d34fdbdfce81e518663d9c0939c54c5da77b",
+      "bytes": 4939,
+      "sha256": "4e39cb7e7e5eb08c03fc1c793a6b5051bf2bf6ca33aead98408bc5ba3f1c1e6f",
       "origin": "adapted-role-skill"
     },
     {
@@ -4119,7 +4119,7 @@
     {
       "path": "Orca/notes/common-baseline.md",
       "bytes": 5103,
-      "sha256": "2eb10fc8af01cd502b2c78efca9321b02104bc3d71831f0f525c0fa108618dac",
+      "sha256": "8823514b616b46cb2bdde918bd1944178eb5e26191a8f540bd0572faef24d440",
       "origin": "portable-common-baseline"
     }
   ]
