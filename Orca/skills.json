@@ -19,19 +19,19 @@
       "bot": "产品调研",
       "name": "orca-product-research-spec",
       "path": "skills/orca-product-research-spec/SKILL.md",
-      "sha256": "4e39cb7e7e5eb08c03fc1c793a6b5051bf2bf6ca33aead98408bc5ba3f1c1e6f"
+      "sha256": "d64b8aeb8c8cd458054c1f4d93264c4bb591fe741889d9fe5a84ae22612e1bdb"
     },
     {
       "bot": "全栈交付",
       "name": "orca-fullstack-repro-deliver",
       "path": "skills/orca-fullstack-repro-deliver/SKILL.md",
-      "sha256": "2a95f4df2396f98befa6133e0039b89d6f89297be19dc379f65920adc9bc2eda"
+      "sha256": "c97d91a1c3a94330d6cb26108bfc475410712923b2912db7a15522122a05a479"
     },
     {
       "bot": "独立验收",
       "name": "orca-acceptance-release-gate",
       "path": "skills/orca-acceptance-release-gate/SKILL.md",
-      "sha256": "0002914684df66388338c1863fae13c19c6a7f2dea31f581ebd08da4f8990386"
+      "sha256": "187dfb55f1365fc82a9e6a3b25e9768671597aa7d5c3a2c98084af09b9101c56"
     }
   ]
 }

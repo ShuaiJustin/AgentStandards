@@ -24,16 +24,20 @@ if (!opts.target) {
 const kit = process.env.HARNESS_KIT_ROOT || path.resolve(__dirname, "..", "..", "..");
 
 try {
+  const explicitAdapters = process.argv.includes("--adapters");
+  if (!explicitAdapters) {
+    console.warn("[apply-workbuddy-template] WARNING: defaulting to single adapter (workbuddy). For new projects pass --adapters all or run scripts/apply-to-project.cjs.");
+  }
   applyToProject({
     target: opts.target,
-    adapters: ["workbuddy"],
+    adapters: explicitAdapters ? opts.adapters : ["workbuddy"],
     dryRun: opts.dryRun,
     withDocs: opts.withDocs,
     noClean: opts.noClean,
     keepAgentsMd: opts.keepAgentsMd,
     noExclude: opts.noExclude,
     noValidate: opts.noValidate,
-    source: opts.source || path.resolve(__dirname, "..", ".."),
+    source: opts.source || (!explicitAdapters ? path.resolve(__dirname, "..", "..") : undefined),
     kitRoot: kit,
   });
   process.exit(0);

@@ -649,8 +649,13 @@ function applyToProject(options) {
   );
 
   // Stable shared-file precedence. Project-local changes remain protected by hashes.
-  const order = ["codex", "claude", "grok", "workbuddy", "dsh", "antigravity"].filter((k) => adapters.includes(k));
+  const ALL_ADAPTERS = ["codex", "claude", "grok", "workbuddy", "dsh", "antigravity"];
+  const order = ALL_ADAPTERS.filter((k) => adapters.includes(k));
+  const missingAdapters = ALL_ADAPTERS.filter((k) => !order.includes(k));
   opts.adapters = order;
+  if (missingAdapters.length) {
+    note(`[apply-to-project] WARNING: partial install (${order.length}/${ALL_ADAPTERS.length}); missing=${missingAdapters.join(",")}. For new projects use --adapters all (omit --adapters).`);
+  }
 
   const manifestPath = path.join(target, ".agents", "install-manifest.json");
   const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : {files: {}};
@@ -745,7 +750,7 @@ process.exit(r.status == null ? 1 : r.status);
     err.code = "VALIDATE";
     throw err;
   }
-  note("[apply-to-project] DONE (slim multi-adapter layout)");
+  note(`[apply-to-project] DONE (slim ${missingAdapters.length ? `partial ${order.length}/${ALL_ADAPTERS.length}` : "six-adapter"} layout: ${order.join(",")})`);
   return { target, adapters: order, sources, conflicts: [...opts.sync.conflicts] };
 }
 

@@ -3,9 +3,10 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-function validateInstallation(root, adapters) {
+function validateInstallation(root, adapters, options = {}) {
   root = path.resolve(root);
   const errors = [];
+  const warnings = [];
   const exists = rel => fs.existsSync(path.join(root, rel));
   const requireFile = rel => {
     if (!exists(rel) || !fs.statSync(path.join(root, rel)).isFile()) errors.push(`missing file: ${rel}`);
@@ -38,6 +39,12 @@ function validateInstallation(root, adapters) {
   }
   if (adapters.includes('all')) adapters = supported;
   if (!adapters.length) errors.push('no installed adapters');
+  const missing = supported.filter(k => !adapters.includes(k));
+  if (adapters.length && missing.length) {
+    const msg = `partial installation (${adapters.length}/${supported.length}): missing ${missing.join(',')}`;
+    if (options.requireAll) errors.push(msg);
+    else warnings.push(msg);
+  }
   for (const rel of ['.agents/KNOWLEDGE_INDEX.md', '.agents/rules/ponytail.md']) requireFile(rel);
   for (const rel of ['.agents/task-skill-mapping.json', '.agents/capability-architecture.json', '.agents/mcp/catalog.json']) readJson(rel);
   const skills = path.join(root, '.agents/skills');
@@ -123,12 +130,16 @@ function validateInstallation(root, adapters) {
       }
     }
   }
-  return {ok:errors.length === 0, errors, adapters};
+  return {ok:errors.length === 0, errors, warnings, adapters};
 }
 
 if (require.main === module) {
-  const root = process.argv[2] || path.resolve(__dirname, '../..');
-  const result = validateInstallation(root, process.argv[3]?.split(','));
+  const args = process.argv.slice(2);
+  const requireAll = args.includes('--require-all');
+  const pos = args.filter(a => a !== '--require-all');
+  const root = pos[0] || path.resolve(__dirname, '../..');
+  const result = validateInstallation(root, pos[1]?.split(','), {requireAll});
+  for (const warning of result.warnings || []) console.warn(`[installed-layout] WARN ${warning}`);
   for (const error of result.errors) console.error(`[installed-layout] ${error}`);
   if (result.ok) console.log(`[installed-layout] OK: ${result.adapters.join(',')}`);
   process.exitCode = result.ok ? 0 : 2;

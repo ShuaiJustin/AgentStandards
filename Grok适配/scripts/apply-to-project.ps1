@@ -12,6 +12,9 @@ param(
 )
 $ErrorActionPreference = "Stop"
 # Grok适配/scripts -> Grok适配 -> AgentStandards
+if (-not $PSBoundParameters.ContainsKey("Adapters")) {
+    Write-Warning "This per-adapter wrapper defaults to -Adapters grok. For new projects, run root scripts\apply-to-project.ps1 -Target <project> -Adapters all."
+}
 $kit = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 & (Join-Path $kit "scripts\apply-to-project.ps1") -Target $Target -Adapters $Adapters -KitRoot $kit `
   -WithDocs:$WithDocs -DryRun:$DryRun -NoClean:$NoClean -KeepAgentsMd:$KeepAgentsMd `

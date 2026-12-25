@@ -4,7 +4,10 @@
     "project": "replace-with-project-name",
     "version": "1.0.0",
     "density": "comfortable",
-    "primaryTask": "一句话说明首屏主任务与主操作"
+    "primaryTask": "一句话说明首屏主任务与主操作",
+    "uiLibrary": "web: Tailwind CSS + shadcn/ui (or Radix); windows: Fluent/WinUI (override with reason)",
+    "iconLibrary": "Lucide (or stack-native uniform linear icons)",
+    "referenceAnchors": ["1-2 reference screenshots or explicit anchor URLs with borrow/avoid notes"]
   },
   "color": {
     "light": {

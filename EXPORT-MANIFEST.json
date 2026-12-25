@@ -254,8 +254,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/scripts/apply-claude-template.cjs",
-      "bytes": 1064,
-      "sha256": "f8d02d0467da8a898349583fe4ae44e7dc191e1a40ea5f17f5973c37fcfd86cd",
+      "bytes": 1395,
+      "sha256": "8ae0a32c80397382f7a172227f9041ac5511aee5513848b695a8cb0adce0c67d",
       "origin": "shared-core"
     },
     {
@@ -512,8 +512,8 @@
     },
     {
       "path": "Claude-Code适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 1515,
-      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
+      "bytes": 2093,
+      "sha256": "9c6acc5bc37f56c2822dc59710b4a20d505d6b04acd67c902593a5f7852203fc",
       "origin": "shared-core"
     },
     {
@@ -1106,8 +1106,8 @@
     },
     {
       "path": "Claude-Code适配/scripts/apply-to-project.ps1",
-      "bytes": 588,
-      "sha256": "818d21f3f492d381f756459c5cb4646a4bc826fde4e1a705f946e1c4949b0c89",
+      "bytes": 809,
+      "sha256": "a2a089e4ada0d82915c21b33cf745c4ef64b3f1d4ed18ac06dd9608e85e4f1aa",
       "origin": "adapter-runtime"
     },
     {
@@ -1316,8 +1316,8 @@
     },
     {
       "path": "Codex适配/.agents/scripts/apply-codex-template.cjs",
-      "bytes": 1055,
-      "sha256": "fd520cc9fa70d087463b0936c78642b8cd857a3010687876bfa434edd8bccc4f",
+      "bytes": 1384,
+      "sha256": "92bb0ad9c7939971bed38e8d12e465a00d850cf0065155860a2737492fe3ae3d",
       "origin": "shared-core"
     },
     {
@@ -1574,8 +1574,8 @@
     },
     {
       "path": "Codex适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 1515,
-      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
+      "bytes": 2093,
+      "sha256": "9c6acc5bc37f56c2822dc59710b4a20d505d6b04acd67c902593a5f7852203fc",
       "origin": "shared-core"
     },
     {
@@ -2072,8 +2072,8 @@
     },
     {
       "path": "Codex适配/scripts/apply-to-project.ps1",
-      "bytes": 587,
-      "sha256": "4467e76642f73889bd052ed0b2c38073575a7a0856427ded16acb0aaa90f5f7d",
+      "bytes": 807,
+      "sha256": "d8d4fd249d40b863a03180e63fa02001c3ce01292d9226ce8021cd974beb9ce6",
       "origin": "adapter-runtime"
     },
     {
@@ -2306,8 +2306,8 @@
     },
     {
       "path": "Grok适配/.agents/scripts/apply-grok-template.cjs",
-      "bytes": 1203,
-      "sha256": "b706f6cf0e8940e459f19cebb256ae27eb046b5cada86bfb62ae9df4f70100b2",
+      "bytes": 1530,
+      "sha256": "41290315b86d6ef00c2b4f4d5f18ca5382b522acfcb6b348bf52a20c84ecfbc9",
       "origin": "shared-core"
     },
     {
@@ -2570,8 +2570,8 @@
     },
     {
       "path": "Grok适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 1515,
-      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
+      "bytes": 2093,
+      "sha256": "9c6acc5bc37f56c2822dc59710b4a20d505d6b04acd67c902593a5f7852203fc",
       "origin": "shared-core"
     },
     {
@@ -2954,8 +2954,8 @@
     },
     {
       "path": "Grok适配/scripts/apply-to-project.ps1",
-      "bytes": 728,
-      "sha256": "e260e3fb2ea422cf77b8a00baf96b0bb098280b808b0d5a49effd2d1b7ab31aa",
+      "bytes": 947,
+      "sha256": "71542513becfab6b15b843679e795b2f321a48f58063a9c616d17c515abf054c",
       "origin": "adapter-runtime"
     },
     {
@@ -3069,13 +3069,13 @@
     {
       "path": "Orca/skills.json",
       "bytes": 1224,
-      "sha256": "64027b8f6e2e7b10347c582de395ff56bc93444f0ec5be17804d88b825cab002",
+      "sha256": "276db28864460ada94d7abdcb02b0716f148c77dee971e1035e23a2a83759ccc",
       "origin": "role-manifest"
     },
     {
       "path": "Orca/skills/orca-acceptance-release-gate/SKILL.md",
-      "bytes": 3215,
-      "sha256": "0002914684df66388338c1863fae13c19c6a7f2dea31f581ebd08da4f8990386",
+      "bytes": 3438,
+      "sha256": "187dfb55f1365fc82a9e6a3b25e9768671597aa7d5c3a2c98084af09b9101c56",
       "origin": "adapted-role-skill"
     },
     {
@@ -3086,14 +3086,14 @@
     },
     {
       "path": "Orca/skills/orca-fullstack-repro-deliver/SKILL.md",
-      "bytes": 4186,
-      "sha256": "2a95f4df2396f98befa6133e0039b89d6f89297be19dc379f65920adc9bc2eda",
+      "bytes": 4545,
+      "sha256": "c97d91a1c3a94330d6cb26108bfc475410712923b2912db7a15522122a05a479",
       "origin": "adapted-role-skill"
     },
     {
       "path": "Orca/skills/orca-product-research-spec/SKILL.md",
-      "bytes": 4939,
-      "sha256": "4e39cb7e7e5eb08c03fc1c793a6b5051bf2bf6ca33aead98408bc5ba3f1c1e6f",
+      "bytes": 6868,
+      "sha256": "d64b8aeb8c8cd458054c1f4d93264c4bb591fe741889d9fe5a84ae22612e1bdb",
       "origin": "adapted-role-skill"
     },
     {
@@ -3326,8 +3326,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/scripts/apply-workbuddy-template.cjs",
-      "bytes": 1228,
-      "sha256": "a194295bbe61ecd96eb44b248de2855a462eafe762e07d62c76eb64900408fcc",
+      "bytes": 1565,
+      "sha256": "a413ded9b769049065c4a38123f35126d73848e6fcfdec92eb7234c4d939f505",
       "origin": "shared-core"
     },
     {
@@ -3584,8 +3584,8 @@
     },
     {
       "path": "WorkBuddy适配/.agents/skills/design-maker/SKILL.md",
-      "bytes": 1515,
-      "sha256": "d2d38646e84c0a01954122f44fbdb04ae238b07ec7a3e41e2442e0568e00b185",
+      "bytes": 2093,
+      "sha256": "9c6acc5bc37f56c2822dc59710b4a20d505d6b04acd67c902593a5f7852203fc",
       "origin": "shared-core"
     },
     {
@@ -4022,8 +4022,8 @@
     },
     {
       "path": "scripts/lib/apply-slim-lib.cjs",
-      "bytes": 32751,
-      "sha256": "706107aa7a6eb820e134dba61144fc5f39c515b3edcd434e774deef5276627ca",
+      "bytes": 33189,
+      "sha256": "b8d8ce8fe7ebf91dfdd77b95edd57abec37f8db11fecf2025a4bd0cdd621bbd5",
       "origin": "installation-check"
     },
     {
@@ -4034,8 +4034,8 @@
     },
     {
       "path": "scripts/lib/check-installed-layout.cjs",
-      "bytes": 6641,
-      "sha256": "70f3f1acc37e710be2779170e4be6f7e85c1b6a3c050fc247afeae3c8fdfd392",
+      "bytes": 7226,
+      "sha256": "db7535cb80d341611ba7a5a2cda23fffa5acc68f78ae3c46e829a01244ef7587",
       "origin": "installation-check"
     },
     {
@@ -4106,14 +4106,14 @@
     },
     {
       "path": "应用到项目.md",
-      "bytes": 1751,
-      "sha256": "c0bc30582598f2ba7604b47b048fe1c4559e62765ef1ae8edef29eaf0f62abae",
+      "bytes": 1953,
+      "sha256": "da3f9988f65a5186c3c44b94cbb607067a6e1c9bb15322d829275a515045f62c",
       "origin": "import-documentation"
     },
     {
       "path": "Orca/design-tokens.example.json",
-      "bytes": 2785,
-      "sha256": "c14fe1b985c3f65d00a62b855773f0d37a627c9d2b1fbc431f95e2b43160f0d0",
+      "bytes": 3063,
+      "sha256": "1137fc237aa2a1dc7ee50814cbde0bc58134d490be30c72c00d130e27987c310",
       "origin": "design-system-example"
     },
     {
